@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:04:04+00:00",
+ "updated": "2026-11-30T10:13:03+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -2861,6 +2861,30 @@
    "initial": true
   },
   {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/deep-learning-algorithm-developer-msc-graduate/be730214-2c22-4acf-aff9-422fb6823f3e",
+   "company": "Mobileye",
+   "title": "Deep Learning Algorithm Developer Msc Graduate",
+   "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-developer-msc-graduate/be730214-2c22-4acf-aff9-422fb6823f3e",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 25,
+   "reasons": [
+    "משרת סטודנט",
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה",
+    "מיועד לתואר מתקדם"
+   ],
+   "kind": "student",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/soc-analyst-student-position/fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
    "company": "Mobileye",
    "title": "Soc Analyst Student Position",
@@ -3757,26 +3781,6 @@
    "first_seen": "2026-11-26T13:43:29+00:00"
   },
   {
-   "id": "Elbit Systems|21197",
-   "company": "Elbit Systems",
-   "title": "PMO JUNIOR",
-   "url": "https://elbitsystemscareer.com/job/?jid=21197",
-   "location": "Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-11-05T01:46:00",
-   "score": 20,
-   "reasons": [
-    "משרת ג'וניור"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|21009",
    "company": "Elbit Systems",
    "title": "Radar System Engineer",
@@ -4140,28 +4144,6 @@
     "פוטוניקה"
    ],
    "first_seen": "2026-11-19T10:42:54+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/software-integration-engineer/cca5c58c-d3ad-46dd-935e-096f3724acc8",
-   "company": "Mobileye",
-   "title": "Software Integration Engineer",
-   "url": "https://careers.mobileye.com/jobs/software-integration-engineer/cca5c58c-d3ad-46dd-935e-096f3724acc8",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 19,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-29T07:47:22+00:00"
   },
   {
    "id": "Mobileye|https://careers.mobileye.com/jobs/ate-manufacturing-engineer/b2d82205-1d0a-4fbd-be32-1e77efa22c76",
@@ -8375,6 +8357,23 @@
     "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-11-26T12:19:05+00:00"
+  },
+  {
+   "id": "Elbit Systems|19630",
+   "company": "Elbit Systems",
+   "title": "מבקר.ת איכות",
+   "url": "https://elbitsystemscareer.com/job/?jid=19630",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2025-05-08T07:46:00",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-30T10:13:03+00:00"
   },
   {
    "id": "Elbit Systems|19290",
@@ -16164,28 +16163,6 @@
    "initial": true
   },
   {
-   "id": "KLA (Orbotech)|2637007-1",
-   "company": "KLA (Orbotech)",
-   "title": "Research Scientist",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Migdal-Haemek-Israel/Research-Scientist_2637007-1",
-   "location": "Migdal Ha'emek, Israel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "KLA (Orbotech)|2637130-1",
    "company": "KLA (Orbotech)",
    "title": "AP Manager, Controller",
@@ -16242,30 +16219,6 @@
     "משרה בכירה",
     "דורש 15+ שנות ניסיון",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "KLA (Orbotech)|2639077",
-   "company": "KLA (Orbotech)",
-   "title": "Algorithm Developers Tech Lead",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Migdal-Haemek-Israel/Algorithm-Developers-Tech-Lead_2639077",
-   "location": "Migdal Ha'emek, Israel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "MATLAB",
-    "Python",
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -31473,26 +31426,6 @@
    "first_seen": "2026-11-23T08:17:04+00:00"
   },
   {
-   "id": "Elbit Systems|20666",
-   "company": "Elbit Systems",
-   "title": "קניין.ית רכש כבילה ואלקטרוניקה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20666",
-   "location": "North, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-06-08T03:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-23T09:39:02+00:00"
-  },
-  {
    "id": "Elbit Systems|21235",
    "company": "Elbit Systems",
    "title": "קניין.ית רכש תפעולי - משרת סטודנט.ית",
@@ -31506,6 +31439,26 @@
     "תחום פחות רלוונטי"
    ],
    "kind": "student",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-23T09:39:02+00:00"
+  },
+  {
+   "id": "Elbit Systems|20666",
+   "company": "Elbit Systems",
+   "title": "קניין.ית רכש כבילה ואלקטרוניקה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20666",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-06-08T03:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
    "tags": [
     "ביטחוני",
     "אלקטרו-אופטיקה"
@@ -33111,6 +33064,28 @@
     "ירושלים"
    ],
    "first_seen": "2026-11-30T08:57:49+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/experienced-python-developer-temporary-position/cc9a6ced-6cfb-4e88-9d1c-44a491fe4aa2",
+   "company": "Mobileye",
+   "title": "Experienced Python Developer Temporary Position",
+   "url": "https://careers.mobileye.com/jobs/experienced-python-developer-temporary-position/cc9a6ced-6cfb-4e88-9d1c-44a491fe4aa2",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-30T10:13:03+00:00"
   }
  ]
 }
