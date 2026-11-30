@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:34:43+00:00",
+ "updated": "2026-11-30T23:33:12+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -33210,6 +33210,39 @@
    "kind": "full",
    "tags": [],
    "first_seen": "2026-11-30T22:30:35+00:00"
+  },
+  {
+   "id": "Credo|046c78fc-a676-4131-a616-0bbfba017263",
+   "company": "Credo",
+   "title": "Assistant Controller",
+   "url": "https://credo.careers.hibob.com/jobs/046c78fc-a676-4131-a616-0bbfba017263",
+   "location": "Modiin Office, Israel",
+   "department": "13100 IL Administration",
+   "posted": "2026-11-30T22:52:51.074821Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T23:33:12+00:00"
+  },
+  {
+   "id": "Credo|10a6910a-2429-403e-a53d-52816600e4a9",
+   "company": "Credo",
+   "title": "Quality Manager",
+   "url": "https://credo.careers.hibob.com/jobs/10a6910a-2429-403e-a53d-52816600e4a9",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:42:38.300025Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T23:33:12+00:00"
   }
  ]
 }
