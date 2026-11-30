@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:56:42+00:00",
+ "updated": "2026-11-30T07:14:51+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -160,6 +160,27 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
+  },
+  {
+   "id": "Applied Materials|R2634003",
+   "company": "Applied Materials",
+   "title": "Electro Optics Supplier Engineer",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Electro-Optics-Supplier-Engineer_R2634003",
+   "location": "Rehovot,ISR",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 71,
+   "reasons": [
+    "אלקטרו-אופטיקה בכותרת",
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה"
+   ],
+   "first_seen": "2026-11-30T07:14:51+00:00"
   },
   {
    "id": "Elbit Systems|21265",
