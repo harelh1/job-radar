@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:28:43+00:00",
+ "updated": "2026-11-30T13:53:01+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -19191,31 +19191,6 @@
    "initial": true
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/senior-embedded-sw-and-validation-developer/d1f956e3-fc71-4a88-90d1-bdaf99fa96f0",
-   "company": "Mobileye",
-   "title": "Senior Embedded Sw And Validation Developer",
-   "url": "https://careers.mobileye.com/jobs/senior-embedded-sw-and-validation-developer/d1f956e3-fc71-4a88-90d1-bdaf99fa96f0",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/senior-embedded-system-architect/2465ade2-5473-448c-a9ee-0b09e8ec9e58",
    "company": "Mobileye",
    "title": "Senior Embedded System Architect",
@@ -19784,29 +19759,6 @@
     "ירושלים"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/senior-financial-analyst/2f097b49-9076-460e-8eb1-581746890e00",
-   "company": "Mobileye",
-   "title": "Senior Financial Analyst",
-   "url": "https://careers.mobileye.com/jobs/senior-financial-analyst/2f097b49-9076-460e-8eb1-581746890e00",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
   },
   {
    "id": "Mobileye|https://careers.mobileye.com/jobs/senior-information-systems-engineer-ai-automation/66f2586a-b2bf-4f35-ae8e-8ee6aeda14d6",
@@ -24408,30 +24360,6 @@
    "title": "Senior Software and DevOps Development Engineer",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-and-DevOps-Development-Engineer_JR2029244-1",
    "location": "Israel, Yokneam",
-   "department": "",
-   "posted": "Posted 3 Days Ago",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "NVIDIA|JR2028818",
-   "company": "NVIDIA",
-   "title": "Senior DevOps Platform Engineer",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Senior-DevOps-Platform-Engineer_JR2028818",
-   "location": "Israel, Raanana",
    "department": "",
    "posted": "Posted 3 Days Ago",
    "score": 1,
@@ -33089,6 +33017,28 @@
     "מטרולוגיה אופטית"
    ],
    "first_seen": "2026-11-30T11:20:38+00:00"
+  },
+  {
+   "id": "NVIDIA|JR2028030",
+   "company": "NVIDIA",
+   "title": "Senior Mechanical Engineer, CPO manufacturing",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Mechanical-Engineer--CPO-manufacturing_JR2028030",
+   "location": "Israel, Yokneam",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-11-30T13:53:01+00:00"
   }
  ]
 }
