@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:30:35+00:00",
+ "updated": "2026-11-30T22:34:43+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -5027,6 +5027,22 @@
    "tags": [],
    "first_seen": "2026-11-13T08:25:48+00:00",
    "initial": true
+  },
+  {
+   "id": "Credo|f532ee8c-7e14-4e10-b7e1-cb3f0d83429e",
+   "company": "Credo",
+   "title": "Product Configuration Engineer",
+   "url": "https://credo.careers.hibob.com/jobs/f532ee8c-7e14-4e10-b7e1-cb3f0d83429e",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:34:09.144343Z",
+   "score": 14,
+   "reasons": [
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T22:34:43+00:00"
   },
   {
    "id": "Elbit Systems|20477",
