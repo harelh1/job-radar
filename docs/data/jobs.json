@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:52:45+00:00",
+ "updated": "2026-11-30T15:48:43+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -9294,6 +9294,27 @@
    "first_seen": "2026-11-12T11:34:35+00:00"
   },
   {
+   "id": "Elbit Systems|20494",
+   "company": "Elbit Systems",
+   "title": "Process Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=20494",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-05-13T03:16:00",
+   "score": 1,
+   "reasons": [
+    "מוליכים למחצה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|19440",
    "company": "Elbit Systems",
    "title": "מנהל.ת תכניות הגנה אקטיבית",
@@ -15650,27 +15671,6 @@
    "score": 1,
    "reasons": [
     "חומרה/מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20494",
-   "company": "Elbit Systems",
-   "title": "Process Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20494",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-05-13T03:16:00",
-   "score": 1,
-   "reasons": [
-    "מוליכים למחצה",
     "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
@@ -33039,6 +33039,25 @@
     "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-11-30T14:52:45+00:00"
+  },
+  {
+   "id": "Elbit Systems|21195",
+   "company": "Elbit Systems",
+   "title": "PMO",
+   "url": "https://elbitsystemscareer.com/job/?jid=21195",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-11-04T02:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-30T15:48:43+00:00"
   }
  ]
 }
