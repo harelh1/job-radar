@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:53:01+00:00",
+ "updated": "2026-11-30T14:52:45+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -5460,6 +5460,24 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|21034",
+   "company": "Elbit Systems",
+   "title": "רכז.ת תכנון ובקרת מלאי ונתונים",
+   "url": "https://elbitsystemscareer.com/job/?jid=21034",
+   "location": "Sharon, Israel",
+   "department": "תקשוב וסייבר",
+   "posted": "2026-09-09T10:16:00",
+   "score": 10,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20629",
    "company": "Elbit Systems",
    "title": "מהנדס.ת תהליך",
@@ -5485,24 +5503,6 @@
    "location": "North, Israel",
    "department": "כלי טיס",
    "posted": "2025-10-19T10:16:00",
-   "score": 10,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21034",
-   "company": "Elbit Systems",
-   "title": "רכז.ת תכנון ובקרת מלאי ונתונים",
-   "url": "https://elbitsystemscareer.com/job/?jid=21034",
-   "location": "Sharon, Israel",
-   "department": "תקשוב וסייבר",
-   "posted": "2026-09-09T10:16:00",
    "score": 10,
    "reasons": [],
    "kind": "full",
@@ -15651,26 +15651,6 @@
    "reasons": [
     "חומרה/מעבדה",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20504",
-   "company": "Elbit Systems",
-   "title": "JTAG Technologist",
-   "url": "https://elbitsystemscareer.com/job/?jid=20504",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-05-14T11:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 10+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -33039,6 +33019,26 @@
     "פוטוניקה"
    ],
    "first_seen": "2026-11-30T13:53:01+00:00"
+  },
+  {
+   "id": "Elbit Systems|20204",
+   "company": "Elbit Systems",
+   "title": "מהנדס.ת חומרה בהנדסת הייצור",
+   "url": "https://elbitsystemscareer.com/job/?jid=20204",
+   "location": "North, Israel",
+   "department": "תקשוב וסייבר",
+   "posted": "2026-03-17T10:16:00",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-30T14:52:45+00:00"
   }
  ]
 }
