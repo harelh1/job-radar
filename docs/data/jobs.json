@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:30:30+00:00",
+ "updated": "2026-11-30T02:37:20+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -22288,28 +22288,6 @@
    "initial": true
   },
   {
-   "id": "NVIDIA|JR2028142",
-   "company": "NVIDIA",
-   "title": "Senior Manager, Firmware Engineering",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Manager--Firmware-Engineering_JR2028142",
-   "location": "Israel, Yokneam, Israel, Tel Aviv",
-   "department": "",
-   "posted": "Posted 7 Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "NVIDIA|JR2029062",
    "company": "NVIDIA",
    "title": "Firmware DevOps and Infrastructure Manager",
@@ -23012,6 +22990,27 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
+  },
+  {
+   "id": "NVIDIA|JR2019532",
+   "company": "NVIDIA",
+   "title": "Manager, Networking Firmware",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Manager--Firmware-Verification-Infrastructure_JR2019532",
+   "location": "Israel, Yokneam",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "NVIDIA|JR2019878",
@@ -28521,28 +28520,6 @@
    "first_seen": "2026-11-11T21:46:27+00:00"
   },
   {
-   "id": "NVIDIA|JR2025271-1",
-   "company": "NVIDIA",
-   "title": "Senior AI Systems Engineer",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-AI-Systems-Engineer_JR2025271-1",
-   "location": "Israel, Yokneam, Israel, Tel Aviv",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 1,
-   "reasons": [
-    "הנדסת מערכות",
-    "Python",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-11-11T21:46:27+00:00"
-  },
-  {
    "id": "NVIDIA|JR2029748",
    "company": "NVIDIA",
    "title": "Senior Chip Design Hardware Emulation Engineer",
@@ -33077,6 +33054,45 @@
     "פוטוניקה"
    ],
    "first_seen": "2026-11-30T01:30:30+00:00"
+  },
+  {
+   "id": "NVIDIA|JR2030144",
+   "company": "NVIDIA",
+   "title": "Senior Infrastructure ME Purchasing Specialist",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Infrastructure-ME-Purchasing-Specialist_JR2030144",
+   "location": "Israel, Yokneam",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-11-30T02:37:20+00:00"
+  },
+  {
+   "id": "NVIDIA|JR2030599",
+   "company": "NVIDIA",
+   "title": "Software Engineer, NIC firmware",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Engineer--NIC-firmware_JR2030599",
+   "location": "Israel, Yokneam",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-11-30T02:37:20+00:00"
   }
  ]
 }
