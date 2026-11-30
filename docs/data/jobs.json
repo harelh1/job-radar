@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:22:44+00:00",
+ "updated": "2026-11-30T11:29:01+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -24672,26 +24672,6 @@
    "initial": true
   },
   {
-   "id": "NVIDIA|JR2007263",
-   "company": "NVIDIA",
-   "title": "Infiniband Network Software Engineer",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/Infiniband-Network-Software-Engineer_JR2007263",
-   "location": "Israel, Raanana",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "NVIDIA|JR2007890",
    "company": "NVIDIA",
    "title": "Senior Software Engineer - Networking",
@@ -32279,6 +32259,27 @@
     "פוטוניקה"
    ],
    "first_seen": "2026-11-25T14:44:50+00:00"
+  },
+  {
+   "id": "NVIDIA|JR2030555",
+   "company": "NVIDIA",
+   "title": "Senior Security Lead, DOCA",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Security-Lead--DOCA_JR2030555",
+   "location": "Israel, Yokneam",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 25+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-11-25T19:12:08+00:00"
   },
   {
    "id": "NVIDIA|JR2030555",
