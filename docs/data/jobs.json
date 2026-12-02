@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:05:52+00:00",
+ "updated": "2026-12-02T14:08:03+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -26698,120 +26698,6 @@
    "initial": true
   },
   {
-   "id": "Opsys|https://www.opsys-tech.com/careers/89",
-   "company": "Opsys",
-   "title": "New Product Launch Manager",
-   "url": "https://www.opsys-tech.com/careers/89",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "LiDAR",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Rail Vision|13.47A",
-   "company": "Rail Vision",
-   "title": "Algorithms Group Manager",
-   "url": "https://railvision.io/careers/co/raanana/13.47A/algorithms-group-manager/all/",
-   "location": "Ra'anana, IL",
-   "department": "Algorithms",
-   "posted": "2026-11-09T10:05:06Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Rail Vision|89.967",
-   "company": "Rail Vision",
-   "title": "C++ Team Leader for Machine Learning & Computer Vision",
-   "url": "https://railvision.io/careers/co/raanana/89.967/c-team-leader-for-machine-learning-computer-vision/all/",
-   "location": "Ra'anana, IL",
-   "department": "Software",
-   "posted": "2026-07-08T08:38:43Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Rail Vision|24.562",
-   "company": "Rail Vision",
-   "title": "Director of Product",
-   "url": "https://railvision.io/careers/co/raanana/24.562/director-of-product/all/",
-   "location": "Ra'anana, IL",
-   "department": "Product Management",
-   "posted": "2026-11-09T13:18:11Z",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Rail Vision|41.F6A",
-   "company": "Rail Vision",
-   "title": "Field Engineer",
-   "url": "https://railvision.io/careers/co/raanana/41.F6A/field-engineer/all/?fbclid=IwY2xjawVGvzxleHRuA2FlbQIxMABwZG9mAWJyaWQRMUhPeEJkdGJIQ3BNWVU1ME1zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEe16qyVMOT8ysUTl1lkBQVg0n0yZXydHesfEjldCNavJ-MoYX8gWwv_fAEt9I_aem_NvK_sBN8wXRXMjed_YiT7A",
-   "location": "Ra'anana, IL",
-   "department": "Field Tests",
-   "posted": "2026-11-09T11:33:39Z",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Lumenis|2E.C6E",
    "company": "Lumenis",
    "title": "Assistant Controller- EMEA",
@@ -26939,6 +26825,120 @@
    "tags": [
     "לייזרים",
     "רפואי"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Opsys|https://www.opsys-tech.com/careers/89",
+   "company": "Opsys",
+   "title": "New Product Launch Manager",
+   "url": "https://www.opsys-tech.com/careers/89",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "LiDAR",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Rail Vision|13.47A",
+   "company": "Rail Vision",
+   "title": "Algorithms Group Manager",
+   "url": "https://railvision.io/careers/co/raanana/13.47A/algorithms-group-manager/all/",
+   "location": "Ra'anana, IL",
+   "department": "Algorithms",
+   "posted": "2026-11-09T10:05:06Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Rail Vision|89.967",
+   "company": "Rail Vision",
+   "title": "C++ Team Leader for Machine Learning & Computer Vision",
+   "url": "https://railvision.io/careers/co/raanana/89.967/c-team-leader-for-machine-learning-computer-vision/all/",
+   "location": "Ra'anana, IL",
+   "department": "Software",
+   "posted": "2026-07-08T08:38:43Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Rail Vision|24.562",
+   "company": "Rail Vision",
+   "title": "Director of Product",
+   "url": "https://railvision.io/careers/co/raanana/24.562/director-of-product/all/",
+   "location": "Ra'anana, IL",
+   "department": "Product Management",
+   "posted": "2026-11-09T13:18:11Z",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Rail Vision|41.F6A",
+   "company": "Rail Vision",
+   "title": "Field Engineer",
+   "url": "https://railvision.io/careers/co/raanana/41.F6A/field-engineer/all/?fbclid=IwY2xjawVGvzxleHRuA2FlbQIxMABwZG9mAWJyaWQRMUhPeEJkdGJIQ3BNWVU1ME1zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEe16qyVMOT8ysUTl1lkBQVg0n0yZXydHesfEjldCNavJ-MoYX8gWwv_fAEt9I_aem_NvK_sBN8wXRXMjed_YiT7A",
+   "location": "Ra'anana, IL",
+   "department": "Field Tests",
+   "posted": "2026-11-09T11:33:39Z",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "דימות"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
@@ -33093,23 +33093,6 @@
    "first_seen": "2026-11-30T17:45:22+00:00"
   },
   {
-   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "company": "Credo",
-   "title": "Senior Material Buyer",
-   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "location": "Modiin Office, Israel",
-   "department": "43100 IL Operations",
-   "posted": "2026-11-30T22:15:41.937179Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-30T22:30:35+00:00"
-  },
-  {
    "id": "Credo|ab050a05-71e6-44c0-ad3f-d081cac2d755",
    "company": "Credo",
    "title": "Senior Buyer",
@@ -33120,6 +33103,23 @@
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T22:30:35+00:00"
+  },
+  {
+   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "company": "Credo",
+   "title": "Senior Material Buyer",
+   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:15:41.937179Z",
+   "score": 1,
+   "reasons": [
     "משרה בכירה",
     "תחום פחות רלוונטי"
    ],
