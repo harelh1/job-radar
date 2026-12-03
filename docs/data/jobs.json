@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:16:21+00:00",
+ "updated": "2026-12-03T09:49:19+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -508,6 +508,30 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|20743",
+   "company": "Elbit Systems",
+   "title": "Systems Engineering Student",
+   "url": "https://elbitsystemscareer.com/job/?jid=20743",
+   "location": "North, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-06-29T06:46:00",
+   "score": 55,
+   "reasons": [
+    "משרת סטודנט",
+    "הנדסת מערכות",
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה"
+   ],
+   "kind": "student",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|21104",
    "company": "Elbit Systems",
    "title": "משרת סטודנט למהנדסי חשמל/ פיזיקה",
@@ -548,30 +572,6 @@
     "עבודת מעבדה"
    ],
    "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20743",
-   "company": "Elbit Systems",
-   "title": "Systems Engineering Student",
-   "url": "https://elbitsystemscareer.com/job/?jid=20743",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-06-29T06:46:00",
-   "score": 55,
-   "reasons": [
-    "משרת סטודנט",
-    "הנדסת מערכות",
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה"
-   ],
-   "kind": "student",
    "tags": [
     "ביטחוני",
     "אלקטרו-אופטיקה"
@@ -1621,28 +1621,6 @@
     "MATLAB",
     "Python",
     "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20868",
-   "company": "Elbit Systems",
-   "title": "Radar algorithms Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20868",
-   "location": "Haifa, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-07-22T06:46:00",
-   "score": 30,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "MATLAB",
-    "Python"
    ],
    "kind": "full",
    "tags": [
@@ -6160,6 +6138,28 @@
    "first_seen": "2026-12-02T14:05:52+00:00"
   },
   {
+   "id": "Elbit Systems|21279",
+   "company": "Elbit Systems",
+   "title": "Electro-Optics Development Manager - Aerial Imaging Systems",
+   "url": "https://elbitsystemscareer.com/job/?jid=21279",
+   "location": "Shfela, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-12-01T10:46:00",
+   "score": 10,
+   "reasons": [
+    "אלקטרו-אופטיקה בכותרת",
+    "רקע אלקטרו-אופטי",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-03T09:49:19+00:00"
+  },
+  {
    "id": "Elbit Systems|21163",
    "company": "Elbit Systems",
    "title": "Integration and Testing Engineer",
@@ -9416,6 +9416,27 @@
    "first_seen": "2026-11-12T11:34:35+00:00"
   },
   {
+   "id": "Elbit Systems|20555",
+   "company": "Elbit Systems",
+   "title": "Senior Data Scientist- Audio And Speech (Multimodal AI)",
+   "url": "https://elbitsystemscareer.com/job/?jid=20555",
+   "location": "Sharon, Israel",
+   "department": "תקשוב וסייבר",
+   "posted": "2026-05-27T11:46:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|19986",
    "company": "Elbit Systems",
    "title": "NPI Technical Manager",
@@ -11313,16 +11334,15 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20171",
+   "id": "Elbit Systems|20942",
    "company": "Elbit Systems",
-   "title": "Electronics Technician for Civil Aviation",
-   "url": "https://elbitsystemscareer.com/job/?jid=20171",
-   "location": "Karmiel , Israel",
+   "title": "טכנאי.ת בד\"ס לקו מחשבים",
+   "url": "https://elbitsystemscareer.com/job/?jid=20942",
+   "location": "North, Israel",
    "department": "כלי טיס",
-   "posted": "2026-03-11T08:16:00",
+   "posted": "2026-08-16T08:16:00",
    "score": 1,
    "reasons": [
-    "רקע אלקטרו-אופטי",
     "תחום פחות רלוונטי",
     "משרת טכנאי/הנדסאי"
    ],
@@ -11335,15 +11355,16 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20942",
+   "id": "Elbit Systems|20171",
    "company": "Elbit Systems",
-   "title": "טכנאי.ת בד\"ס לקו מחשבים",
-   "url": "https://elbitsystemscareer.com/job/?jid=20942",
-   "location": "North, Israel",
+   "title": "Electronics Technician for Civil Aviation",
+   "url": "https://elbitsystemscareer.com/job/?jid=20171",
+   "location": "Karmiel , Israel",
    "department": "כלי טיס",
-   "posted": "2026-08-16T08:16:00",
+   "posted": "2026-03-11T08:16:00",
    "score": 1,
    "reasons": [
+    "רקע אלקטרו-אופטי",
     "תחום פחות רלוונטי",
     "משרת טכנאי/הנדסאי"
    ],
@@ -11994,27 +12015,6 @@
    "reasons": [
     "תחום פחות רלוונטי",
     "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20555",
-   "company": "Elbit Systems",
-   "title": "Senior Data Scientist- Audio And Speech (Multimodal AI)",
-   "url": "https://elbitsystemscareer.com/job/?jid=20555",
-   "location": "Sharon, Israel",
-   "department": "תקשוב וסייבר",
-   "posted": "2026-05-27T11:46:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -29761,26 +29761,6 @@
    "first_seen": "2026-11-16T11:53:15+00:00"
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/business-operations-coordinator/3598731b-e2b3-4bd2-8bce-7a17aecf7421",
-   "company": "Mobileye",
-   "title": "Business Operations Coordinator",
-   "url": "https://careers.mobileye.com/jobs/business-operations-coordinator/3598731b-e2b3-4bd2-8bce-7a17aecf7421",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-16T14:26:15+00:00"
-  },
-  {
    "id": "NVIDIA|JR2029070",
    "company": "NVIDIA",
    "title": "Senior DevOps & Software Engineer",
@@ -33208,24 +33188,6 @@
    "first_seen": "2026-12-01T11:34:20+00:00"
   },
   {
-   "id": "Orbit|10.67F",
-   "company": "Orbit",
-   "title": "Operations Project Manager",
-   "url": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operations-project-manager/10.67F",
-   "location": "Netanya, Israel",
-   "department": "Operations",
-   "posted": "2026-12-01T09:54:18Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-12-01T11:34:20+00:00"
-  },
-  {
    "id": "Raicol Crystals|https://raicol.com/jobs/kav_engineer",
    "company": "Raicol Crystals",
    "title": "Kav Engineer",
@@ -33590,6 +33552,51 @@
    "kind": "full",
    "tags": [],
    "first_seen": "2026-12-03T07:08:08+00:00"
+  },
+  {
+   "id": "Nova|C0.670",
+   "company": "Nova",
+   "title": "System Engineering Project Lead",
+   "url": "https://www.novami.com/results/",
+   "location": "Rehovot, Israel",
+   "department": "Research & Development",
+   "posted": "2026-12-03T07:39:51Z",
+   "score": 1,
+   "reasons": [
+    "הנדסת מערכות",
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה אופטית"
+   ],
+   "first_seen": "2026-12-03T09:49:19+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/senior-technical-program-manager/b62913b8-da97-4467-85ff-7d495ef44cf4",
+   "company": "Mobileye",
+   "title": "Senior Technical Program Manager",
+   "url": "https://careers.mobileye.com/jobs/senior-technical-program-manager/b62913b8-da97-4467-85ff-7d495ef44cf4",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-03T09:49:19+00:00"
   }
  ]
 }
