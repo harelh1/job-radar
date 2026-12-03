@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:39:57+00:00",
+ "updated": "2026-12-03T18:42:06+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -117,6 +117,26 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
+  },
+  {
+   "id": "SCD|Student Position in Physics Derivatives Cooled Department",
+   "company": "SCD",
+   "title": "Student Position in Physics Derivatives Cooled Department",
+   "url": "https://www.scd-infrared.com/find-a-job/",
+   "location": "Misgav, Israel",
+   "department": "Student",
+   "posted": "",
+   "score": 75,
+   "reasons": [
+    "משרת סטודנט",
+    "פיזיקה",
+    "רקע אלקטרו-אופטי",
+    "MATLAB",
+    "Python"
+   ],
+   "kind": "student",
+   "tags": [],
+   "first_seen": "2026-11-09T20:38:42+00:00"
   },
   {
    "id": "Elbit Systems|21174",
