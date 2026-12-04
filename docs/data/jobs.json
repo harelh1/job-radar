@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:45:29+00:00",
+ "updated": "2026-12-04T11:47:31+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -18326,29 +18326,6 @@
    "initial": true
   },
   {
-   "id": "TriEye|8C.27A",
-   "company": "TriEye",
-   "title": "Senior Board Design Engineer",
-   "url": "https://trieye.tech/careers/co/tel-aviv/8C.27A/senior-board-design-engineer/all/",
-   "location": "Tel Aviv-Yafo, IL",
-   "department": "Development & Engineering",
-   "posted": "2026-11-08T15:16:17Z",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "גלאים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/algorithm-engineer-senior-technical-expert-objects-perception/6e32e4d7-2df4-4ff2-b404-a6dba0444e84",
    "company": "Mobileye",
    "title": "Algorithm Engineer Senior Technical Expert Objects Perception",
@@ -25971,6 +25948,29 @@
    "initial": true
   },
   {
+   "id": "TriEye|8C.27A",
+   "company": "TriEye",
+   "title": "Senior Board Design Engineer",
+   "url": "https://trieye.tech/careers/co/tel-aviv/8C.27A/senior-board-design-engineer/all/",
+   "location": "Tel Aviv-Yafo, IL",
+   "department": "Development & Engineering",
+   "posted": "2026-11-08T15:16:17Z",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "גלאים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Intel|JR0285888",
    "company": "Intel",
    "title": "Senior ASIC Verification Engineer",
@@ -27535,42 +27535,6 @@
    "tags": [],
    "first_seen": "2026-11-09T20:38:42+00:00",
    "initial": true
-  },
-  {
-   "id": "Innoviz|CA.47E",
-   "company": "Innoviz",
-   "title": "Business Development Director – Defense Industry (DC Metropolitan Area - Remote)",
-   "url": "https://innoviz.tech/careers-3/co/usa/CA.47E/business-development-director-defense-industry-dc-metropolitan-area-remote/all",
-   "location": "Santa Clara, US",
-   "department": "Business",
-   "posted": "2026-12-04T08:23:11Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון",
-    "דורש סיווג ביטחוני"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-09T20:38:42+00:00"
-  },
-  {
-   "id": "Innoviz|BE.47D",
-   "company": "Innoviz",
-   "title": "Field Application Engineer (FAE) - Munich, Germany",
-   "url": "https://innoviz.tech/careers-3/co/germany/BE.47D/field-application-engineer-fae-munich-germany/all",
-   "location": "Munich, DE",
-   "department": "Business",
-   "posted": "2026-12-03T16:49:33Z",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-09T20:38:42+00:00"
   },
   {
    "id": "Elbit Systems|21184",
