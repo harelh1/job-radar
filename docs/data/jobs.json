@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:38:11+00:00",
+ "updated": "2026-12-06T08:40:16+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -5846,26 +5846,6 @@
    "company": "Mobileye",
    "title": "Algo Software Engineer",
    "url": "https://careers.mobileye.com/jobs/algo-software-engineer/5b373ab2-fb86-4ce5-a393-5d838e28b2c4",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 10,
-   "reasons": [
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/talent-sourcer/072a02e8-0ac6-47e8-b36d-a7c50b896ca6",
-   "company": "Mobileye",
-   "title": "Talent Sourcer",
-   "url": "https://careers.mobileye.com/jobs/talent-sourcer/072a02e8-0ac6-47e8-b36d-a7c50b896ca6",
    "location": "Israel",
    "department": "",
    "posted": "",
@@ -32607,23 +32587,6 @@
    "first_seen": "2026-11-30T17:45:22+00:00"
   },
   {
-   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "company": "Credo",
-   "title": "Senior Material Buyer",
-   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "location": "Modiin Office, Israel",
-   "department": "43100 IL Operations",
-   "posted": "2026-11-30T22:15:41.937179Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-30T22:30:35+00:00"
-  },
-  {
    "id": "Credo|ab050a05-71e6-44c0-ad3f-d081cac2d755",
    "company": "Credo",
    "title": "Senior Buyer",
@@ -32634,6 +32597,23 @@
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T22:30:35+00:00"
+  },
+  {
+   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "company": "Credo",
+   "title": "Senior Material Buyer",
+   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:15:41.937179Z",
+   "score": 1,
+   "reasons": [
     "משרה בכירה",
     "תחום פחות רלוונטי"
    ],
@@ -33003,28 +32983,6 @@
    "first_seen": "2026-12-02T12:00:55+00:00"
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/it-procurement-and-budget-coordinator/a72f52ff-0e16-48dc-893b-a45e62c4a443",
-   "company": "Mobileye",
-   "title": "It Procurement And Budget Coordinator",
-   "url": "https://careers.mobileye.com/jobs/it-procurement-and-budget-coordinator/a72f52ff-0e16-48dc-893b-a45e62c4a443",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-12-02T12:00:55+00:00"
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/senior-information-systems-engineer/66f2586a-b2bf-4f35-ae8e-8ee6aeda14d6",
    "company": "Mobileye",
    "title": "Senior Information Systems Engineer",
@@ -33070,46 +33028,6 @@
     "ירושלים"
    ],
    "first_seen": "2026-12-02T14:05:52+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/talent-sourcer/41982764-a50f-4bf3-8edf-b4c97b989f42",
-   "company": "Mobileye",
-   "title": "Talent Sourcer",
-   "url": "https://careers.mobileye.com/jobs/talent-sourcer/41982764-a50f-4bf3-8edf-b4c97b989f42",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-12-02T16:22:52+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/talent-sourcer/6eee8461-c4ee-4bef-bdba-d5126a7241d6",
-   "company": "Mobileye",
-   "title": "Talent Sourcer",
-   "url": "https://careers.mobileye.com/jobs/talent-sourcer/6eee8461-c4ee-4bef-bdba-d5126a7241d6",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-12-02T16:22:52+00:00"
   },
   {
    "id": "Camtek|https://www.camtek.com/careers/open-positions/30.675/",
