@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:34:32+00:00",
+ "updated": "2026-12-06T20:19:52+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -3180,24 +3180,6 @@
    "tags": [],
    "first_seen": "2026-11-09T20:38:42+00:00",
    "initial": true
-  },
-  {
-   "id": "Intel|JR0289159",
-   "company": "Intel",
-   "title": "Mechanical\\Materials\\Chemical Engineering Student for Intel Kiryat Gat",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Mechanical-Materials-Chemical-Engineering-Student-for-Intel-Kiryat-Gat_JR0289159",
-   "location": "Israel, Kiryat-Gat",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 24,
-   "reasons": [
-    "משרת סטודנט"
-   ],
-   "kind": "student",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-11T21:46:27+00:00"
   },
   {
    "id": "Elbit Systems|21226",
