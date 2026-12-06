@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:34:39+00:00",
+ "updated": "2026-12-06T11:16:48+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1071,6 +1071,27 @@
    "tags": [],
    "first_seen": "2026-11-13T08:25:48+00:00",
    "initial": true
+  },
+  {
+   "id": "TriEye|D2.67D",
+   "company": "TriEye",
+   "title": "FPV Pilot & Systems Integration Specialist",
+   "url": "https://trieye.tech/careers/",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Development & Engineering",
+   "posted": "2026-12-06T10:54:05Z",
+   "score": 41,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "גלאים"
+   ],
+   "first_seen": "2026-12-06T11:16:48+00:00"
   },
   {
    "id": "KLA (Orbotech)|2638737",
@@ -15045,13 +15066,13 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19482",
+   "id": "Elbit Systems|20828",
    "company": "Elbit Systems",
-   "title": "הנדסאי.ת ייצור",
-   "url": "https://elbitsystemscareer.com/job/?jid=19482",
-   "location": "Sharon, Israel",
+   "title": "הנדסאי.ת לתחזוקת מתקני בדיקה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20828",
+   "location": "Shfela, Israel",
    "department": "יבשה ותעש",
-   "posted": "2025-05-21T07:46:00",
+   "posted": "2026-07-08T08:46:00",
    "score": 1,
    "reasons": [
     "משרת טכנאי/הנדסאי"
@@ -15064,13 +15085,13 @@
    "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
-   "id": "Elbit Systems|20828",
+   "id": "Elbit Systems|19482",
    "company": "Elbit Systems",
-   "title": "הנדסאי.ת לתחזוקת מתקני בדיקה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20828",
-   "location": "Shfela, Israel",
+   "title": "הנדסאי.ת ייצור",
+   "url": "https://elbitsystemscareer.com/job/?jid=19482",
+   "location": "Sharon, Israel",
    "department": "יבשה ותעש",
-   "posted": "2026-07-08T08:46:00",
+   "posted": "2025-05-21T07:46:00",
    "score": 1,
    "reasons": [
     "משרת טכנאי/הנדסאי"
@@ -15247,26 +15268,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19985",
-   "company": "Elbit Systems",
-   "title": "ראש.ת תחום מערכות אלקטרומכניות",
-   "url": "https://elbitsystemscareer.com/job/?jid=19985",
-   "location": "Sharon, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-02-03T11:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20770",
    "company": "Elbit Systems",
    "title": "קניין.ית טכנולוגי.ת",
@@ -15277,6 +15278,26 @@
    "score": 1,
    "reasons": [
     "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19985",
+   "company": "Elbit Systems",
+   "title": "ראש.ת תחום מערכות אלקטרומכניות",
+   "url": "https://elbitsystemscareer.com/job/?jid=19985",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-02-03T11:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -15452,26 +15473,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19346",
-   "company": "Elbit Systems",
-   "title": "Operations Quality Inspector",
-   "url": "https://elbitsystemscareer.com/job/?jid=19346",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2025-03-27T01:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20508",
    "company": "Elbit Systems",
    "title": "Mechanical Quality Inspector",
@@ -15482,6 +15483,26 @@
    "score": 1,
    "reasons": [
     "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19346",
+   "company": "Elbit Systems",
+   "title": "Operations Quality Inspector",
+   "url": "https://elbitsystemscareer.com/job/?jid=19346",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2025-03-27T01:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -15534,26 +15555,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20556",
-   "company": "Elbit Systems",
-   "title": "Head of Quality – Electronics Manufacturing Center",
-   "url": "https://elbitsystemscareer.com/job/?jid=20556",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-05-27T09:46:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19811",
    "company": "Elbit Systems",
    "title": "Design for Testability (DFT) Engineer",
@@ -15565,6 +15566,26 @@
    "reasons": [
     "בדיקות/אינטגרציה",
     "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|20556",
+   "company": "Elbit Systems",
+   "title": "Head of Quality – Electronics Manufacturing Center",
+   "url": "https://elbitsystemscareer.com/job/?jid=20556",
+   "location": "Shfela, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-05-27T09:46:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
    ],
    "kind": "full",
    "tags": [
@@ -28878,24 +28899,6 @@
    "initial": true
   },
   {
-   "id": "Orbit|3D.B67",
-   "company": "Orbit",
-   "title": "Operation Quality Team Leader",
-   "url": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operation-quality-team-leader/3D.B67",
-   "location": "Netanya, Israel",
-   "department": "Quality",
-   "posted": "2026-10-25T09:15:03Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-13T08:25:48+00:00",
-   "initial": true
-  },
-  {
    "id": "Orbit|58.370",
    "company": "Orbit",
    "title": "Program Manager",
@@ -32584,6 +32587,23 @@
    "first_seen": "2026-11-30T17:45:22+00:00"
   },
   {
+   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "company": "Credo",
+   "title": "Senior Material Buyer",
+   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:15:41.937179Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T22:30:35+00:00"
+  },
+  {
    "id": "Credo|ab050a05-71e6-44c0-ad3f-d081cac2d755",
    "company": "Credo",
    "title": "Senior Buyer",
@@ -32594,23 +32614,6 @@
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-30T22:30:35+00:00"
-  },
-  {
-   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "company": "Credo",
-   "title": "Senior Material Buyer",
-   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "location": "Modiin Office, Israel",
-   "department": "43100 IL Operations",
-   "posted": "2026-11-30T22:15:41.937179Z",
-   "score": 1,
-   "reasons": [
     "משרה בכירה",
     "תחום פחות רלוונטי"
    ],
