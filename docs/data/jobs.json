@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:06:27+00:00",
+ "updated": "2026-12-06T13:57:24+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -9381,6 +9381,26 @@
    "first_seen": "2026-11-12T11:34:35+00:00"
   },
   {
+   "id": "Elbit Systems|20530",
+   "company": "Elbit Systems",
+   "title": "עובד.ת משק ואחזקה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20530",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-05-20T03:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 12+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|21105",
    "company": "Elbit Systems",
    "title": "Configuration and Engineering Information Team Leade",
@@ -13828,26 +13848,6 @@
     "Python",
     "עבודת מעבדה",
     "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20530",
-   "company": "Elbit Systems",
-   "title": "עובד.ת משק ואחזקה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20530",
-   "location": "Sharon, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-05-20T03:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 12+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -33141,6 +33141,26 @@
     "דימות"
    ],
    "first_seen": "2026-12-06T13:02:25+00:00"
+  },
+  {
+   "id": "Elbit Systems|21288",
+   "company": "Elbit Systems",
+   "title": "מהנדס.ת אינטגרציה ובדיקות מערכת מנוסה",
+   "url": "https://elbitsystemscareer.com/job/?jid=21288",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-12-06T10:46:00",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-06T13:57:24+00:00"
   }
  ]
 }
