@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:00:24+00:00",
+ "updated": "2026-12-06T13:02:25+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -9399,6 +9399,26 @@
    "first_seen": "2026-11-12T11:34:35+00:00"
   },
   {
+   "id": "Elbit Systems|20530",
+   "company": "Elbit Systems",
+   "title": "עובד.ת משק ואחזקה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20530",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-05-20T03:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 12+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|21105",
    "company": "Elbit Systems",
    "title": "Configuration and Engineering Information Team Leade",
@@ -13846,26 +13866,6 @@
     "Python",
     "עבודת מעבדה",
     "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20530",
-   "company": "Elbit Systems",
-   "title": "עובד.ת משק ואחזקה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20530",
-   "location": "Sharon, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-05-20T03:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 12+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -32453,6 +32453,23 @@
    "first_seen": "2026-11-30T17:45:22+00:00"
   },
   {
+   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "company": "Credo",
+   "title": "Senior Material Buyer",
+   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:15:41.937179Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T22:30:35+00:00"
+  },
+  {
    "id": "Credo|ab050a05-71e6-44c0-ad3f-d081cac2d755",
    "company": "Credo",
    "title": "Senior Buyer",
@@ -32463,23 +32480,6 @@
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-30T22:30:35+00:00"
-  },
-  {
-   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "company": "Credo",
-   "title": "Senior Material Buyer",
-   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "location": "Modiin Office, Israel",
-   "department": "43100 IL Operations",
-   "posted": "2026-11-30T22:15:41.937179Z",
-   "score": 1,
-   "reasons": [
     "משרה בכירה",
     "תחום פחות רלוונטי"
    ],
@@ -33160,6 +33160,25 @@
     "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-12-06T12:04:02+00:00"
+  },
+  {
+   "id": "HP Indigo|3171574-1",
+   "company": "HP Indigo",
+   "title": "Software Developer",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Software-Developer_3171574-1",
+   "location": "Ness Ziona, Center District, Israel",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-12-06T13:02:25+00:00"
   }
  ]
 }
