@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:25:29+00:00",
+ "updated": "2026-12-07T01:27:33+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -8496,6 +8496,23 @@
    "first_seen": "2026-12-04T17:56:20+00:00"
   },
   {
+   "id": "Applied Materials|R2634768",
+   "company": "Applied Materials",
+   "title": "Software Support Engineer Tier 3",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Software-Support-Engineer-Tier-3_R2634768",
+   "location": "Rehovot,ISR",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה"
+   ],
+   "first_seen": "2026-12-07T01:27:33+00:00"
+  },
+  {
    "id": "Elbit Systems|19290",
    "company": "Elbit Systems",
    "title": "Senior System Engineer (Optical Communications)- Relocation",
@@ -15687,26 +15704,6 @@
    "initial": true
   },
   {
-   "id": "KLA (Orbotech)|2640641",
-   "company": "KLA (Orbotech)",
-   "title": "Electrical, Electronics & Control Systems Practical Engineer",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Yavne-Israel/Electrical--Electronics---Control-Systems-Practical-Engineer_2640641",
-   "location": "Yavne, Israel",
-   "department": "",
-   "posted": "Posted 20 Days Ago",
-   "score": 1,
-   "reasons": [
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "KLA (Orbotech)|2640331-1",
    "company": "KLA (Orbotech)",
    "title": "Electrical Practical Engineer",
@@ -16528,27 +16525,6 @@
    "initial": true
   },
   {
-   "id": "Applied Materials|R2631360",
-   "company": "Applied Materials",
-   "title": "Installation Manager - Israel",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Kiryat-GatISR/Installation-Manager---Israel_R2631360",
-   "location": "Kiryat Gat,ISR",
-   "department": "",
-   "posted": "Posted 19 Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Applied Materials|R2628115",
    "company": "Applied Materials",
    "title": "Mechanical Suppliers Engineer",
@@ -16771,27 +16747,6 @@
    "reasons": [
     "בדיקות/אינטגרציה",
     "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Applied Materials|R2519332",
-   "company": "Applied Materials",
-   "title": "Customer support technician Migdal Haemek",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Mig-HaemekISR/Customer-support-technician_R2519332",
-   "location": "Mig Ha'emek,ISR",
-   "department": "",
-   "posted": "Posted 26 Days Ago",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
    ],
    "kind": "full",
    "tags": [
@@ -17245,26 +17200,6 @@
    "initial": true
   },
   {
-   "id": "Applied Materials|R2628900",
-   "company": "Applied Materials",
-   "title": "Cable Design Engineer",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Cable-Design-Engineer_R2628900",
-   "location": "Rehovot,ISR",
-   "department": "",
-   "posted": "Posted 19 Days Ago",
-   "score": 1,
-   "reasons": [
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Applied Materials|R2631900",
    "company": "Applied Materials",
    "title": "Talent Acquisition Partner- 1 Year Temp",
@@ -17366,27 +17301,6 @@
     "Python",
     "עבודת מעבדה",
     "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Applied Materials|R2630023",
-   "company": "Applied Materials",
-   "title": "Embedded Linux Software Engineer",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Embedded-Linux-Software-Engineer_R2630023",
-   "location": "Rehovot,ISR",
-   "department": "",
-   "posted": "Posted 12 Days Ago",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -33219,6 +33133,27 @@
    "kind": "full",
    "tags": [],
    "first_seen": "2026-12-06T21:56:46+00:00"
+  },
+  {
+   "id": "Applied Materials|R2634004",
+   "company": "Applied Materials",
+   "title": "R&D Project Manager",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/R-D-Project-Manager_R2634004",
+   "location": "Rehovot,ISR",
+   "department": "",
+   "posted": "Posted Yesterday",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה"
+   ],
+   "first_seen": "2026-12-07T01:27:33+00:00"
   }
  ]
 }
