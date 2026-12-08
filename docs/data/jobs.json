@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:17:44+00:00",
+ "updated": "2026-12-08T10:19:33+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -2747,27 +2747,6 @@
    "location": "Bar-Lev Industrial Zone, Israel",
    "department": "כלי טיס",
    "posted": "2026-06-18T04:16:00",
-   "score": 25,
-   "reasons": [
-    "משרת סטודנט",
-    "עבודת מעבדה"
-   ],
-   "kind": "student",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21020",
-   "company": "Elbit Systems",
-   "title": "Software Engineer Student",
-   "url": "https://elbitsystemscareer.com/job/?jid=21020",
-   "location": "Haifa, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-09-06T08:46:00",
    "score": 25,
    "reasons": [
     "משרת סטודנט",
@@ -7115,24 +7094,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20656",
-   "company": "Elbit Systems",
-   "title": "Mechanical Production Planner",
-   "url": "https://elbitsystemscareer.com/job/?jid=20656",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-06-11T11:16:00",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19251",
    "company": "Elbit Systems",
    "title": "בוחנ.ת איכות",
@@ -8538,27 +8499,6 @@
    "first_seen": "2026-12-07T12:21:09+00:00"
   },
   {
-   "id": "Elbit Systems|20733",
-   "company": "Elbit Systems",
-   "title": "System Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20733",
-   "location": "Haifa, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-06-25T08:46:00",
-   "score": 5,
-   "reasons": [
-    "הנדסת מערכות",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19290",
    "company": "Elbit Systems",
    "title": "Senior System Engineer (Optical Communications)- Relocation",
@@ -8573,6 +8513,27 @@
     "Python",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|20733",
+   "company": "Elbit Systems",
+   "title": "System Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=20733",
+   "location": "Haifa, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-06-25T08:46:00",
+   "score": 5,
+   "reasons": [
+    "הנדסת מערכות",
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -9092,6 +9053,28 @@
    "initial": true
   },
   {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/c980d794-a1c8-41c3-ae2c-730e1260831e",
+   "company": "Mobileye",
+   "title": "Reinforcement Learning Researcher Learnedpolicy Group",
+   "url": "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/c980d794-a1c8-41c3-ae2c-730e1260831e",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 3,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
    "id": "NVIDIA|JR2018752",
    "company": "NVIDIA",
    "title": "Interconnect Hardware Characterization Engineer",
@@ -9403,6 +9386,26 @@
    "kind": "full",
    "tags": [],
    "first_seen": "2026-11-12T11:34:35+00:00"
+  },
+  {
+   "id": "Elbit Systems|21091",
+   "company": "Elbit Systems",
+   "title": "Experienced Systems Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=21091",
+   "location": "North, Israel",
+   "department": "GLOBAL OPERATIONS",
+   "posted": "2026-10-06T07:16:00",
+   "score": 1,
+   "reasons": [
+    "הנדסת מערכות",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "Elbit Systems|20212",
@@ -31878,23 +31881,6 @@
    "first_seen": "2026-11-30T17:45:22+00:00"
   },
   {
-   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "company": "Credo",
-   "title": "Senior Material Buyer",
-   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "location": "Modiin Office, Israel",
-   "department": "43100 IL Operations",
-   "posted": "2026-11-30T22:15:41.937179Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-30T22:30:35+00:00"
-  },
-  {
    "id": "Credo|ab050a05-71e6-44c0-ad3f-d081cac2d755",
    "company": "Credo",
    "title": "Senior Buyer",
@@ -31905,6 +31891,23 @@
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T22:30:35+00:00"
+  },
+  {
+   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "company": "Credo",
+   "title": "Senior Material Buyer",
+   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:15:41.937179Z",
+   "score": 1,
+   "reasons": [
     "משרה בכירה",
     "תחום פחות רלוונטי"
    ],
@@ -32900,6 +32903,49 @@
     "ירושלים"
    ],
    "first_seen": "2026-12-08T09:11:36+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/experienced-c-software-developer/e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
+   "company": "Mobileye",
+   "title": "Experienced C Software Developer",
+   "url": "https://careers.mobileye.com/jobs/experienced-c-software-developer/e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-08T10:19:33+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/experienced-software-integrator/fec448b2-aa0a-47c3-ab5d-69f039d5839c",
+   "company": "Mobileye",
+   "title": "Experienced Software Integrator",
+   "url": "https://careers.mobileye.com/jobs/experienced-software-integrator/fec448b2-aa0a-47c3-ab5d-69f039d5839c",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-08T10:19:33+00:00"
   }
  ]
 }
