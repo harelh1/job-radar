@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:51:55+00:00",
+ "updated": "2026-12-08T16:53:55+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1113,25 +1113,6 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
-  },
-  {
-   "id": "Intel|JR0289420",
-   "company": "Intel",
-   "title": "CPU Physical Design Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/CPU-Physical-Design-Engineer_JR0289420",
-   "location": "Israel, Haifa, Israel, Petah-Tikva",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 40,
-   "reasons": [
-    "פיזיקה",
-    "Python"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-01T13:34:40+00:00"
   },
   {
    "id": "Elbit Systems|21275",
@@ -25294,6 +25275,26 @@
    "initial": true
   },
   {
+   "id": "Intel|JR0288605",
+   "company": "Intel",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605",
+   "location": "Israel, Kiryat-Gat",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
    "id": "HP Indigo|3170651-1",
    "company": "HP Indigo",
    "title": "Executive Assistant & Project Management",
@@ -31822,23 +31823,6 @@
    "first_seen": "2026-11-30T17:45:22+00:00"
   },
   {
-   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "company": "Credo",
-   "title": "Senior Material Buyer",
-   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
-   "location": "Modiin Office, Israel",
-   "department": "43100 IL Operations",
-   "posted": "2026-11-30T22:15:41.937179Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-30T22:30:35+00:00"
-  },
-  {
    "id": "Credo|ab050a05-71e6-44c0-ad3f-d081cac2d755",
    "company": "Credo",
    "title": "Senior Buyer",
@@ -31849,6 +31833,23 @@
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-30T22:30:35+00:00"
+  },
+  {
+   "id": "Credo|ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "company": "Credo",
+   "title": "Senior Material Buyer",
+   "url": "https://credo.careers.hibob.com/jobs/ff3fb247-6b61-4fbd-857e-dea20394a741",
+   "location": "Modiin Office, Israel",
+   "department": "43100 IL Operations",
+   "posted": "2026-11-30T22:15:41.937179Z",
+   "score": 1,
+   "reasons": [
     "משרה בכירה",
     "תחום פחות רלוונטי"
    ],
