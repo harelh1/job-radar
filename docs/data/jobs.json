@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:54:40+00:00",
+ "updated": "2026-12-08T16:49:47+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -32928,6 +32928,27 @@
     "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-12-08T14:48:44+00:00"
+  },
+  {
+   "id": "Marvell|2605534",
+   "company": "Marvell",
+   "title": "Staff Engineer, Physical Design",
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/IL---Petah-Tikva/Staff-Engineer--Physical-Design_2605534",
+   "location": "IL - Petah Tikva",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "פיזיקה",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-08T16:49:47+00:00"
   }
  ]
 }
