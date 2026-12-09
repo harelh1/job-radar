@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:52:38+00:00",
+ "updated": "2026-12-09T14:34:15+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -4544,6 +4544,28 @@
    "initial": true
   },
   {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/research-engineer-applied-ai-multimodal-models/603cb801-760e-4155-be2c-f7f8951d75dc",
+   "company": "Mobileye",
+   "title": "Research Engineer Applied Ai Multimodal Models",
+   "url": "https://careers.mobileye.com/jobs/research-engineer-applied-ai-multimodal-models/603cb801-760e-4155-be2c-f7f8951d75dc",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 17,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-23T09:39:02+00:00"
+  },
+  {
    "id": "Elbit Systems|19022",
    "company": "Elbit Systems",
    "title": "System Engineer",
@@ -5524,6 +5546,29 @@
    "first_seen": "2026-11-30T19:48:51+00:00"
   },
   {
+   "id": "Elbit Systems|20867",
+   "company": "Elbit Systems",
+   "title": "מהנדס.ת ולידציה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20867",
+   "location": "Shfela, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-07-08T08:46:00",
+   "score": 10,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "MATLAB",
+    "Python",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20776",
    "company": "Elbit Systems",
    "title": "Analysis Engineer",
@@ -5648,29 +5693,6 @@
    "score": 10,
    "reasons": [
     "מוליכים למחצה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20867",
-   "company": "Elbit Systems",
-   "title": "מהנדס.ת ולידציה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20867",
-   "location": "Shfela, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-07-08T08:46:00",
-   "score": 10,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "MATLAB",
-    "Python",
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -7442,24 +7464,6 @@
    "location": "Sharon, Israel",
    "department": "יבשה ותעש",
    "posted": "2025-12-04T08:16:00",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|19661",
-   "company": "Elbit Systems",
-   "title": "מהנדס.ת יצור",
-   "url": "https://elbitsystemscareer.com/job/?jid=19661",
-   "location": "Center, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-01-12T10:46:00",
    "score": 6,
    "reasons": [],
    "kind": "full",
@@ -15259,27 +15263,6 @@
    "score": 1,
    "reasons": [
     "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|19811",
-   "company": "Elbit Systems",
-   "title": "Design for Testability (DFT) Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=19811",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2025-05-12T10:46:00",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -27800,27 +27783,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21152",
-   "company": "Elbit Systems",
-   "title": "System Architect",
-   "url": "https://elbitsystemscareer.com/job/?jid=21152",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-10-25T10:16:00",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-12T08:52:37+00:00"
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/hardware-lab-technician/58a5fc1c-dc5c-4ac3-958e-f814eb8a5271",
    "company": "Mobileye",
    "title": "Hardware Lab Technician",
@@ -32739,28 +32701,6 @@
    "first_seen": "2026-12-08T09:11:36+00:00"
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/cloud-full-stack-developer/81fb47f0-20eb-4195-be9d-c311dad5ddfa",
-   "company": "Mobileye",
-   "title": "Cloud Full Stack Developer",
-   "url": "https://careers.mobileye.com/jobs/cloud-full-stack-developer/81fb47f0-20eb-4195-be9d-c311dad5ddfa",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-12-08T09:11:36+00:00"
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/experienced-c-software-developer/e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
    "company": "Mobileye",
    "title": "Experienced C Software Developer",
@@ -33030,6 +32970,48 @@
     "ירושלים"
    ],
    "first_seen": "2026-12-09T12:44:26+00:00"
+  },
+  {
+   "id": "Elbit Systems|21286",
+   "company": "Elbit Systems",
+   "title": "מפעיל CNC",
+   "url": "https://elbitsystemscareer.com/job/?jid=21286",
+   "location": "South, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-11-29T03:16:00",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-09T14:34:15+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/it-procurement-and-budget-coordinator/dcc325d9-39cb-4c8d-bd60-7accbd60e891",
+   "company": "Mobileye",
+   "title": "It Procurement And Budget Coordinator",
+   "url": "https://careers.mobileye.com/jobs/it-procurement-and-budget-coordinator/dcc325d9-39cb-4c8d-bd60-7accbd60e891",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-09T14:34:15+00:00"
   }
  ]
 }
