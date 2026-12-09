@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:27:25+00:00",
+ "updated": "2026-12-09T09:23:44+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -2441,6 +2441,28 @@
    "first_seen": "2026-12-02T12:00:55+00:00"
   },
   {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/control-algorithms-engineer/06289ebe-d521-4dcd-81a8-a1b388367ecd",
+   "company": "Mobileye",
+   "title": "Control Algorithms Engineer",
+   "url": "https://careers.mobileye.com/jobs/control-algorithms-engineer/06289ebe-d521-4dcd-81a8-a1b388367ecd",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 27,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-02T14:05:52+00:00"
+  },
+  {
    "id": "Elbit Systems|21179",
    "company": "Elbit Systems",
    "title": "Physicist",
@@ -2887,28 +2909,6 @@
     "ירושלים"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/soc-analyst-student-position/fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
-   "company": "Mobileye",
-   "title": "Soc Analyst Student Position",
-   "url": "https://careers.mobileye.com/jobs/soc-analyst-student-position/fa8e04f5-58b3-49be-87a3-5dcc561fd48c",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 25,
-   "reasons": [
-    "משרת סטודנט",
-    "עבודת מעבדה"
-   ],
-   "kind": "student",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
   },
   {
    "id": "SCD|סטודנט/ית לייצור",
@@ -5290,6 +5290,27 @@
     "פוטוניקה"
    ],
    "first_seen": "2026-12-01T13:34:40+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/machine-learning-algorithm-engineer-learnedpolicy-group/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+   "company": "Mobileye",
+   "title": "Machine Learning Algorithm Engineer Learnedpolicy Group",
+   "url": "https://careers.mobileye.com/jobs/machine-learning-algorithm-engineer-learnedpolicy-group/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 13,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-09T09:23:44+00:00"
   },
   {
    "id": "Elbit Systems|20000",
@@ -8989,51 +9010,6 @@
    "initial": true
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/998b921e-04c5-4aef-b86d-1c13d518e53c",
-   "company": "Mobileye",
-   "title": "Reinforcement Learning Researcher Learnedpolicy Group",
-   "url": "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/998b921e-04c5-4aef-b86d-1c13d518e53c",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 3,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/c980d794-a1c8-41c3-ae2c-730e1260831e",
-   "company": "Mobileye",
-   "title": "Reinforcement Learning Researcher Learnedpolicy Group",
-   "url": "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-learnedpolicy-group/c980d794-a1c8-41c3-ae2c-730e1260831e",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 3,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
    "id": "NVIDIA|JR2018752",
    "company": "NVIDIA",
    "title": "Interconnect Hardware Characterization Engineer",
@@ -9179,10 +9155,10 @@
    "initial": true
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/deep-learning-algorithm-engineer-learnedpolicy-group/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+   "id": "Mobileye|https://careers.mobileye.com/jobs/reinforcement-learning-rl-researcher/998b921e-04c5-4aef-b86d-1c13d518e53c",
    "company": "Mobileye",
-   "title": "Deep Learning Algorithm Engineer Learnedpolicy Group",
-   "url": "https://careers.mobileye.com/jobs/deep-learning-algorithm-engineer-learnedpolicy-group/01a16cde-2ce4-4c80-a6df-fe56bc223816",
+   "title": "Reinforcement Learning Rl Researcher",
+   "url": "https://careers.mobileye.com/jobs/reinforcement-learning-rl-researcher/998b921e-04c5-4aef-b86d-1c13d518e53c",
    "location": "Israel",
    "department": "",
    "posted": "",
@@ -9198,7 +9174,29 @@
     "דימות",
     "ירושלים"
    ],
-   "first_seen": "2026-11-16T14:26:15+00:00"
+   "first_seen": "2026-12-09T09:23:44+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/reinforcement-learning-researcher-rl/c980d794-a1c8-41c3-ae2c-730e1260831e",
+   "company": "Mobileye",
+   "title": "Reinforcement Learning Researcher Rl",
+   "url": "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-rl/c980d794-a1c8-41c3-ae2c-730e1260831e",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 3,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-09T09:23:44+00:00"
   },
   {
    "id": "Elbit Systems|20579",
@@ -14794,13 +14792,13 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20828",
+   "id": "Elbit Systems|19482",
    "company": "Elbit Systems",
-   "title": "הנדסאי.ת לתחזוקת מתקני בדיקה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20828",
-   "location": "Shfela, Israel",
+   "title": "הנדסאי.ת ייצור",
+   "url": "https://elbitsystemscareer.com/job/?jid=19482",
+   "location": "Sharon, Israel",
    "department": "יבשה ותעש",
-   "posted": "2026-07-08T08:46:00",
+   "posted": "2025-05-21T07:46:00",
    "score": 1,
    "reasons": [
     "משרת טכנאי/הנדסאי"
@@ -14813,13 +14811,13 @@
    "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
-   "id": "Elbit Systems|19482",
+   "id": "Elbit Systems|20828",
    "company": "Elbit Systems",
-   "title": "הנדסאי.ת ייצור",
-   "url": "https://elbitsystemscareer.com/job/?jid=19482",
-   "location": "Sharon, Israel",
+   "title": "הנדסאי.ת לתחזוקת מתקני בדיקה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20828",
+   "location": "Shfela, Israel",
    "department": "יבשה ותעש",
-   "posted": "2025-05-21T07:46:00",
+   "posted": "2026-07-08T08:46:00",
    "score": 1,
    "reasons": [
     "משרת טכנאי/הנדסאי"
@@ -14996,26 +14994,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20770",
-   "company": "Elbit Systems",
-   "title": "קניין.ית טכנולוגי.ת",
-   "url": "https://elbitsystemscareer.com/job/?jid=20770",
-   "location": "North, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-07-01T01:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19985",
    "company": "Elbit Systems",
    "title": "ראש.ת תחום מערכות אלקטרומכניות",
@@ -15026,6 +15004,26 @@
    "score": 1,
    "reasons": [
     "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|20770",
+   "company": "Elbit Systems",
+   "title": "קניין.ית טכנולוגי.ת",
+   "url": "https://elbitsystemscareer.com/job/?jid=20770",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-07-01T01:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -15179,26 +15177,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20508",
-   "company": "Elbit Systems",
-   "title": "Mechanical Quality Inspector",
-   "url": "https://elbitsystemscareer.com/job/?jid=20508",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-05-18T12:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19346",
    "company": "Elbit Systems",
    "title": "Operations Quality Inspector",
@@ -15209,6 +15187,26 @@
    "score": 1,
    "reasons": [
     "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|20508",
+   "company": "Elbit Systems",
+   "title": "Mechanical Quality Inspector",
+   "url": "https://elbitsystemscareer.com/job/?jid=20508",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-05-18T12:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 10+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -15241,6 +15239,26 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|20556",
+   "company": "Elbit Systems",
+   "title": "Head of Quality – Electronics Manufacturing Center",
+   "url": "https://elbitsystemscareer.com/job/?jid=20556",
+   "location": "Shfela, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-05-27T09:46:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|19811",
    "company": "Elbit Systems",
    "title": "Design for Testability (DFT) Engineer",
@@ -15252,26 +15270,6 @@
    "reasons": [
     "בדיקות/אינטגרציה",
     "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20556",
-   "company": "Elbit Systems",
-   "title": "Head of Quality – Electronics Manufacturing Center",
-   "url": "https://elbitsystemscareer.com/job/?jid=20556",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-05-27T09:46:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
    ],
    "kind": "full",
    "tags": [
@@ -18399,6 +18397,29 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/senior-data-ml-engineer-3d-perception-team/0d17f0b5-29db-4e7e-8688-08f69d91ad0f",
+   "company": "Mobileye",
+   "title": "Senior Data Ml Engineer 3D Perception Team",
+   "url": "https://careers.mobileye.com/jobs/senior-data-ml-engineer-3d-perception-team/0d17f0b5-29db-4e7e-8688-08f69d91ad0f",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "Mobileye|https://careers.mobileye.com/jobs/senior-deep-learning-researcher/aed812a3-0f66-4ec1-baf9-a0bbb4e9c8d2",
@@ -26711,6 +26732,42 @@
    "tags": [],
    "first_seen": "2026-11-09T20:38:42+00:00",
    "initial": true
+  },
+  {
+   "id": "Innoviz|CA.47E",
+   "company": "Innoviz",
+   "title": "Business Development Director – Defense Industry (DC Metropolitan Area - Remote)",
+   "url": "https://innoviz.tech/careers-3/co/usa/CA.47E/business-development-director-defense-industry-dc-metropolitan-area-remote/all",
+   "location": "Santa Clara, US",
+   "department": "Business",
+   "posted": "2026-12-09T08:25:08Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון",
+    "דורש סיווג ביטחוני"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-09T20:38:42+00:00"
+  },
+  {
+   "id": "Innoviz|BE.47D",
+   "company": "Innoviz",
+   "title": "Field Application Engineer (FAE) - Munich, Germany",
+   "url": "https://innoviz.tech/careers-3/co/germany/BE.47D/field-application-engineer-fae-munich-germany",
+   "location": "Munich, DE",
+   "department": "Business",
+   "posted": "2026-12-09T01:40:35Z",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-09T20:38:42+00:00"
   },
   {
    "id": "Elbit Systems|21184",
