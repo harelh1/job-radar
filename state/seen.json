@@ -637,7 +637,11 @@
    "21300": "2026-12-09T09:25:51+00:00",
    "21303": "2026-12-09T09:25:51+00:00",
    "21304": "2026-12-09T09:25:51+00:00",
-   "21305": "2026-12-09T11:09:21+00:00"
+   "21305": "2026-12-09T11:09:21+00:00",
+   "21302": "2026-12-09T12:44:26+00:00",
+   "21297": "2026-12-09T12:44:26+00:00",
+   "21301": "2026-12-09T12:44:26+00:00",
+   "21296": "2026-12-09T12:44:26+00:00"
   },
   "KLA (Orbotech)": {
    "2638257-1": "2026-11-09T20:02:53+00:00",
@@ -1889,7 +1893,8 @@
    "https://careers.mobileye.com/jobs/senior-information-systems-engineer/77fd426c-ce10-4ac5-a2ad-7c8714d1e70e": "2026-12-09T07:21:22+00:00",
    "https://careers.mobileye.com/jobs/machine-learning-algorithm-engineer-learnedpolicy-group/01a16cde-2ce4-4c80-a6df-fe56bc223816": "2026-12-09T09:23:44+00:00",
    "https://careers.mobileye.com/jobs/reinforcement-learning-rl-researcher/998b921e-04c5-4aef-b86d-1c13d518e53c": "2026-12-09T09:23:44+00:00",
-   "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-rl/c980d794-a1c8-41c3-ae2c-730e1260831e": "2026-12-09T09:23:44+00:00"
+   "https://careers.mobileye.com/jobs/reinforcement-learning-researcher-rl/c980d794-a1c8-41c3-ae2c-730e1260831e": "2026-12-09T09:23:44+00:00",
+   "https://careers.mobileye.com/jobs/algorithm-engineer-senior-technical-expert-objects-perception/ce22c16f-c334-44d8-b90d-42605528f676": "2026-12-09T12:44:26+00:00"
   },
   "Tower Semiconductor": {
    "https://careers.towersemi.com/job-description?job_id=9734": "2026-11-09T20:02:53+00:00",
