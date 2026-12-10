@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:09:27+00:00",
+ "updated": "2026-12-10T09:11:32+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -2943,6 +2943,25 @@
    "tags": [],
    "first_seen": "2026-11-13T08:25:48+00:00",
    "initial": true
+  },
+  {
+   "id": "Intel|JR0289701",
+   "company": "Intel",
+   "title": "Layout Student",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Layout-Student_JR0289701",
+   "location": "Israel, Haifa",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 25,
+   "reasons": [
+    "משרת סטודנט",
+    "עבודת מעבדה"
+   ],
+   "kind": "student",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-01T11:34:20+00:00"
   },
   {
    "id": "Elbit Systems|19915",
@@ -30816,6 +30835,27 @@
    "first_seen": "2026-11-25T13:35:59+00:00"
   },
   {
+   "id": "Intel|JR0289545",
+   "company": "Intel",
+   "title": "Silicon Validation Engineering Manager",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Jerusalem/Silicon-Validation-Engineering-Manager_JR0289545",
+   "location": "Israel, Jerusalem, Israel, Haifa",
+   "department": "",
+   "posted": "Posted Yesterday",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "Python",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-25T13:35:59+00:00"
+  },
+  {
    "id": "Elbit Systems|21261",
    "company": "Elbit Systems",
    "title": "Incident Response Team Leader",
@@ -33055,6 +33095,28 @@
     "ירושלים"
    ],
    "first_seen": "2026-12-09T16:14:09+00:00"
+  },
+  {
+   "id": "Intel|JR0289839",
+   "company": "Intel",
+   "title": "FAB 28 Capital Strategic Planning data analyst - Msc Student position",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/FAB-28-Capital-Strategic-Planning-data-analyst---Msc-Student-position_JR0289839",
+   "location": "Israel, Kiryat-Gat",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "משרת סטודנט",
+    "Python",
+    "מיועד לתואר שני/דוקטורט",
+    "תחום פחות רלוונטי",
+    "מיועד לתואר מתקדם"
+   ],
+   "kind": "student",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-10T09:11:32+00:00"
   }
  ]
 }
