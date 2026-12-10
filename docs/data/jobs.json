@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:13:41+00:00",
+ "updated": "2026-12-10T09:15:47+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -8555,6 +8555,23 @@
    "first_seen": "2026-12-09T12:44:26+00:00"
   },
   {
+   "id": "Applied Materials|R2634567",
+   "company": "Applied Materials",
+   "title": "Supplier quality engineer",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Supplier-quality-engineer_R2634567",
+   "location": "Rehovot,ISR",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה"
+   ],
+   "first_seen": "2026-12-10T09:15:47+00:00"
+  },
+  {
    "id": "Elbit Systems|19290",
    "company": "Elbit Systems",
    "title": "Senior System Engineer (Optical Communications)- Relocation",
@@ -16394,26 +16411,6 @@
    "initial": true
   },
   {
-   "id": "Applied Materials|R2627114-1",
-   "company": "Applied Materials",
-   "title": "Motion & Control Supplier Engineer",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Motion---Control-Supplier-Engineer_R2627114-1",
-   "location": "Rehovot,ISR",
-   "department": "",
-   "posted": "Posted 11 Days Ago",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Applied Materials|R2621432",
    "company": "Applied Materials",
    "title": "Senior Frontend Developer",
@@ -16547,26 +16544,6 @@
     "עבודת מעבדה",
     "משרה בכירה",
     "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Applied Materials|R2623325",
-   "company": "Applied Materials",
-   "title": "Manufacturing Execution & Systems Eng",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Manufacturing-Execution---Systems-Eng_R2623325",
-   "location": "Rehovot,ISR",
-   "department": "",
-   "posted": "Posted 19 Days Ago",
-   "score": 1,
-   "reasons": [
-    "דורש 4+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -33117,6 +33094,47 @@
     "מוליכים למחצה"
    ],
    "first_seen": "2026-12-10T09:11:32+00:00"
+  },
+  {
+   "id": "Applied Materials|R2635187",
+   "company": "Applied Materials",
+   "title": "Indirect Engineering Buyer",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Indirect-Engineering-Buyer_R2635187",
+   "location": "Rehovot,ISR",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה"
+   ],
+   "first_seen": "2026-12-10T09:15:47+00:00"
+  },
+  {
+   "id": "Applied Materials|R2635171",
+   "company": "Applied Materials",
+   "title": "Emergency Response Team (ERT) Lead",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Emergency-Response-Team--ERT--Lead_R2635171",
+   "location": "Rehovot,ISR",
+   "department": "",
+   "posted": "Posted Yesterday",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה"
+   ],
+   "first_seen": "2026-12-10T09:15:47+00:00"
   }
  ]
 }
