@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:03:35+00:00",
+ "updated": "2026-12-10T09:09:27+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -9359,6 +9359,27 @@
    "first_seen": "2026-11-12T11:34:35+00:00"
   },
   {
+   "id": "Elbit Systems|20076",
+   "company": "Elbit Systems",
+   "title": "טכנאי.ת מנוסה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20076",
+   "location": "North, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-02-15T02:16:00",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20299",
    "company": "Elbit Systems",
    "title": "מהנדס פיתוח בכיר",
@@ -12960,27 +12981,6 @@
    "reasons": [
     "עבודת מעבדה",
     "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20076",
-   "company": "Elbit Systems",
-   "title": "טכנאי.ת מנוסה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20076",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-02-15T02:16:00",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
    ],
    "kind": "full",
    "tags": [
