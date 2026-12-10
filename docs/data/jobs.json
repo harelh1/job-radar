@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:11:32+00:00",
+ "updated": "2026-12-10T09:13:41+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -9066,6 +9066,26 @@
    "initial": true
   },
   {
+   "id": "Intel|JR0281401",
+   "company": "Intel",
+   "title": "Practical Engineering Student -  Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401",
+   "location": "Israel, Kiryat-Gat",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 3,
+   "reasons": [
+    "משרת סטודנט",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "student",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Quantum Machines|5F.274",
    "company": "Quantum Machines",
    "title": "System Engineer",
@@ -9083,26 +9103,6 @@
    "kind": "full",
    "tags": [
     "קוונטים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0281401",
-   "company": "Intel",
-   "title": "Practical Engineering Student -  Kiryat Gat",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student----Kiryat-Gat_JR0281401",
-   "location": "Israel, Kiryat-Gat",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 3,
-   "reasons": [
-    "משרת סטודנט",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "student",
-   "tags": [
-    "מוליכים למחצה"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
@@ -25263,6 +25263,151 @@
    "initial": true
   },
   {
+   "id": "Intel|JR0285888",
+   "company": "Intel",
+   "title": "Senior ASIC Verification Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-Verification-Engineer_JR0285888",
+   "location": "Israel, Haifa",
+   "department": "",
+   "posted": "Posted 29 Days Ago",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 6+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Intel|JR0285887",
+   "company": "Intel",
+   "title": "Senior ASIC DFT Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-DFT-Engineer_JR0285887",
+   "location": "Israel, Haifa",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 6+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Intel|JR0287568",
+   "company": "Intel",
+   "title": "Facilities Experienced Electrical Engineer - Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Facilities-Experienced-Electrical-Engineer---Kiryat-Gat_JR0287568",
+   "location": "Israel, Kiryat-Gat",
+   "department": "",
+   "posted": "Posted 14 Days Ago",
+   "score": 1,
+   "reasons": [
+    "דורש 12+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Intel|JR0287498",
+   "company": "Intel",
+   "title": "Senior Hardware Design Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Hardware-Design-Engineer_JR0287498",
+   "location": "Israel, Petah-Tikva",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Intel|JR0287497",
+   "company": "Intel",
+   "title": "Senior Signal Integrity Engineer (Hands-on)",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Signal-Integrity-Engineer--Hands-on-_JR0287497",
+   "location": "Israel, Petah-Tikva",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Intel|JR0289021",
+   "company": "Intel",
+   "title": "Project Cost Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Project-Cost-Engineer_JR0289021",
+   "location": "Israel, Kiryat-Gat",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Intel|JR0288605",
+   "company": "Intel",
+   "title": "Manufacturing Technician for Intel Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605",
+   "location": "Israel, Kiryat-Gat",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
    "id": "Quantum Machines|13.05B",
    "company": "Quantum Machines",
    "title": "Backend Tech Lead",
@@ -25621,151 +25766,6 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
-  },
-  {
-   "id": "Intel|JR0285888",
-   "company": "Intel",
-   "title": "Senior ASIC Verification Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-Verification-Engineer_JR0285888",
-   "location": "Israel, Haifa",
-   "department": "",
-   "posted": "Posted 29 Days Ago",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0285887",
-   "company": "Intel",
-   "title": "Senior ASIC DFT Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-DFT-Engineer_JR0285887",
-   "location": "Israel, Haifa",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0287568",
-   "company": "Intel",
-   "title": "Facilities Experienced Electrical Engineer - Kiryat Gat",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Facilities-Experienced-Electrical-Engineer---Kiryat-Gat_JR0287568",
-   "location": "Israel, Kiryat-Gat",
-   "department": "",
-   "posted": "Posted 14 Days Ago",
-   "score": 1,
-   "reasons": [
-    "דורש 12+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0287498",
-   "company": "Intel",
-   "title": "Senior Hardware Design Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Hardware-Design-Engineer_JR0287498",
-   "location": "Israel, Petah-Tikva",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0287497",
-   "company": "Intel",
-   "title": "Senior Signal Integrity Engineer (Hands-on)",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/Senior-Signal-Integrity-Engineer--Hands-on-_JR0287497",
-   "location": "Israel, Petah-Tikva",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0289021",
-   "company": "Intel",
-   "title": "Project Cost Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Project-Cost-Engineer_JR0289021",
-   "location": "Israel, Kiryat-Gat",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0288605",
-   "company": "Intel",
-   "title": "Manufacturing Technician for Intel Kiryat Gat",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Manufacturing-Technician-for-Intel-Kiryat-Gat_JR0288605",
-   "location": "Israel, Kiryat-Gat",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "Lumenis|2E.C6E",
@@ -30383,6 +30383,25 @@
    "first_seen": "2026-11-23T15:53:36+00:00"
   },
   {
+   "id": "Intel|JR0289426",
+   "company": "Intel",
+   "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
+   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426",
+   "location": "Israel, Kiryat-Gat",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "משרת סטודנט",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "student",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-11-24T07:59:38+00:00"
+  },
+  {
    "id": "Quantum Machines|E8.570",
    "company": "Quantum Machines",
    "title": "System Engineering Lead",
@@ -30400,25 +30419,6 @@
    "kind": "full",
    "tags": [
     "קוונטים"
-   ],
-   "first_seen": "2026-11-24T07:59:38+00:00"
-  },
-  {
-   "id": "Intel|JR0289426",
-   "company": "Intel",
-   "title": "Practical Engineering Student Working in Shifts - Kiryat Gat",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Practical-Engineering-Student-Working-in-Shifts---Kiryat-Gat_JR0289426",
-   "location": "Israel, Kiryat-Gat",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 1,
-   "reasons": [
-    "משרת סטודנט",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "student",
-   "tags": [
-    "מוליכים למחצה"
    ],
    "first_seen": "2026-11-24T07:59:38+00:00"
   },
