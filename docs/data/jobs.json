@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:06:02+00:00",
+ "updated": "2026-12-13T15:10:07+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -667,25 +667,6 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
-  },
-  {
-   "id": "Marvell|2604557",
-   "company": "Marvell",
-   "title": "Physical Design Intern",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Yokneam/Physical-Design-Intern_2604557",
-   "location": "Yokneam",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 51,
-   "reasons": [
-    "משרת סטודנט",
-    "פיזיקה"
-   ],
-   "kind": "student",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-15T09:26:05+00:00"
   },
   {
    "id": "OpticSolution|RYW73546",
