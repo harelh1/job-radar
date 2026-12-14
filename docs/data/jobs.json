@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:15:58+00:00",
+ "updated": "2026-12-14T23:18:05+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -8127,36 +8127,6 @@
     "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "MKS Ophir|R23070",
-   "company": "MKS Ophir",
-   "title": "Temporary Shipper/Receiver - מחסנאי/ת זמני/ת",
-   "url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersEMEA/job/Israel-Karmiel/Temporary-Shipper-Receiver------_R23070",
-   "location": "Israel Karmiel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-09T20:38:42+00:00",
-   "initial": true
-  },
-  {
-   "id": "MKS Ophir|R23069-1",
-   "company": "MKS Ophir",
-   "title": "Temporary Shipper/Receiver - מחסנאי/ת זמני/ת",
-   "url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersEMEA/job/Israel-Karmiel/Temporary-Shipper-Receiver------_R23069-1",
-   "location": "Israel Karmiel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-09T20:38:42+00:00",
    "initial": true
   },
   {
