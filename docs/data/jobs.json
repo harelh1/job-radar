@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:10:07+00:00",
+ "updated": "2026-12-14T05:33:26+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -791,29 +791,6 @@
    "tags": [
     "ביטחוני",
     "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "TriEye|60.867",
-   "company": "TriEye",
-   "title": "Applied Physics & EO Researcher",
-   "url": "https://trieye.tech/careers/co/tel-aviv/60.867/applied-physics-eo-researcher/all/",
-   "location": "Tel Aviv-Yafo, IL",
-   "department": "Innovation",
-   "posted": "2026-11-08T10:55:08Z",
-   "score": 47,
-   "reasons": [
-    "אלקטרו-אופטיקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "גלאים"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
@@ -2335,23 +2312,6 @@
    "tags": [],
    "first_seen": "2026-11-13T08:25:48+00:00",
    "initial": true
-  },
-  {
-   "id": "Orbit|B1.675",
-   "company": "Orbit",
-   "title": "סטודנט למחלקת ATE",
-   "url": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/--ate/B1.675",
-   "location": "Netanya, Israel",
-   "department": "Operations",
-   "posted": "2026-12-13T10:05:55Z",
-   "score": 28,
-   "reasons": [
-    "משרת סטודנט",
-    "Python"
-   ],
-   "kind": "student",
-   "tags": [],
-   "first_seen": "2026-12-03T12:02:53+00:00"
   },
   {
    "id": "Applied Materials|R2517464",
@@ -18121,31 +18081,6 @@
    "initial": true
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/integration-and-validation-architect/9094ef44-cd99-4b42-ad8d-eb5f99beb5b1",
-   "company": "Mobileye",
-   "title": "Integration And Validation Architect",
-   "url": "https://careers.mobileye.com/jobs/integration-and-validation-architect/9094ef44-cd99-4b42-ad8d-eb5f99beb5b1",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/mechanical-test-engineer/eb3dfa0f-563f-4734-824f-39c3ae88685e",
    "company": "Mobileye",
    "title": "Mechanical Test Engineer",
@@ -18455,30 +18390,6 @@
    "initial": true
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/senior-hardware-engineer-signal-integrity/d623a866-9435-4b6d-aab8-17b835a64509",
-   "company": "Mobileye",
-   "title": "Senior Hardware Engineer Signal Integrity",
-   "url": "https://careers.mobileye.com/jobs/senior-hardware-engineer-signal-integrity/d623a866-9435-4b6d-aab8-17b835a64509",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/senior-ic-test-engineer/6adda8cd-5563-4747-96de-305cd96ee5dd",
    "company": "Mobileye",
    "title": "Senior Ic Test Engineer",
@@ -18514,30 +18425,6 @@
    "score": 1,
    "reasons": [
     "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/senior-signal-integrity-engineerav-hardware/b7c55f83-ff0c-47ca-aaad-8acea30083a6",
-   "company": "Mobileye",
-   "title": "Senior Signal Integrity Engineerav Hardware",
-   "url": "https://careers.mobileye.com/jobs/senior-signal-integrity-engineerav-hardware/b7c55f83-ff0c-47ca-aaad-8acea30083a6",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
     "עבודת מעבדה",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
@@ -18787,30 +18674,6 @@
     "ירושלים"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/validation-engineer-embedded-system-integration-temporary-position-maternity-leave/f9789d96-131d-4fcb-820c-5ad0f5b53cc2",
-   "company": "Mobileye",
-   "title": "Validation Engineer Embedded System Integration Temporary Position Maternity Leave",
-   "url": "https://careers.mobileye.com/jobs/validation-engineer-embedded-system-integration-temporary-position-maternity-leave/f9789d96-131d-4fcb-820c-5ad0f5b53cc2",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
   },
   {
    "id": "Mobileye|https://careers.mobileye.com/jobs/execution-program-manager/8d09a950-7497-409c-a7d2-4a72458435de",
@@ -27045,54 +26908,6 @@
    "first_seen": "2026-11-11T21:46:27+00:00"
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/integration-and-validation-architect/0f1300dc-6177-4b40-a0c3-4678149293da",
-   "company": "Mobileye",
-   "title": "Integration And Validation Architect",
-   "url": "https://careers.mobileye.com/jobs/integration-and-validation-architect/0f1300dc-6177-4b40-a0c3-4678149293da",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-11T21:46:27+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/integration-and-validation-architect/7bbe8e79-e693-44df-a183-9f875f176d88",
-   "company": "Mobileye",
-   "title": "Integration And Validation Architect",
-   "url": "https://careers.mobileye.com/jobs/integration-and-validation-architect/7bbe8e79-e693-44df-a183-9f875f176d88",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-11T21:46:27+00:00"
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/senior-network-system-architect/76620f20-417e-4849-9d6f-51a7876695e3",
    "company": "Mobileye",
    "title": "Senior Network System Architect",
@@ -33187,6 +33002,44 @@
    "kind": "full",
    "tags": [],
    "first_seen": "2026-12-13T15:02:04+00:00"
+  },
+  {
+   "id": "Elbit Systems|18487",
+   "company": "Elbit Systems",
+   "title": "Production Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=18487",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2023-12-24T00:00:00",
+   "score": 1,
+   "reasons": [
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-14T05:33:26+00:00"
+  },
+  {
+   "id": "QuamCore|https://www.quamcore.com/careers/marketing-lead-brand-visibility/",
+   "company": "QuamCore",
+   "title": "Marketing Lead – Brand & Visibility",
+   "url": "https://www.quamcore.com/careers/marketing-lead-brand-visibility/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-12-14T05:33:26+00:00"
   }
  ]
 }
