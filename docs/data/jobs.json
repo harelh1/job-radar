@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:22:08+00:00",
+ "updated": "2026-12-15T16:51:13+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1876,6 +1876,29 @@
    "first_seen": "2026-11-23T09:39:02+00:00"
   },
   {
+   "id": "TriEye|E7.67E",
+   "company": "TriEye",
+   "title": "Electro Optics Technician",
+   "url": "https://trieye.tech/careers/co/tel-aviv/E7.67E/electro-optics-technician/all/",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Development & Engineering",
+   "posted": "2026-12-15T15:01:58Z",
+   "score": 30,
+   "reasons": [
+    "אלקטרו-אופטיקה בכותרת",
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "גלאים"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
    "id": "Elbit Systems|21190",
    "company": "Elbit Systems",
    "title": "System Engineer",
@@ -1886,28 +1909,6 @@
    "score": 29,
    "reasons": [
     "הנדסת מערכות",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20284",
-   "company": "Elbit Systems",
-   "title": "HW Validation and Integration engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20284",
-   "location": "Holon, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-03-31T02:46:00",
-   "score": 29,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
     "עבודת מעבדה"
    ],
    "kind": "full",
@@ -2293,6 +2294,26 @@
    "initial": true
   },
   {
+   "id": "OpticSolution|6385448R",
+   "company": "OpticSolution",
+   "title": "Process Engineer – Micro- and Nanofabrication",
+   "url": "https://careers-page.com/opticsolution/job/6385448R",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 28,
+   "reasons": [
+    "מוליכים למחצה",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
    "id": "Applied Materials|R2517464",
    "company": "Applied Materials",
    "title": "Electron Optics Devices Software Engineer",
@@ -2577,6 +2598,27 @@
    "first_seen": "2026-12-01T11:34:20+00:00"
   },
   {
+   "id": "Elbit Systems|20996",
+   "company": "Elbit Systems",
+   "title": "Software Engineer Student",
+   "url": "https://elbitsystemscareer.com/job/?jid=20996",
+   "location": "Haifa, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-09-02T07:16:00",
+   "score": 25,
+   "reasons": [
+    "משרת סטודנט",
+    "עבודת מעבדה"
+   ],
+   "kind": "student",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20636",
    "company": "Elbit Systems",
    "title": "System Engineer - Naval Systems",
@@ -2712,27 +2754,6 @@
     "הנדסת מערכות"
    ],
    "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20996",
-   "company": "Elbit Systems",
-   "title": "Software Engineer Student",
-   "url": "https://elbitsystemscareer.com/job/?jid=20996",
-   "location": "Haifa, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-09-02T07:16:00",
-   "score": 25,
-   "reasons": [
-    "משרת סטודנט",
-    "עבודת מעבדה"
-   ],
-   "kind": "student",
    "tags": [
     "ביטחוני",
     "אלקטרו-אופטיקה"
@@ -3342,29 +3363,6 @@
    "initial": true
   },
   {
-   "id": "OpticSolution|3W8W3V78",
-   "company": "OpticSolution",
-   "title": "Electro-Optics R&D Team Leader",
-   "url": "https://careers-page.com/opticsolution/job/3W8W3V78",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 22,
-   "reasons": [
-    "אלקטרו-אופטיקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
    "id": "Applied Materials|R2625298",
    "company": "Applied Materials",
    "title": "Algorithm Research Engineer",
@@ -3494,6 +3492,30 @@
    "first_seen": "2026-12-02T12:00:55+00:00"
   },
   {
+   "id": "Elbit Systems|20126",
+   "company": "Elbit Systems",
+   "title": "Hardware System Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=20126",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-02-25T03:16:00",
+   "score": 21,
+   "reasons": [
+    "הנדסת מערכות",
+    "רקע אלקטרו-אופטי",
+    "MATLAB",
+    "Python",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20316",
    "company": "Elbit Systems",
    "title": "סטודנט.ית לניהול פיננסי עסקי",
@@ -3586,30 +3608,6 @@
     "משרת סטודנט"
    ],
    "kind": "student",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20126",
-   "company": "Elbit Systems",
-   "title": "Hardware System Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20126",
-   "location": "Sharon, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-02-25T03:16:00",
-   "score": 21,
-   "reasons": [
-    "הנדסת מערכות",
-    "רקע אלקטרו-אופטי",
-    "MATLAB",
-    "Python",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
    "tags": [
     "ביטחוני",
     "אלקטרו-אופטיקה"
@@ -3886,6 +3884,25 @@
    "first_seen": "2026-12-03T12:02:53+00:00"
   },
   {
+   "id": "Elbit Systems|21306",
+   "company": "Elbit Systems",
+   "title": "מבקר.ת איכות ללא ניסיון",
+   "url": "https://elbitsystemscareer.com/job/?jid=21306",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-12-08T01:16:00",
+   "score": 21,
+   "reasons": [
+    "משרת סטודנט"
+   ],
+   "kind": "student",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
    "id": "Elbit Systems|21009",
    "company": "Elbit Systems",
    "title": "Radar System Engineer",
@@ -3975,6 +3992,26 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|21070",
+   "company": "Elbit Systems",
+   "title": "רכז.ת פיתוח ארגוני - משרה חלקית",
+   "url": "https://elbitsystemscareer.com/job/?jid=21070",
+   "location": "Center, Israel",
+   "department": "מטה החברה",
+   "posted": "2026-09-22T12:16:00",
+   "score": 19,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20974",
    "company": "Elbit Systems",
    "title": "Hardware Engineer",
@@ -4007,26 +4044,6 @@
    "reasons": [
     "חומרה/מעבדה",
     "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21070",
-   "company": "Elbit Systems",
-   "title": "רכז.ת פיתוח ארגוני - משרה חלקית",
-   "url": "https://elbitsystemscareer.com/job/?jid=21070",
-   "location": "Center, Israel",
-   "department": "מטה החברה",
-   "posted": "2026-09-22T12:16:00",
-   "score": 19,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות"
    ],
    "kind": "full",
    "tags": [
@@ -4540,28 +4557,6 @@
    "tags": [],
    "first_seen": "2026-11-09T20:38:42+00:00",
    "initial": true
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/research-engineer-model-interpretability-multimodal-ai/603cb801-760e-4155-be2c-f7f8951d75dc",
-   "company": "Mobileye",
-   "title": "Research Engineer Model Interpretability Multimodal Ai",
-   "url": "https://careers.mobileye.com/jobs/research-engineer-model-interpretability-multimodal-ai/603cb801-760e-4155-be2c-f7f8951d75dc",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 17,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-12-11T02:33:54+00:00"
   },
   {
    "id": "Elbit Systems|19022",
@@ -6644,6 +6639,44 @@
    "first_seen": "2026-12-14T23:15:58+00:00"
   },
   {
+   "id": "Elbit Systems|21320",
+   "company": "Elbit Systems",
+   "title": "DIRCM System Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=21320",
+   "location": "Rehovot If you are seeking a role where your work has a direct impact on cutting-edge defense technology, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-12-13T10:16:00",
+   "score": 7,
+   "reasons": [
+    "הנדסת מערכות",
+    "רקע אלקטרו-אופטי",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
+   "id": "Elbit Systems|20159",
+   "company": "Elbit Systems",
+   "title": "Electro-mechanical components engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=20159",
+   "location": "North, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-03-10T10:16:00",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
    "id": "Elbit Systems|21098",
    "company": "Elbit Systems",
    "title": "מחסנאי.ת",
@@ -6750,41 +6783,6 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
-  },
-  {
-   "id": "Elbit Systems|21006",
-   "company": "Elbit Systems",
-   "title": "מהנדס.ת איכות",
-   "url": "https://elbitsystemscareer.com/job/?jid=21006",
-   "location": "South, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-08-27T08:16:00",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20159",
-   "company": "Elbit Systems",
-   "title": "Electro-mechanical components engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20159",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-03-10T10:16:00",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "Elbit Systems|18319",
@@ -9344,6 +9342,131 @@
    "first_seen": "2026-11-12T11:34:35+00:00"
   },
   {
+   "id": "Elbit Systems|12793",
+   "company": "Elbit Systems",
+   "title": "כרסם.ת CNC מנוסה",
+   "url": "https://elbitsystemscareer.com/job/?jid=12793",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2020-11-09T00:00:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21138",
+   "company": "Elbit Systems",
+   "title": "מנהל.ת ILS",
+   "url": "https://elbitsystemscareer.com/job/?jid=21138",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-10-21T12:16:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21128",
+   "company": "Elbit Systems",
+   "title": "International Marketing & Business Development Manager",
+   "url": "https://elbitsystemscareer.com/job/?jid=21128",
+   "location": "Haifa, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-10-19T02:16:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21069",
+   "company": "Elbit Systems",
+   "title": "קניינ.ית בכיר.ה לרכש מכני",
+   "url": "https://elbitsystemscareer.com/job/?jid=21069",
+   "location": "Shfela, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-09-22T06:46:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21025",
+   "company": "Elbit Systems",
+   "title": "Supply Chain Planner",
+   "url": "https://elbitsystemscareer.com/job/?jid=21025",
+   "location": "North, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-09-08T10:46:00",
+   "score": 1,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|20925",
+   "company": "Elbit Systems",
+   "title": "כלכלן.ית/ מהנדס.ת תעו\"נ למשרת מנהל.ת מכירות וחוזים",
+   "url": "https://elbitsystemscareer.com/job/?jid=20925",
+   "location": "DataMigration, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-08-09T07:16:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|13156",
    "company": "Elbit Systems",
    "title": "מרכיב.ה מכאני.ת להרכבת מערכות נשק מתקדמות",
@@ -9848,27 +9971,6 @@
    "reasons": [
     "דורש 12+ שנות ניסיון",
     "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21138",
-   "company": "Elbit Systems",
-   "title": "מנהל.ת ILS",
-   "url": "https://elbitsystemscareer.com/job/?jid=21138",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-10-21T12:16:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -11060,24 +11162,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21025",
-   "company": "Elbit Systems",
-   "title": "Supply Chain Planner",
-   "url": "https://elbitsystemscareer.com/job/?jid=21025",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-09-08T10:46:00",
-   "score": 1,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|21194",
    "company": "Elbit Systems",
    "title": "פלנר.ית - החלפה לחלד",
@@ -11602,26 +11686,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|12793",
-   "company": "Elbit Systems",
-   "title": "כרסם.ת CNC מנוסה",
-   "url": "https://elbitsystemscareer.com/job/?jid=12793",
-   "location": "North, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2020-11-09T00:00:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20941",
    "company": "Elbit Systems",
    "title": "מהנדס.ת תפי",
@@ -11944,28 +12008,6 @@
     "דורש 5+ שנות ניסיון",
     "תחום פחות רלוונטי",
     "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20925",
-   "company": "Elbit Systems",
-   "title": "כלכלן.ית/ מהנדס.ת תעו\"נ למשרת מנהל.ת מכירות וחוזים",
-   "url": "https://elbitsystemscareer.com/job/?jid=20925",
-   "location": "DataMigration, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-08-09T07:16:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
@@ -12489,28 +12531,6 @@
    "score": 1,
    "reasons": [
     "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21128",
-   "company": "Elbit Systems",
-   "title": "International Marketing & Business Development Manager",
-   "url": "https://elbitsystemscareer.com/job/?jid=21128",
-   "location": "Haifa, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-10-19T02:16:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
@@ -13142,28 +13162,6 @@
    "score": 1,
    "reasons": [
     "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20984",
-   "company": "Elbit Systems",
-   "title": "ILS & After Sales Support Program Manager",
-   "url": "https://elbitsystemscareer.com/job/?jid=20984",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-08-27T08:16:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
@@ -14908,13 +14906,13 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20828",
+   "id": "Elbit Systems|19482",
    "company": "Elbit Systems",
-   "title": "הנדסאי.ת לתחזוקת מתקני בדיקה",
-   "url": "https://elbitsystemscareer.com/job/?jid=20828",
-   "location": "Shfela, Israel",
+   "title": "הנדסאי.ת ייצור",
+   "url": "https://elbitsystemscareer.com/job/?jid=19482",
+   "location": "Sharon, Israel",
    "department": "יבשה ותעש",
-   "posted": "2026-07-08T08:46:00",
+   "posted": "2025-05-21T07:46:00",
    "score": 1,
    "reasons": [
     "משרת טכנאי/הנדסאי"
@@ -14927,13 +14925,13 @@
    "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
-   "id": "Elbit Systems|19482",
+   "id": "Elbit Systems|20828",
    "company": "Elbit Systems",
-   "title": "הנדסאי.ת ייצור",
-   "url": "https://elbitsystemscareer.com/job/?jid=19482",
-   "location": "Sharon, Israel",
+   "title": "הנדסאי.ת לתחזוקת מתקני בדיקה",
+   "url": "https://elbitsystemscareer.com/job/?jid=20828",
+   "location": "Shfela, Israel",
    "department": "יבשה ותעש",
-   "posted": "2025-05-21T07:46:00",
+   "posted": "2026-07-08T08:46:00",
    "score": 1,
    "reasons": [
     "משרת טכנאי/הנדסאי"
@@ -15008,26 +15006,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20770",
-   "company": "Elbit Systems",
-   "title": "קניין.ית טכנולוגי.ת",
-   "url": "https://elbitsystemscareer.com/job/?jid=20770",
-   "location": "North, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-07-01T01:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19985",
    "company": "Elbit Systems",
    "title": "ראש.ת תחום מערכות אלקטרומכניות",
@@ -15048,18 +15026,16 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21069",
+   "id": "Elbit Systems|20770",
    "company": "Elbit Systems",
-   "title": "קניינ.ית בכיר.ה לרכש מכני",
-   "url": "https://elbitsystemscareer.com/job/?jid=21069",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-09-22T06:46:00",
+   "title": "קניין.ית טכנולוגי.ת",
+   "url": "https://elbitsystemscareer.com/job/?jid=20770",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-07-01T01:16:00",
    "score": 1,
    "reasons": [
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -24907,108 +24883,6 @@
    "initial": true
   },
   {
-   "id": "HP Indigo|3170651-1",
-   "company": "HP Indigo",
-   "title": "Executive Assistant & Project Management",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Executive-Assistant---Project-Management_3170651-1",
-   "location": "Ness Ziona, Center District, Israel",
-   "department": "",
-   "posted": "Posted 6 Days Ago",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "HP Indigo|3169166-1",
-   "company": "HP Indigo",
-   "title": "Senior Product Manager - Platform Lead",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Product-Manager---Digital-Printing-Systems_3169166-1",
-   "location": "Ness Ziona, Center District, Israel",
-   "department": "",
-   "posted": "Posted 9 Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "HP Indigo|3165153-1",
-   "company": "HP Indigo",
-   "title": "Product Marketing Manager",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Product-Marketing-Manager_3165153-1",
-   "location": "Ness Ziona, Center District, Israel",
-   "department": "",
-   "posted": "Posted 13 Days Ago",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "HP Indigo|3166905-2",
-   "company": "HP Indigo",
-   "title": "Senior Quality Engineer - Manufacturing",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Kiryat-Gat-South-District-Israel/Senior-Quality-Engineer---Manufacturing_3166905-2",
-   "location": "Kiryat-Gat, South District, Israel",
-   "department": "",
-   "posted": "Posted 29 Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "HP Indigo|3166538-1",
-   "company": "HP Indigo",
-   "title": "Senior Strategy Manager",
-   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Senior-Strategy-Manager_3166538-1",
-   "location": "Ness Ziona, Center District, Israel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 12+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Intel|JR0285888",
    "company": "Intel",
    "title": "Senior ASIC Verification Engineer",
@@ -25152,6 +25026,108 @@
     "מוליכים למחצה"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
+   "id": "HP Indigo|3170651-1",
+   "company": "HP Indigo",
+   "title": "Executive Assistant & Project Management",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Executive-Assistant---Project-Management_3170651-1",
+   "location": "Ness Ziona, Center District, Israel",
+   "department": "",
+   "posted": "Posted 6 Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "HP Indigo|3169166-1",
+   "company": "HP Indigo",
+   "title": "Senior Product Manager - Platform Lead",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Product-Manager---Digital-Printing-Systems_3169166-1",
+   "location": "Ness Ziona, Center District, Israel",
+   "department": "",
+   "posted": "Posted 9 Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "HP Indigo|3165153-1",
+   "company": "HP Indigo",
+   "title": "Product Marketing Manager",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Product-Marketing-Manager_3165153-1",
+   "location": "Ness Ziona, Center District, Israel",
+   "department": "",
+   "posted": "Posted 13 Days Ago",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "HP Indigo|3166905-2",
+   "company": "HP Indigo",
+   "title": "Senior Quality Engineer - Manufacturing",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Kiryat-Gat-South-District-Israel/Senior-Quality-Engineer---Manufacturing_3166905-2",
+   "location": "Kiryat-Gat, South District, Israel",
+   "department": "",
+   "posted": "Posted 29 Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "HP Indigo|3166538-1",
+   "company": "HP Indigo",
+   "title": "Senior Strategy Manager",
+   "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Ness-Ziona-Center-District-Israel/Senior-Strategy-Manager_3166538-1",
+   "location": "Ness Ziona, Center District, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 12+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
   },
   {
    "id": "Quantum Machines|13.05B",
@@ -27635,23 +27611,6 @@
     "עבודת מעבדה",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-13T08:25:48+00:00",
-   "initial": true
-  },
-  {
-   "id": "Orbit|69.E61",
-   "company": "Orbit",
-   "title": "DFT Engineer",
-   "url": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/dft-engineer/69.E61",
-   "location": "Netanya, Israel",
-   "department": "Operations",
-   "posted": "2026-11-01T12:22:40Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [],
@@ -32214,28 +32173,6 @@
    "first_seen": "2026-12-08T09:11:36+00:00"
   },
   {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/cloud-full-stack-developer/81fb47f0-20eb-4195-be9d-c311dad5ddfa",
-   "company": "Mobileye",
-   "title": "Cloud Full Stack Developer",
-   "url": "https://careers.mobileye.com/jobs/cloud-full-stack-developer/81fb47f0-20eb-4195-be9d-c311dad5ddfa",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-12-08T09:11:36+00:00"
-  },
-  {
    "id": "Mobileye|https://careers.mobileye.com/jobs/experienced-c-software-developer/e5df7d3b-9f4f-410d-a399-4afe1855b5ef",
    "company": "Mobileye",
    "title": "Experienced C Software Developer",
@@ -32690,6 +32627,25 @@
    "first_seen": "2026-12-13T01:41:01+00:00"
   },
   {
+   "id": "Elbit Systems|21316",
+   "company": "Elbit Systems",
+   "title": "קניינ.ית לרכש מכני - זמני.ת",
+   "url": "https://elbitsystemscareer.com/job/?jid=21316",
+   "location": "Shfela, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-12-13T09:46:00",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-13T15:02:04+00:00"
+  },
+  {
    "id": "Elbit Systems|21315",
    "company": "Elbit Systems",
    "title": "Mechanical Engineer",
@@ -32746,25 +32702,6 @@
     "רקע אלקטרו-אופטי",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-13T15:02:04+00:00"
-  },
-  {
-   "id": "Elbit Systems|21316",
-   "company": "Elbit Systems",
-   "title": "קניינ.ית לרכש מכני - זמני.ת",
-   "url": "https://elbitsystemscareer.com/job/?jid=21316",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-12-13T09:46:00",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
@@ -33073,23 +33010,6 @@
    "first_seen": "2026-12-14T23:15:58+00:00"
   },
   {
-   "id": "Alma Lasers|71.677",
-   "company": "Alma Lasers",
-   "title": "Junior Android SW Engineer",
-   "url": "https://almalasers.com/careers/co/caesarea/71.677/junior-android-sw-engineer/all/",
-   "location": "Caesarea, Israel",
-   "department": "R&D",
-   "posted": "2026-12-14T12:34:51Z",
-   "score": 1,
-   "reasons": [
-    "משרת ג'וניור",
-    "דורש 25+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-12-14T23:15:58+00:00"
-  },
-  {
    "id": "Alma Lasers|71.672",
    "company": "Alma Lasers",
    "title": "Software QA",
@@ -33104,6 +33024,122 @@
    "kind": "full",
    "tags": [],
    "first_seen": "2026-12-14T23:15:58+00:00"
+  },
+  {
+   "id": "Elbit Systems|21325",
+   "company": "Elbit Systems",
+   "title": "מהנדס.ת Transfer of Technology",
+   "url": "https://elbitsystemscareer.com/job/?jid=21325",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-12-14T10:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
+   "id": "Elbit Systems|21323",
+   "company": "Elbit Systems",
+   "title": "QM/QA Manager",
+   "url": "https://elbitsystemscareer.com/job/?jid=21323",
+   "location": "Sharon, Israel",
+   "department": "תקשוב וסייבר",
+   "posted": "2026-12-14T12:47:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
+   "id": "Elbit Systems|21324",
+   "company": "Elbit Systems",
+   "title": "מנהל.ת מוצר",
+   "url": "https://elbitsystemscareer.com/job/?jid=21324",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-12-15T07:46:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
+   "id": "Elbit Systems|21322",
+   "company": "Elbit Systems",
+   "title": "מנהל.ת תוכנית למערכות יבשה מתקדמות",
+   "url": "https://elbitsystemscareer.com/job/?jid=21322",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-12-08T09:16:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
+   "id": "Elbit Systems|21321",
+   "company": "Elbit Systems",
+   "title": "מנהל.ת תוכנית למערכות יבשה מתקדמות",
+   "url": "https://elbitsystemscareer.com/job/?jid=21321",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-12-08T09:16:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
+  },
+  {
+   "id": "Quantum Machines|5A.67F",
+   "company": "Quantum Machines",
+   "title": "AI Software Engineer",
+   "url": "https://www.comeet.com/jobs/quantummachines/D6.000/ai-software-engineer/5A.67F",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "R&D",
+   "posted": "2026-12-15T15:04:24Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים"
+   ],
+   "first_seen": "2026-12-15T16:51:13+00:00"
   }
  ]
 }
