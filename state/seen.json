@@ -665,7 +665,12 @@
    "21320": "2026-12-15T16:51:13+00:00",
    "21306": "2026-12-15T16:51:13+00:00",
    "19023": "2026-12-16T07:48:33+00:00",
-   "19898": "2026-12-16T07:48:33+00:00"
+   "19898": "2026-12-16T07:48:33+00:00",
+   "21327": "2026-12-16T18:26:16+00:00",
+   "21310": "2026-12-16T18:26:16+00:00",
+   "21319": "2026-12-16T18:26:16+00:00",
+   "19297": "2026-12-16T18:26:16+00:00",
+   "20835": "2026-12-16T18:26:16+00:00"
   },
   "KLA (Orbotech)": {
    "2638257-1": "2026-11-09T20:02:53+00:00",
@@ -933,7 +938,10 @@
    "JR0289701": "2026-12-01T11:34:20+00:00",
    "JR0289420": "2026-12-01T13:34:40+00:00",
    "JR0287282": "2026-12-03T09:51:21+00:00",
-   "JR0289839": "2026-12-10T09:11:32+00:00"
+   "JR0289839": "2026-12-10T09:11:32+00:00",
+   "JR0290070": "2026-12-16T18:26:16+00:00",
+   "JR0290071": "2026-12-16T18:26:16+00:00",
+   "JR0290069": "2026-12-16T18:26:16+00:00"
   },
   "NVIDIA": {
    "JR2017969": "2026-11-09T20:02:53+00:00",
@@ -1628,7 +1636,8 @@
    "10.670": "2026-12-01T09:19:27+00:00",
    "10.672": "2026-12-01T09:19:27+00:00",
    "E7.67F": "2026-12-11T02:33:54+00:00",
-   "5A.67F": "2026-12-15T16:51:13+00:00"
+   "5A.67F": "2026-12-15T16:51:13+00:00",
+   "DD.673": "2026-12-16T18:26:16+00:00"
   },
   "OpticSolution": {
    "W395V799": "2026-11-09T20:02:53+00:00",
@@ -1943,7 +1952,12 @@
    "https://careers.mobileye.com/jobs/junior-dft-engineer/19f2bd7b-2a34-416f-8e04-cdee78e84d55": "2026-12-14T23:15:58+00:00",
    "https://careers.mobileye.com/jobs/junior-dft-engineer/618a3df6-c072-4688-b518-bd9bef588a88": "2026-12-14T23:15:58+00:00",
    "https://careers.mobileye.com/jobs/senior-algorithm-engineer-ml-inference-and-data-systems/d05cdebd-2ff7-4029-8e61-616de8135b91": "2026-12-14T23:15:58+00:00",
-   "https://careers.mobileye.com/jobs/software-engineer-ai-algorithm-validation/020c7ce6-e22e-4999-ad1d-5c4816334ddd": "2026-12-16T07:48:33+00:00"
+   "https://careers.mobileye.com/jobs/software-engineer-ai-algorithm-validation/020c7ce6-e22e-4999-ad1d-5c4816334ddd": "2026-12-16T07:48:33+00:00",
+   "https://careers.mobileye.com/jobs/data-ml-engineer/1e12a744-eebb-45a4-b4e0-22555c82e0c2": "2026-12-16T18:26:16+00:00",
+   "https://careers.mobileye.com/jobs/reliability-testing-expert-engineer/65414a97-b739-474c-bbea-8785f6534f2a": "2026-12-16T18:26:16+00:00",
+   "https://careers.mobileye.com/jobs/senior-logic-design-engineer-soc-ai-accelerators/8bb5bf21-568d-4398-b4e6-3393fac9c34b": "2026-12-16T18:26:16+00:00",
+   "https://careers.mobileye.com/jobs/software-developer-development-infrastructure-temporary-position/759d73fc-b558-427e-821a-6858137efee7": "2026-12-16T18:26:16+00:00",
+   "https://careers.mobileye.com/jobs/senior-technical-program-manager/36a398ae-4046-422d-a951-dffdf02a106f": "2026-12-16T18:26:16+00:00"
   },
   "Tower Semiconductor": {
    "https://careers.towersemi.com/job-description?job_id=9734": "2026-11-09T20:02:53+00:00",
@@ -2019,7 +2033,8 @@
    "CA.47E": "2026-11-09T20:38:42+00:00",
    "CF.E6E": "2026-11-09T20:38:42+00:00",
    "BE.47D": "2026-11-09T20:38:42+00:00",
-   "B7.671": "2026-12-13T15:02:04+00:00"
+   "B7.671": "2026-12-13T15:02:04+00:00",
+   "BD.67B": "2026-12-16T18:26:16+00:00"
   },
   "MKS Ophir": {
    "R22859": "2026-11-09T20:38:42+00:00",
