@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:48:33+00:00",
+ "updated": "2026-12-16T07:50:35+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1558,28 +1558,6 @@
    "initial": true
   },
   {
-   "id": "OpticSolution|Y67RXVY9",
-   "company": "OpticSolution",
-   "title": "Multidisciplinary & Optics Integrator",
-   "url": "https://careers-page.com/opticsolution/job/Y67RXVY9",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 32,
-   "reasons": [
-    "אופטיקה/פוטוניקה בכותרת",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Nova|6C.F6C",
    "company": "Nova",
    "title": "R&D Application Metrology Scientist",
@@ -1597,6 +1575,28 @@
    "tags": [
     "מוליכים למחצה",
     "מטרולוגיה אופטית"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "OpticSolution|Y67RXVY9",
+   "company": "OpticSolution",
+   "title": "Multidisciplinary & Optics Integrator",
+   "url": "https://careers-page.com/opticsolution/job/Y67RXVY9",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 32,
+   "reasons": [
+    "אופטיקה/פוטוניקה בכותרת",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
@@ -3362,6 +3362,26 @@
    "initial": true
   },
   {
+   "id": "Applied Materials|R2625298",
+   "company": "Applied Materials",
+   "title": "Algorithm Research Engineer",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Algorithm-Developer_R2625298",
+   "location": "Rehovot,ISR",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 22,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "OpticSolution|3W8W3V78",
    "company": "OpticSolution",
    "title": "Electro-Optics R&D Team Leader",
@@ -3383,26 +3403,6 @@
     "ירושלים"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
-   "id": "Applied Materials|R2625298",
-   "company": "Applied Materials",
-   "title": "Algorithm Research Engineer",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Algorithm-Developer_R2625298",
-   "location": "Rehovot,ISR",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 22,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
   },
   {
    "id": "NVIDIA|JR2022715",
@@ -15973,144 +15973,6 @@
    "initial": true
   },
   {
-   "id": "OpticSolution|4R4935YV",
-   "company": "OpticSolution",
-   "title": "Senior Quality Control Inspector – Precision Machining",
-   "url": "https://careers-page.com/opticsolution/job/4R4935YV",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "OpticSolution|RY9V9W3X",
-   "company": "OpticSolution",
-   "title": "Microfabrication and Characterization Engineer",
-   "url": "https://careers-page.com/opticsolution/job/RY9V9W3X",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "OpticSolution|RY97XR56",
-   "company": "OpticSolution",
-   "title": "Senior Semiconductor & Automation Process Engineer",
-   "url": "https://careers-page.com/opticsolution/job/RY97XR56",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מוליכים למחצה",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "דורש סיווג ביטחוני"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "OpticSolution|RY97XR36",
-   "company": "OpticSolution",
-   "title": "ATE / STE Project Manager",
-   "url": "https://careers-page.com/opticsolution/job/RY97XR36",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "OpticSolution|7X5W8V53",
-   "company": "OpticSolution",
-   "title": "Director of Marketing - Israel",
-   "url": "https://careers-page.com/opticsolution/job/7X5W8V53",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "משרה בכירה",
-    "תחום פחות רלוונטי",
-    "דורש סיווג ביטחוני"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "OpticSolution|3W8R8Y5V",
-   "company": "OpticSolution",
-   "title": "Senior PIC Layout Engineer",
-   "url": "https://careers-page.com/opticsolution/job/3W8R8Y5V",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Applied Materials|R2628115",
    "company": "Applied Materials",
    "title": "Mechanical Suppliers Engineer",
@@ -17547,6 +17409,144 @@
    "tags": [
     "אלקטרו-אופטיקה",
     "גלאים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "OpticSolution|4R4935YV",
+   "company": "OpticSolution",
+   "title": "Senior Quality Control Inspector – Precision Machining",
+   "url": "https://careers-page.com/opticsolution/job/4R4935YV",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "OpticSolution|RY9V9W3X",
+   "company": "OpticSolution",
+   "title": "Microfabrication and Characterization Engineer",
+   "url": "https://careers-page.com/opticsolution/job/RY9V9W3X",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "OpticSolution|RY97XR56",
+   "company": "OpticSolution",
+   "title": "Senior Semiconductor & Automation Process Engineer",
+   "url": "https://careers-page.com/opticsolution/job/RY97XR56",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מוליכים למחצה",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "דורש סיווג ביטחוני"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "OpticSolution|RY97XR36",
+   "company": "OpticSolution",
+   "title": "ATE / STE Project Manager",
+   "url": "https://careers-page.com/opticsolution/job/RY97XR36",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "OpticSolution|7X5W8V53",
+   "company": "OpticSolution",
+   "title": "Director of Marketing - Israel",
+   "url": "https://careers-page.com/opticsolution/job/7X5W8V53",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "משרה בכירה",
+    "תחום פחות רלוונטי",
+    "דורש סיווג ביטחוני"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "OpticSolution|3W8R8Y5V",
+   "company": "OpticSolution",
+   "title": "Senior PIC Layout Engineer",
+   "url": "https://careers-page.com/opticsolution/job/3W8R8Y5V",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
