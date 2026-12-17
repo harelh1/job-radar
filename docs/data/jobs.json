@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:30:58+00:00",
+ "updated": "2026-12-17T13:32:24+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -2555,6 +2555,28 @@
    "first_seen": "2026-12-01T11:34:20+00:00"
   },
   {
+   "id": "Elbit Systems|21088",
+   "company": "Elbit Systems",
+   "title": "Integration Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=21088",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-10-05T09:46:00",
+   "score": 25,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "עבודת מעבדה",
+    "דורש סיווג ביטחוני"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20996",
    "company": "Elbit Systems",
    "title": "Software Engineer Student",
@@ -2772,28 +2794,6 @@
     "עבודת מעבדה"
    ],
    "kind": "student",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21088",
-   "company": "Elbit Systems",
-   "title": "Integration Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=21088",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-10-05T09:46:00",
-   "score": 25,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה",
-    "דורש סיווג ביטחוני"
-   ],
-   "kind": "full",
    "tags": [
     "ביטחוני",
     "אלקטרו-אופטיקה"
@@ -3372,29 +3372,6 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
-  },
-  {
-   "id": "OpticSolution|3W8W3V78",
-   "company": "OpticSolution",
-   "title": "Electro-Optics R&D Team Leader",
-   "url": "https://careers-page.com/opticsolution/job/3W8W3V78",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 22,
-   "reasons": [
-    "אלקטרו-אופטיקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "NVIDIA|JR2022715",
@@ -4332,6 +4309,26 @@
    "first_seen": "2026-11-30T22:30:35+00:00"
   },
   {
+   "id": "Elbit Systems|19891",
+   "company": "Elbit Systems",
+   "title": "אינטגרטור.ית לענף תרמי ורק\"מ",
+   "url": "https://elbitsystemscareer.com/job/?jid=19891",
+   "location": "Shfela, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2025-07-13T12:46:00",
+   "score": 17,
+   "reasons": [
+    "רקע אלקטרו-אופטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|21077",
    "company": "Elbit Systems",
    "title": "System Integration Engineer",
@@ -4361,26 +4358,6 @@
    "location": "Shfela, Israel",
    "department": "מודיעין ול\"א",
    "posted": "2026-09-16T07:16:00",
-   "score": 17,
-   "reasons": [
-    "רקע אלקטרו-אופטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|19891",
-   "company": "Elbit Systems",
-   "title": "אינטגרטור.ית לענף תרמי ורק\"מ",
-   "url": "https://elbitsystemscareer.com/job/?jid=19891",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2025-07-13T12:46:00",
    "score": 17,
    "reasons": [
     "רקע אלקטרו-אופטי"
@@ -5632,6 +5609,28 @@
    "first_seen": "2026-11-30T19:48:51+00:00"
   },
   {
+   "id": "Elbit Systems|21329",
+   "company": "Elbit Systems",
+   "title": "עובד.ת ייצור אופטיקה משטחית",
+   "url": "https://elbitsystemscareer.com/job/?jid=21329",
+   "location": "Shfela, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-12-16T07:46:00",
+   "score": 11,
+   "reasons": [
+    "אופטיקה/פוטוניקה בכותרת",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-17T13:32:24+00:00"
+  },
+  {
    "id": "Elbit Systems|21034",
    "company": "Elbit Systems",
    "title": "רכז.ת תכנון ובקרת מלאי ונתונים",
@@ -6823,6 +6822,24 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|19765",
+   "company": "Elbit Systems",
+   "title": "מוביל.ה איכות",
+   "url": "https://elbitsystemscareer.com/job/?jid=19765",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2025-09-17T09:46:00",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|18670",
    "company": "Elbit Systems",
    "title": "בוחנ.ת איכות",
@@ -6866,24 +6883,6 @@
    "location": "Sharon, Israel",
    "department": "יבשה ותעש",
    "posted": "2025-03-17T07:46:00",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|19765",
-   "company": "Elbit Systems",
-   "title": "מוביל.ה איכות",
-   "url": "https://elbitsystemscareer.com/job/?jid=19765",
-   "location": "Sharon, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2025-09-17T09:46:00",
    "score": 6,
    "reasons": [],
    "kind": "full",
@@ -7092,13 +7091,13 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20548",
+   "id": "Elbit Systems|18598",
    "company": "Elbit Systems",
-   "title": "חרט.ת",
-   "url": "https://elbitsystemscareer.com/job/?jid=20548",
+   "title": "מהנדס.ת תהליך",
+   "url": "https://elbitsystemscareer.com/job/?jid=18598",
    "location": "South, Israel",
    "department": "יבשה ותעש",
-   "posted": "2026-04-20T12:46:00",
+   "posted": "2024-01-16T00:00:00",
    "score": 6,
    "reasons": [],
    "kind": "full",
@@ -7128,13 +7127,13 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|18598",
+   "id": "Elbit Systems|20548",
    "company": "Elbit Systems",
-   "title": "מהנדס.ת תהליך",
-   "url": "https://elbitsystemscareer.com/job/?jid=18598",
+   "title": "חרט.ת",
+   "url": "https://elbitsystemscareer.com/job/?jid=20548",
    "location": "South, Israel",
    "department": "יבשה ותעש",
-   "posted": "2024-01-16T00:00:00",
+   "posted": "2026-04-20T12:46:00",
    "score": 6,
    "reasons": [],
    "kind": "full",
@@ -9437,6 +9436,48 @@
    "first_seen": "2026-11-12T11:34:35+00:00"
   },
   {
+   "id": "Elbit Systems|20486",
+   "company": "Elbit Systems",
+   "title": "הנדסאי.ת בדיקות כרטיסים אלקטרוניים",
+   "url": "https://elbitsystemscareer.com/job/?jid=20486",
+   "location": "North, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-05-13T04:16:00",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19423",
+   "company": "Elbit Systems",
+   "title": "Program Manager - Special Mission Aircraft",
+   "url": "https://elbitsystemscareer.com/job/?jid=19423",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2025-10-21T10:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש בדיוק את התואר שלך",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
    "id": "Elbit Systems|19548",
    "company": "Elbit Systems",
    "title": "System Engineer",
@@ -9951,29 +9992,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20714",
-   "company": "Elbit Systems",
-   "title": "IT Infrastructure Expert",
-   "url": "https://elbitsystemscareer.com/job/?jid=20714",
-   "location": "Shfela, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-06-24T09:16:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון",
-    "תחום פחות רלוונטי",
-    "דורש סיווג ביטחוני"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|17007",
    "company": "Elbit Systems",
    "title": "מפעיל.ת CNC",
@@ -10055,69 +10073,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21130",
-   "company": "Elbit Systems",
-   "title": "מבקר.ת איכות מפעיל.ת מכונת מדידה XYZ",
-   "url": "https://elbitsystemscareer.com/job/?jid=21130",
-   "location": "South, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-10-19T10:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20398",
-   "company": "Elbit Systems",
-   "title": "חשמלאי.ת",
-   "url": "https://elbitsystemscareer.com/job/?jid=20398",
-   "location": "South, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-04-19T09:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21049",
-   "company": "Elbit Systems",
-   "title": "מכונאי.ת",
-   "url": "https://elbitsystemscareer.com/job/?jid=21049",
-   "location": "South, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-09-10T12:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19013",
    "company": "Elbit Systems",
    "title": "מנהל.ת מחלקת ייצור",
@@ -10128,26 +10083,6 @@
    "score": 1,
    "reasons": [
     "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21005",
-   "company": "Elbit Systems",
-   "title": "מהנדס.ת ייצור מפעל מתכת",
-   "url": "https://elbitsystemscareer.com/job/?jid=21005",
-   "location": "South, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-08-27T08:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -10179,6 +10114,47 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|20398",
+   "company": "Elbit Systems",
+   "title": "חשמלאי.ת",
+   "url": "https://elbitsystemscareer.com/job/?jid=20398",
+   "location": "South, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-04-19T09:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21005",
+   "company": "Elbit Systems",
+   "title": "מהנדס.ת ייצור מפעל מתכת",
+   "url": "https://elbitsystemscareer.com/job/?jid=21005",
+   "location": "South, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-08-27T08:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|21007",
    "company": "Elbit Systems",
    "title": "מנהל.ת ייצור למחלקת חישול",
@@ -10189,6 +10165,68 @@
    "score": 1,
    "reasons": [
     "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21130",
+   "company": "Elbit Systems",
+   "title": "מבקר.ת איכות מפעיל.ת מכונת מדידה XYZ",
+   "url": "https://elbitsystemscareer.com/job/?jid=21130",
+   "location": "South, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-10-19T10:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21049",
+   "company": "Elbit Systems",
+   "title": "מכונאי.ת",
+   "url": "https://elbitsystemscareer.com/job/?jid=21049",
+   "location": "South, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-09-10T12:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|20362",
+   "company": "Elbit Systems",
+   "title": "עובד.ת אחזקת מכונות",
+   "url": "https://elbitsystemscareer.com/job/?jid=20362",
+   "location": "South, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-04-19T09:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -10238,47 +10276,6 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
-  },
-  {
-   "id": "Elbit Systems|20362",
-   "company": "Elbit Systems",
-   "title": "עובד.ת אחזקת מכונות",
-   "url": "https://elbitsystemscareer.com/job/?jid=20362",
-   "location": "South, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-04-19T09:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|19423",
-   "company": "Elbit Systems",
-   "title": "Program Manager - Special Mission Aircraft",
-   "url": "https://elbitsystemscareer.com/job/?jid=19423",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2025-10-21T10:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש בדיוק את התואר שלך",
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "Elbit Systems|20722",
@@ -10342,6 +10339,28 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|21196",
+   "company": "Elbit Systems",
+   "title": "Mechanical Product Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=21196",
+   "location": "South, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-11-05T02:16:00",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|17250",
    "company": "Elbit Systems",
    "title": "מרכיב.ה אלקטרומכאני",
@@ -10380,28 +10399,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21196",
-   "company": "Elbit Systems",
-   "title": "Mechanical Product Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=21196",
-   "location": "South, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-11-05T02:16:00",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20059",
    "company": "Elbit Systems",
    "title": "מרכיב.ה מכאני",
@@ -10424,26 +10421,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|14763",
-   "company": "Elbit Systems",
-   "title": "מרכיב.ה מכאני.ת לרמת השרון",
-   "url": "https://elbitsystemscareer.com/job/?jid=14763",
-   "location": "Sharon, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2021-11-09T00:00:00",
-   "score": 1,
-   "reasons": [
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20935",
    "company": "Elbit Systems",
    "title": "מנהל.ת תחום עסקי",
@@ -10455,6 +10432,26 @@
    "reasons": [
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|14763",
+   "company": "Elbit Systems",
+   "title": "מרכיב.ה מכאני.ת לרמת השרון",
+   "url": "https://elbitsystemscareer.com/job/?jid=14763",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2021-11-09T00:00:00",
+   "score": 1,
+   "reasons": [
+    "משרת טכנאי/הנדסאי"
    ],
    "kind": "full",
    "tags": [
@@ -11049,25 +11046,6 @@
    "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
-   "id": "Elbit Systems|19705",
-   "company": "Elbit Systems",
-   "title": "מנהל.ת תפעול מנוסה",
-   "url": "https://elbitsystemscareer.com/job/?jid=19705",
-   "location": "Jerusalem Area, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2025-04-24T11:46:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
    "id": "Elbit Systems|19704",
    "company": "Elbit Systems",
    "title": "מהנדס.ת מערכת",
@@ -11078,6 +11056,25 @@
    "score": 1,
    "reasons": [
     "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
+  },
+  {
+   "id": "Elbit Systems|19705",
+   "company": "Elbit Systems",
+   "title": "מנהל.ת תפעול מנוסה",
+   "url": "https://elbitsystemscareer.com/job/?jid=19705",
+   "location": "Jerusalem Area, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2025-04-24T11:46:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
    ],
    "kind": "full",
    "tags": [
@@ -11139,27 +11136,6 @@
    "reasons": [
     "רקע אלקטרו-אופטי",
     "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20486",
-   "company": "Elbit Systems",
-   "title": "הנדסאי.ת בדיקות כרטיסים אלקטרוניים",
-   "url": "https://elbitsystemscareer.com/job/?jid=20486",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-05-13T04:16:00",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
     "משרת טכנאי/הנדסאי"
    ],
    "kind": "full",
@@ -11562,6 +11538,26 @@
    "initial": true
   },
   {
+   "id": "Elbit Systems|20338",
+   "company": "Elbit Systems",
+   "title": "Board Design Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=20338",
+   "location": "North, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-04-19T09:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
    "id": "Elbit Systems|20441",
    "company": "Elbit Systems",
    "title": "QA Engineer",
@@ -11638,26 +11634,6 @@
    "reasons": [
     "מו\"פ/אלגוריתמים/עיבוד אותות",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20338",
-   "company": "Elbit Systems",
-   "title": "Board Design Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20338",
-   "location": "North, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-04-19T09:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -11922,26 +11898,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20825",
-   "company": "Elbit Systems",
-   "title": "Company Treasurer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20825",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-07-14T09:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19505",
    "company": "Elbit Systems",
    "title": "קורס הכשרה למרכיבים מכאניים",
@@ -12067,47 +12023,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21096",
-   "company": "Elbit Systems",
-   "title": "מנהל.ת קווי ייצור חיצוניים",
-   "url": "https://elbitsystemscareer.com/job/?jid=21096",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-10-06T08:16:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|21073",
-   "company": "Elbit Systems",
-   "title": "פלנר.ית תפי",
-   "url": "https://elbitsystemscareer.com/job/?jid=21073",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-09-23T07:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20823",
    "company": "Elbit Systems",
    "title": "מנהל.ת קו ייצור",
@@ -12160,6 +12075,47 @@
    "reasons": [
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21096",
+   "company": "Elbit Systems",
+   "title": "מנהל.ת קווי ייצור חיצוניים",
+   "url": "https://elbitsystemscareer.com/job/?jid=21096",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-10-06T08:16:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|21073",
+   "company": "Elbit Systems",
+   "title": "פלנר.ית תפי",
+   "url": "https://elbitsystemscareer.com/job/?jid=21073",
+   "location": "Center, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-09-23T07:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -12672,27 +12628,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21000",
-   "company": "Elbit Systems",
-   "title": "מנהל.ת חוזים והתקשרויות צוות רכש אסטרטגי",
-   "url": "https://elbitsystemscareer.com/job/?jid=21000",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-09-02T12:46:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20915",
    "company": "Elbit Systems",
    "title": "Senior Board Design Engineer",
@@ -13155,28 +13090,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19862",
-   "company": "Elbit Systems",
-   "title": "מפעיל.ת CNC",
-   "url": "https://elbitsystemscareer.com/job/?jid=19862",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2025-05-07T02:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|21095",
    "company": "Elbit Systems",
    "title": "Operational Excellence Lead",
@@ -13198,16 +13111,18 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|21015",
+   "id": "Elbit Systems|19862",
    "company": "Elbit Systems",
-   "title": "Head of Project Management in Manufacturing",
-   "url": "https://elbitsystemscareer.com/job/?jid=21015",
-   "location": "Bar Lev, Israel",
+   "title": "מפעיל.ת CNC",
+   "url": "https://elbitsystemscareer.com/job/?jid=19862",
+   "location": "North, Israel",
    "department": "כלי טיס",
-   "posted": "2026-09-06T08:16:00",
+   "posted": "2025-05-07T02:16:00",
    "score": 1,
    "reasons": [
-    "משרה בכירה"
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
    ],
    "kind": "full",
    "tags": [
@@ -13388,26 +13303,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20931",
-   "company": "Elbit Systems",
-   "title": "Head of Engineering Technologies",
-   "url": "https://elbitsystemscareer.com/job/?jid=20931",
-   "location": "Bar Lev Industrial Zone, Israel",
-   "department": "כלי טיס",
-   "posted": "2026-08-10T06:16:00",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00"
-  },
-  {
    "id": "Elbit Systems|20840",
    "company": "Elbit Systems",
    "title": "Operational Excellence Lead",
@@ -13428,6 +13323,26 @@
    ],
    "first_seen": "2026-11-09T20:02:53+00:00",
    "initial": true
+  },
+  {
+   "id": "Elbit Systems|20931",
+   "company": "Elbit Systems",
+   "title": "Head of Engineering Technologies",
+   "url": "https://elbitsystemscareer.com/job/?jid=20931",
+   "location": "Bar Lev Industrial Zone, Israel",
+   "department": "כלי טיס",
+   "posted": "2026-08-10T06:16:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00"
   },
   {
    "id": "Elbit Systems|20487",
@@ -13659,69 +13574,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19641",
-   "company": "Elbit Systems",
-   "title": "Mechanical Design Engineer (Tooling)",
-   "url": "https://elbitsystemscareer.com/job/?jid=19641",
-   "location": "Bar-Lev Industrial Zone we are looking for a Mechanical Designer for the Tooling and Fixtures domain This position offers the opportunity to take part in the design of advanced aerospace tooling, Israel",
-   "department": "כלי טיס",
-   "posted": "2024-11-25T03:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|19660",
-   "company": "Elbit Systems",
-   "title": "Composites Manufacturing Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=19660",
-   "location": "Bar-Lev Industrial Zone we are looking for a Composite Manufacturing Engineer to join our team, Israel",
-   "department": "כלי טיס",
-   "posted": "2024-11-12T01:46:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|19322",
-   "company": "Elbit Systems",
-   "title": "Technical Manager",
-   "url": "https://elbitsystemscareer.com/job/?jid=19322",
-   "location": "North, Israel",
-   "department": "כלי טיס",
-   "posted": "2025-08-26T08:16:00",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19616",
    "company": "Elbit Systems",
    "title": "Business Finance Manager",
@@ -13744,18 +13596,16 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19352",
+   "id": "Elbit Systems|19660",
    "company": "Elbit Systems",
-   "title": "Operations Project Manager",
-   "url": "https://elbitsystemscareer.com/job/?jid=19352",
-   "location": "Modiin, Israel",
+   "title": "Composites Manufacturing Engineer",
+   "url": "https://elbitsystemscareer.com/job/?jid=19660",
+   "location": "Bar-Lev Industrial Zone we are looking for a Composite Manufacturing Engineer to join our team, Israel",
    "department": "כלי טיס",
-   "posted": "2025-09-10T08:46:00",
+   "posted": "2024-11-12T01:46:00",
    "score": 1,
    "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -13795,6 +13645,71 @@
    "posted": "2025-09-28T08:16:00",
    "score": 1,
    "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19641",
+   "company": "Elbit Systems",
+   "title": "Mechanical Design Engineer (Tooling)",
+   "url": "https://elbitsystemscareer.com/job/?jid=19641",
+   "location": "Bar-Lev Industrial Zone we are looking for a Mechanical Designer for the Tooling and Fixtures domain This position offers the opportunity to take part in the design of advanced aerospace tooling, Israel",
+   "department": "כלי טיס",
+   "posted": "2024-11-25T03:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19352",
+   "company": "Elbit Systems",
+   "title": "Operations Project Manager",
+   "url": "https://elbitsystemscareer.com/job/?jid=19352",
+   "location": "Modiin, Israel",
+   "department": "כלי טיס",
+   "posted": "2025-09-10T08:46:00",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19322",
+   "company": "Elbit Systems",
+   "title": "Technical Manager",
+   "url": "https://elbitsystemscareer.com/job/?jid=19322",
+   "location": "North, Israel",
+   "department": "כלי טיס",
+   "posted": "2025-08-26T08:16:00",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
    ],
@@ -13932,26 +13847,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19510",
-   "company": "Elbit Systems",
-   "title": "מחסנאי.ת מלגזנ.ית",
-   "url": "https://elbitsystemscareer.com/job/?jid=19510",
-   "location": "Center, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2025-12-29T11:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|19881",
    "company": "Elbit Systems",
    "title": "מרכיב.ה מכאני",
@@ -13973,13 +13868,13 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19668",
+   "id": "Elbit Systems|19510",
    "company": "Elbit Systems",
-   "title": "מחסנאי.ת מלגזן.ית",
-   "url": "https://elbitsystemscareer.com/job/?jid=19668",
-   "location": "Sharon, Israel",
+   "title": "מחסנאי.ת מלגזנ.ית",
+   "url": "https://elbitsystemscareer.com/job/?jid=19510",
+   "location": "Center, Israel",
    "department": "יבשה ותעש",
-   "posted": "2025-04-29T08:46:00",
+   "posted": "2025-12-29T11:16:00",
    "score": 1,
    "reasons": [
     "דורש 3+ שנות ניסיון"
@@ -14004,6 +13899,26 @@
    "reasons": [
     "תחום פחות רלוונטי",
     "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19668",
+   "company": "Elbit Systems",
+   "title": "מחסנאי.ת מלגזן.ית",
+   "url": "https://elbitsystemscareer.com/job/?jid=19668",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2025-04-29T08:46:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -14654,28 +14569,6 @@
    "score": 1,
    "reasons": [
     "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elbit Systems|20220",
-   "company": "Elbit Systems",
-   "title": "Electromagnetic Transmission Systems R&D Expert",
-   "url": "https://elbitsystemscareer.com/job/?jid=20220",
-   "location": "Center, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-03-19T08:46:00",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -26037,6 +25930,26 @@
    "initial": true
   },
   {
+   "id": "Camtek|https://www.camtek.com/careers/open-positions/62.276/",
+   "company": "Camtek",
+   "title": "Applied AI Research Team Leader",
+   "url": "https://www.camtek.com/careers/open-positions/62.276/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "אינטרפרומטריה",
+    "Python",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-09T20:38:42+00:00"
+  },
+  {
    "id": "Camtek|https://www.camtek.com/careers/open-positions/C6.370/",
    "company": "Camtek",
    "title": "Configuration Control Team Leader",
@@ -26051,26 +25964,6 @@
     "דורש בדיוק את התואר שלך",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-09T20:38:42+00:00",
-   "initial": true
-  },
-  {
-   "id": "Camtek|https://www.camtek.com/careers/open-positions/B6.37C/",
-   "company": "Camtek",
-   "title": "Hardware Manager",
-   "url": "https://www.camtek.com/careers/open-positions/B6.37C/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "אינטרפרומטריה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [],
@@ -27527,6 +27420,23 @@
    "initial": true
   },
   {
+   "id": "Orbit|69.E61",
+   "company": "Orbit",
+   "title": "Board Testing Engineer",
+   "url": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/board-testing-engineer/69.E61",
+   "location": "Netanya, Israel",
+   "department": "Operations",
+   "posted": "2026-12-17T08:26:24Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-11-13T08:25:48+00:00"
+  },
+  {
    "id": "Orbit|3D.B6C",
    "company": "Orbit",
    "title": "Director Of Sales And Business Development - Europe",
@@ -28590,6 +28500,27 @@
    "tags": [
     "מוליכים למחצה",
     "מטרולוגיה אופטית"
+   ],
+   "first_seen": "2026-11-18T11:37:09+00:00"
+  },
+  {
+   "id": "Quantum Machines|17.575",
+   "company": "Quantum Machines",
+   "title": "DevOps Engineer",
+   "url": "https://www.comeet.com/jobs/quantummachines/D6.000/devops-engineer/17.575",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "R&D",
+   "posted": "2026-12-17T10:25:56Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים"
    ],
    "first_seen": "2026-11-18T11:37:09+00:00"
   },
@@ -33191,6 +33122,90 @@
    "kind": "full",
    "tags": [],
    "first_seen": "2026-12-16T18:26:16+00:00"
+  },
+  {
+   "id": "Elbit Systems|21331",
+   "company": "Elbit Systems",
+   "title": "Mechanical Engineering Student",
+   "url": "https://elbitsystemscareer.com/job/?jid=21331",
+   "location": "Holon, Israel",
+   "department": "מודיעין ול\"א",
+   "posted": "2026-12-17T09:46:00",
+   "score": 1,
+   "reasons": [
+    "משרת סטודנט",
+    "עבודת מעבדה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "student",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-17T13:32:24+00:00"
+  },
+  {
+   "id": "Nova|21.776",
+   "company": "Nova",
+   "title": "VP Application",
+   "url": "https://www.novami.com/results/",
+   "location": "Rehovot, Israel",
+   "department": "Application",
+   "posted": "2026-12-17T13:04:55Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 15+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה",
+    "מטרולוגיה אופטית"
+   ],
+   "first_seen": "2026-12-17T13:32:24+00:00"
+  },
+  {
+   "id": "OpticSolution|W39RW9YW",
+   "company": "OpticSolution",
+   "title": "Mechanical Engineer",
+   "url": "https://careers-page.com/opticsolution/job/W39RW9YW",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 7+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-17T13:32:24+00:00"
+  },
+  {
+   "id": "Mobileye|https://careers.mobileye.com/jobs/execution-manager-for-3d-perception/4fc5e86f-bbb1-49f3-8e80-26701a41f106",
+   "company": "Mobileye",
+   "title": "Execution Manager For 3D Perception",
+   "url": "https://careers.mobileye.com/jobs/execution-manager-for-3d-perception/4fc5e86f-bbb1-49f3-8e80-26701a41f106",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רכב",
+    "דימות",
+    "ירושלים"
+   ],
+   "first_seen": "2026-12-17T13:32:24+00:00"
   }
  ]
 }
