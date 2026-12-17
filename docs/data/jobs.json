@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:36:29+00:00",
+ "updated": "2026-12-17T18:36:40+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -4694,26 +4694,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|20878",
-   "company": "Elbit Systems",
-   "title": "System Engineer",
-   "url": "https://elbitsystemscareer.com/job/?jid=20878",
-   "location": "Netanya, Israel",
-   "department": "תקשוב וסייבר",
-   "posted": "2026-07-27T10:16:00",
-   "score": 15,
-   "reasons": [
-    "הנדסת מערכות"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20515",
    "company": "Elbit Systems",
    "title": "מהנדס.ת חומרה לצבדים",
@@ -8995,27 +8975,6 @@
    "company": "Mobileye",
    "title": "Data Ml Engineer",
    "url": "https://careers.mobileye.com/jobs/data-ml-engineer/1e12a744-eebb-45a4-b4e0-22555c82e0c2",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 4,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-12-16T18:26:16+00:00"
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/software-developer-development-infrastructure-temporary-position/759d73fc-b558-427e-821a-6858137efee7",
-   "company": "Mobileye",
-   "title": "Software Developer Development Infrastructure Temporary Position",
-   "url": "https://careers.mobileye.com/jobs/software-developer-development-infrastructure-temporary-position/759d73fc-b558-427e-821a-6858137efee7",
    "location": "Israel",
    "department": "",
    "posted": "",
@@ -17928,52 +17887,6 @@
     "עבודת מעבדה",
     "משרה בכירה",
     "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/semiconductor-quality-reliability-engineer/0540e217-a692-4847-8c81-46d1c9c02c6e",
-   "company": "Mobileye",
-   "title": "Semiconductor Quality Reliability Engineer",
-   "url": "https://careers.mobileye.com/jobs/semiconductor-quality-reliability-engineer/0540e217-a692-4847-8c81-46d1c9c02c6e",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מוליכים למחצה",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Mobileye|https://careers.mobileye.com/jobs/semiconductor-quality-reliability-engineer/32b2bae5-bb30-49fa-b7df-41387fcdc5c9",
-   "company": "Mobileye",
-   "title": "Semiconductor Quality Reliability Engineer",
-   "url": "https://careers.mobileye.com/jobs/semiconductor-quality-reliability-engineer/32b2bae5-bb30-49fa-b7df-41387fcdc5c9",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מוליכים למחצה",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -33208,6 +33121,22 @@
     "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-12-17T13:36:29+00:00"
+  },
+  {
+   "id": "Innoviz|21.77E",
+   "company": "Innoviz",
+   "title": "CISO",
+   "url": "https://innoviz.tech/careers-3/co/operations/21.77E/ciso?-updates",
+   "location": "Rosh Ha'Ayin, Israel",
+   "department": "Operations",
+   "posted": "2026-12-17T17:44:20Z",
+   "score": 1,
+   "reasons": [
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [],
+   "first_seen": "2026-12-17T18:36:40+00:00"
   }
  ]
 }
