@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:34:29+00:00",
+ "updated": "2026-12-17T13:36:29+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -14953,26 +14953,6 @@
    "initial": true
   },
   {
-   "id": "Elbit Systems|19985",
-   "company": "Elbit Systems",
-   "title": "ראש.ת תחום מערכות אלקטרומכניות",
-   "url": "https://elbitsystemscareer.com/job/?jid=19985",
-   "location": "Sharon, Israel",
-   "department": "יבשה ותעש",
-   "posted": "2026-02-03T11:16:00",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Elbit Systems|20770",
    "company": "Elbit Systems",
    "title": "קניין.ית טכנולוגי.ת",
@@ -14983,6 +14963,26 @@
    "score": 1,
    "reasons": [
     "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-11-09T20:02:53+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elbit Systems|19985",
+   "company": "Elbit Systems",
+   "title": "ראש.ת תחום מערכות אלקטרומכניות",
+   "url": "https://elbitsystemscareer.com/job/?jid=19985",
+   "location": "Sharon, Israel",
+   "department": "יבשה ותעש",
+   "posted": "2026-02-03T11:16:00",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -33124,27 +33124,6 @@
    "first_seen": "2026-12-16T18:26:16+00:00"
   },
   {
-   "id": "Elbit Systems|21331",
-   "company": "Elbit Systems",
-   "title": "Mechanical Engineering Student",
-   "url": "https://elbitsystemscareer.com/job/?jid=21331",
-   "location": "Holon, Israel",
-   "department": "מודיעין ול\"א",
-   "posted": "2026-12-17T09:46:00",
-   "score": 1,
-   "reasons": [
-    "משרת סטודנט",
-    "עבודת מעבדה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "student",
-   "tags": [
-    "ביטחוני",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-17T13:32:24+00:00"
-  },
-  {
    "id": "Nova|21.776",
    "company": "Nova",
    "title": "VP Application",
@@ -33206,6 +33185,29 @@
     "ירושלים"
    ],
    "first_seen": "2026-12-17T13:32:24+00:00"
+  },
+  {
+   "id": "Elbit Systems|21332",
+   "company": "Elbit Systems",
+   "title": "Backend Team Leader- OriginAI",
+   "url": "https://elbitsystemscareer.com/job/?jid=21332",
+   "location": "Center, Israel",
+   "department": "תקשוב וסייבר",
+   "posted": "2026-12-17T12:50:00",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-17T13:36:29+00:00"
   }
  ]
 }
