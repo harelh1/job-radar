@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:42:05+00:00",
+ "updated": "2026-12-18T01:44:07+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -6017,27 +6017,6 @@
     "מטרולוגיה"
    ],
    "first_seen": "2026-11-15T10:47:00+00:00"
-  },
-  {
-   "id": "Intel|JR0289412",
-   "company": "Intel",
-   "title": "AI Algorithms & GPU Performance Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Petah-Tikva/AI-Algorithms---GPU-Performance-Engineer_JR0289412",
-   "location": "Israel, Petah-Tikva, Israel, Haifa",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 10,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-25T08:02:00+00:00"
   },
   {
    "id": "NVIDIA|JR2030228",
@@ -25009,49 +24988,6 @@
    "initial": true
   },
   {
-   "id": "Intel|JR0285888",
-   "company": "Intel",
-   "title": "Senior ASIC Verification Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-Verification-Engineer_JR0285888",
-   "location": "Israel, Haifa",
-   "department": "",
-   "posted": "Posted 29 Days Ago",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
-   "id": "Intel|JR0285887",
-   "company": "Intel",
-   "title": "Senior ASIC DFT Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-ASIC-DFT-Engineer_JR0285887",
-   "location": "Israel, Haifa",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-11-09T20:02:53+00:00",
-   "initial": true
-  },
-  {
    "id": "Intel|JR0287568",
    "company": "Intel",
    "title": "Facilities Experienced Electrical Engineer - Kiryat Gat",
@@ -29842,28 +29778,6 @@
     "רכב",
     "דימות",
     "ירושלים"
-   ],
-   "first_seen": "2026-11-25T09:04:37+00:00"
-  },
-  {
-   "id": "Intel|JR0289415",
-   "company": "Intel",
-   "title": "Senior AI Algorithms & GPU Performance Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Haifa/Senior-AI-Algorithms---GPU-Performance-Engineer_JR0289415",
-   "location": "Israel, Haifa, Israel, Petah-Tikva",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
    ],
    "first_seen": "2026-11-25T09:04:37+00:00"
   },
