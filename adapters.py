@@ -336,8 +336,12 @@ def blocks(c):
             lm = re.search(c["link_rx"], block, re.I)
             if lm:
                 href = urllib.parse.urljoin(c["url"], html.unescape(lm.group(1)))
+        loc = c.get("location", "")
+        if c.get("location_rx"):
+            lm = re.search(c["location_rx"], block, re.S | re.I)
+            loc = strip_html(lm.group(1)) if lm else loc
         out.append({"key": href or title, "title": title, "url": href or c["url"],
-                    "location": c.get("location", ""), "department": "",
+                    "location": loc, "department": "",
                     "description": strip_html(block)[:6000], "posted": ""})
     return out
 
