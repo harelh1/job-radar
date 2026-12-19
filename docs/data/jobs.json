@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:26:41+00:00",
+ "updated": "2026-12-19T23:12:23+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -496,6 +496,27 @@
    "initial": true
   },
   {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/test-characterization-engineer/",
+   "company": "Weebit Nano",
+   "title": "Test & Characterization Engineer",
+   "url": "https://www.weebit-nano.com/job/test-characterization-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 29,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "Python",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
    "id": "Classiq|https://www.classiq.io/positions/position-75_d66",
    "company": "Classiq",
    "title": "Quantum Error Correction Researcher Product & R&D Israel",
@@ -834,6 +855,26 @@
    "initial": true
   },
   {
+   "id": "Maris-Tech|https://www.maris-tech.com/field-application-engineer/",
+   "company": "Maris-Tech",
+   "title": "Field Application Engineer",
+   "url": "https://www.maris-tech.com/field-application-engineer/",
+   "location": "Rehovot, Israel",
+   "department": "",
+   "posted": "",
+   "score": 15,
+   "reasons": [
+    "חומרה/מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
    "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/FA.D5A",
    "company": "Sony Semiconductor Israel",
    "title": "Test and Product Engineer",
@@ -1125,6 +1166,26 @@
    "initial": true
   },
   {
+   "id": "NextVision|Integrators",
+   "company": "NextVision",
+   "title": "Integrators",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
+   "department": "",
+   "posted": "",
+   "score": 10,
+   "reasons": [
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
    "id": "Wiliot|https://www.wiliot.com/positions/position-f3_67d",
    "company": "Wiliot",
    "title": "Hardware Test and Product Engineer Israel - Caesarea",
@@ -1410,27 +1471,21 @@
    "initial": true
   },
   {
-   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
-   "company": "Prisma Photonics",
-   "title": "Senior Data Engineer - Prisma Photonics",
-   "url": "https://www.prismaphotonics.com/job/senior-data-engineer/",
-   "location": "Israel",
+   "id": "NextVision|Incoming Quality Control (IQC) Inspector",
+   "company": "NextVision",
+   "title": "Incoming Quality Control (IQC) Inspector",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
    "department": "",
    "posted": "",
-   "score": 5,
-   "reasons": [
-    "אופטיקה/פוטוניקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
+   "score": 6,
+   "reasons": [],
    "kind": "full",
    "tags": [
-    "פוטוניקה",
-    "סטארט-אפ"
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
    ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
+   "first_seen": "2026-12-19T23:12:23+00:00",
    "initial": true
   },
   {
@@ -1462,6 +1517,30 @@
    "company": "Prisma Photonics",
    "title": "Senior Full Stack Engineer - Prisma Photonics",
    "url": "https://www.prismaphotonics.com/job/senior-full-stack-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 5,
+   "reasons": [
+    "אופטיקה/פוטוניקה בכותרת",
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
+   "company": "Prisma Photonics",
+   "title": "Senior Data Engineer - Prisma Photonics",
+   "url": "https://www.prismaphotonics.com/job/senior-data-engineer/",
    "location": "Israel",
    "department": "",
    "posted": "",
@@ -5201,6 +5280,481 @@
     "מוליכים למחצה"
    ],
    "first_seen": "2026-12-19T20:26:41+00:00",
+   "initial": true
+  },
+  {
+   "id": "Medtronic Israel|R81499-1",
+   "company": "Medtronic Israel",
+   "title": "Senior Software Engineer - Data Engineering",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Software-Engineer---Data-Engineering_R81499-1",
+   "location": "Caesarea, Haifa, Israel",
+   "department": "",
+   "posted": "Posted 23 Days Ago",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "דימות"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00"
+  },
+  {
+   "id": "NextVision|Full Stack & Validation Engineer",
+   "company": "NextVision",
+   "title": "Full Stack & Validation Engineer",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "Python",
+    "עבודת מעבדה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "NextVision|Account manager and Sales Representative",
+   "company": "NextVision",
+   "title": "Account manager and Sales Representative",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "NextVision|Technical Marketing & Industry Relations Coordinator",
+   "company": "NextVision",
+   "title": "Technical Marketing & Industry Relations Coordinator",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "NextVision|Configuration Control Manager",
+   "company": "NextVision",
+   "title": "Configuration Control Manager",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "NextVision|Senior FPGA Developer",
+   "company": "NextVision",
+   "title": "Senior FPGA Developer",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "MATLAB",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "NextVision|Pre/Post Sale Technical Support Specialist",
+   "company": "NextVision",
+   "title": "Pre/Post Sale Technical Support Specialist",
+   "url": "https://nextvision-sys.com/careers/",
+   "location": "Ra'anana, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/test-manager/",
+   "company": "Weebit Nano",
+   "title": "Test Manager",
+   "url": "https://www.weebit-nano.com/job/test-manager/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/senior-product-engineer/",
+   "company": "Weebit Nano",
+   "title": "Senior Product Engineer",
+   "url": "https://www.weebit-nano.com/job/senior-product-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/devops-and-data-engineer/",
+   "company": "Weebit Nano",
+   "title": "DevOps and Data Engineer",
+   "url": "https://www.weebit-nano.com/job/devops-and-data-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "דורש 8+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/failure-analysis-engineer/",
+   "company": "Weebit Nano",
+   "title": "Failure Analysis Engineer",
+   "url": "https://www.weebit-nano.com/job/failure-analysis-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/analog-design-engineer/",
+   "company": "Weebit Nano",
+   "title": "Analog Design Engineer",
+   "url": "https://www.weebit-nano.com/job/analog-design-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 6+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Xtend|https://xtend.me/careers/warehouse-worker/",
+   "company": "Xtend",
+   "title": "Warehouse Worker Full-time Operations Tel-Aviv",
+   "url": "https://xtend.me/careers/warehouse-worker/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Xtend|https://xtend.me/careers/business-development-manager-israel-market/",
+   "company": "Xtend",
+   "title": "Business Development Manager – Israel Market Sales Tel-Aviv",
+   "url": "https://xtend.me/careers/business-development-manager-israel-market/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Xtend|https://xtend.me/careers/uas-operator-and-instructor/",
+   "company": "Xtend",
+   "title": "UAS Operator and Instructor Full-time Operations Tel-Aviv",
+   "url": "https://xtend.me/careers/uas-operator-and-instructor/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Xtend|https://xtend.me/careers/head-of-product-partnership/",
+   "company": "Xtend",
+   "title": "Head of Product Partnership Full-time R&D Tel-Aviv",
+   "url": "https://xtend.me/careers/head-of-product-partnership/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Xtend|https://xtend.me/careers/embedded-team-lead/",
+   "company": "Xtend",
+   "title": "Embedded Team Lead R&D Tel-Aviv",
+   "url": "https://xtend.me/careers/embedded-team-lead/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Xtend|https://xtend.me/careers/senior-guidance-engineer/",
+   "company": "Xtend",
+   "title": "Senior Guidance Engineer Full-time R&D Tel-Aviv",
+   "url": "https://xtend.me/careers/senior-guidance-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Xtend|https://xtend.me/careers/backend-team-lead-c/",
+   "company": "Xtend",
+   "title": "Development Team Lead R&D Tel-Aviv",
+   "url": "https://xtend.me/careers/backend-team-lead-c/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Ofil Systems|https://ofilsystems.com/positions/vp-of-research-development-vp-rd/",
+   "company": "Ofil Systems",
+   "title": "VP of Research & Development (VP R&D)",
+   "url": "https://ofilsystems.com/positions/vp-of-research-development-vp-rd/",
+   "location": "Ness Ziona, Science Park",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "UV"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Ofil Systems|https://ofilsystems.com/positions/quality-manager-qa-qc/",
+   "company": "Ofil Systems",
+   "title": "Quality Manager (QA & QC)",
+   "url": "https://ofilsystems.com/positions/quality-manager-qa-qc/",
+   "location": "Ness Ziona, Science Park",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "UV"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Maris-Tech|https://www.maris-tech.com/senior-software-engineer-digital-video-technologies/",
+   "company": "Maris-Tech",
+   "title": "Senior Software Engineer - Digital Video Technologies",
+   "url": "https://www.maris-tech.com/senior-software-engineer-digital-video-technologies/",
+   "location": "Rehovot, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
    "initial": true
   }
  ]

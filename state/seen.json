@@ -2550,7 +2550,8 @@
    "562932": "2026-12-19T19:47:55+00:00"
   },
   "Medtronic Israel": {
-   "R82515-1": "2026-12-19T19:47:55+00:00"
+   "R82515-1": "2026-12-19T19:47:55+00:00",
+   "R81499-1": "2026-12-19T23:12:23+00:00"
   },
   "Boston Scientific Yokneam": {
    "https://jobs.bostonscientific.com/job/Yokneam-Senior-Service-Development-Engineer/1438125400/": "2026-12-19T19:47:55+00:00"
@@ -2574,7 +2575,42 @@
    "JR-13646": "2026-12-19T20:26:41+00:00",
    "JR-19356-1": "2026-12-19T20:26:41+00:00"
   },
-  "J&J Biosense Webster": {}
+  "J&J Biosense Webster": {},
+  "NextVision": {
+   "Integrators": "2026-12-19T23:12:23+00:00",
+   "Full Stack & Validation Engineer": "2026-12-19T23:12:23+00:00",
+   "Incoming Quality Control (IQC) Inspector": "2026-12-19T23:12:23+00:00",
+   "Account manager and Sales Representative": "2026-12-19T23:12:23+00:00",
+   "Technical Marketing & Industry Relations Coordinator": "2026-12-19T23:12:23+00:00",
+   "Configuration Control Manager": "2026-12-19T23:12:23+00:00",
+   "Senior FPGA Developer": "2026-12-19T23:12:23+00:00",
+   "Pre/Post Sale Technical Support Specialist": "2026-12-19T23:12:23+00:00"
+  },
+  "Weebit Nano": {
+   "https://www.weebit-nano.com/job/test-characterization-engineer/": "2026-12-19T23:12:23+00:00",
+   "https://www.weebit-nano.com/job/test-manager/": "2026-12-19T23:12:23+00:00",
+   "https://www.weebit-nano.com/job/senior-product-engineer/": "2026-12-19T23:12:23+00:00",
+   "https://www.weebit-nano.com/job/devops-and-data-engineer/": "2026-12-19T23:12:23+00:00",
+   "https://www.weebit-nano.com/job/failure-analysis-engineer/": "2026-12-19T23:12:23+00:00",
+   "https://www.weebit-nano.com/job/analog-design-engineer/": "2026-12-19T23:12:23+00:00"
+  },
+  "Xtend": {
+   "https://xtend.me/careers/warehouse-worker/": "2026-12-19T23:12:23+00:00",
+   "https://xtend.me/careers/business-development-manager-israel-market/": "2026-12-19T23:12:23+00:00",
+   "https://xtend.me/careers/uas-operator-and-instructor/": "2026-12-19T23:12:23+00:00",
+   "https://xtend.me/careers/head-of-product-partnership/": "2026-12-19T23:12:23+00:00",
+   "https://xtend.me/careers/embedded-team-lead/": "2026-12-19T23:12:23+00:00",
+   "https://xtend.me/careers/senior-guidance-engineer/": "2026-12-19T23:12:23+00:00",
+   "https://xtend.me/careers/backend-team-lead-c/": "2026-12-19T23:12:23+00:00"
+  },
+  "Ofil Systems": {
+   "https://ofilsystems.com/positions/vp-of-research-development-vp-rd/": "2026-12-19T23:12:23+00:00",
+   "https://ofilsystems.com/positions/quality-manager-qa-qc/": "2026-12-19T23:12:23+00:00"
+  },
+  "Maris-Tech": {
+   "https://www.maris-tech.com/field-application-engineer/": "2026-12-19T23:12:23+00:00",
+   "https://www.maris-tech.com/senior-software-engineer-digital-video-technologies/": "2026-12-19T23:12:23+00:00"
+  }
  },
  "tg_offset": 981000195,
  "shown": [
