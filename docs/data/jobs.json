@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:01:44+00:00",
+ "updated": "2026-12-19T18:03:45+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -25825,41 +25825,6 @@
    "tags": [],
    "first_seen": "2026-11-09T20:38:42+00:00",
    "initial": true
-  },
-  {
-   "id": "Innoviz|CA.47E",
-   "company": "Innoviz",
-   "title": "Director Business Development – Defense Industry (DC Metropolitan Area - Remote)",
-   "url": "https://innoviz.tech/careers-3/co/usa/CA.47E/vp-business-development-defense-industry-dc-metropolitan-area-remote/all",
-   "location": "Santa Clara, US",
-   "department": "Business",
-   "posted": "2026-12-19T15:42:28Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-09T20:38:42+00:00"
-  },
-  {
-   "id": "Innoviz|BE.47D",
-   "company": "Innoviz",
-   "title": "Field Application Engineer (FAE) - Munich, Germany",
-   "url": "https://innoviz.tech/careers-3/co/business/BE.47D/field-application-engineer-fae-munich-germany",
-   "location": "Munich, DE",
-   "department": "Business",
-   "posted": "2026-12-19T14:23:16Z",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [],
-   "first_seen": "2026-11-09T20:38:42+00:00"
   },
   {
    "id": "Elbit Systems|19438",
