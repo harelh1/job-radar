@@ -2250,13 +2250,332 @@
    "E8.575": "2026-11-22T13:03:55+00:00",
    "71.677": "2026-12-14T23:15:58+00:00",
    "71.672": "2026-12-14T23:15:58+00:00"
+  },
+  "Prisma Photonics": {
+   "https://www.prismaphotonics.com/job/electro-optics-physicist/": "2026-12-19T19:47:55+00:00",
+   "https://www.prismaphotonics.com/job/electro-optics-systems-engineer/": "2026-12-19T19:47:55+00:00",
+   "https://www.prismaphotonics.com/job/senior-data-engineer/": "2026-12-19T19:47:55+00:00",
+   "https://www.prismaphotonics.com/job/senior-devops/": "2026-12-19T19:47:55+00:00",
+   "https://www.prismaphotonics.com/job/senior-full-stack-engineer/": "2026-12-19T19:47:55+00:00"
+  },
+  "CI Systems": {
+   "Mechanical engineer": "2026-12-19T19:47:55+00:00",
+   "Buyer": "2026-12-19T19:47:55+00:00",
+   "Final Test Technician": "2026-12-19T19:47:55+00:00",
+   "Quality Control": "2026-12-19T19:47:55+00:00",
+   "Electro-Optics Engineer": "2026-12-19T19:47:55+00:00"
+  },
+  "Quantum Art": {
+   "https://www.quantum-art.tech/positions/position-50_679": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-ca_570": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-3e_570": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-05_57e": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-9e_47e": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-0f_47c": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-d6_37a": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-c4_270": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-6d_f69": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-1d_f6e": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-bb_d66": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-40_f63": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-0f_e62": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-c9_e61": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-22_965": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-34_962": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-5a_96a": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-0f_862": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-0f_860": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-0f_865": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-0f_864": "2026-12-19T19:47:55+00:00",
+   "https://www.quantum-art.tech/positions/position-0f_867": "2026-12-19T19:47:55+00:00"
+  },
+  "Qedma": {
+   "F4.474": "2026-12-19T19:47:55+00:00",
+   "CD.677": "2026-12-19T19:47:55+00:00",
+   "70.576": "2026-12-19T19:47:55+00:00",
+   "EC.078": "2026-12-19T19:47:55+00:00"
+  },
+  "Smart Shooter": {
+   "B3.57E": "2026-12-19T19:47:55+00:00",
+   "73.677": "2026-12-19T19:47:55+00:00",
+   "4C.475": "2026-12-19T19:47:55+00:00",
+   "79.576": "2026-12-19T19:47:55+00:00",
+   "33.47D": "2026-12-19T19:47:55+00:00",
+   "F4.470": "2026-12-19T19:47:55+00:00",
+   "23.67D": "2026-12-19T19:47:55+00:00",
+   "B6.476": "2026-12-19T19:47:55+00:00",
+   "39.67E": "2026-12-19T19:47:55+00:00"
+  },
+  "UVision": {
+   "0F.47B": "2026-12-19T19:47:55+00:00",
+   "99.476": "2026-12-19T19:47:55+00:00",
+   "15.57A": "2026-12-19T19:47:55+00:00",
+   "F2.47F": "2026-12-19T19:47:55+00:00",
+   "3E.575": "2026-12-19T19:47:55+00:00",
+   "17.67C": "2026-12-19T19:47:55+00:00",
+   "03.470": "2026-12-19T19:47:55+00:00",
+   "41.478": "2026-12-19T19:47:55+00:00",
+   "7C.374": "2026-12-19T19:47:55+00:00",
+   "F2.47D": "2026-12-19T19:47:55+00:00",
+   "53.470": "2026-12-19T19:47:55+00:00",
+   "43.47C": "2026-12-19T19:47:55+00:00",
+   "13.470": "2026-12-19T19:47:55+00:00",
+   "C1.679": "2026-12-19T19:47:55+00:00"
+  },
+  "Airobotics": {
+   "0A.67D": "2026-12-19T19:47:55+00:00",
+   "05.576": "2026-12-19T19:47:55+00:00",
+   "EB.474": "2026-12-19T19:47:55+00:00",
+   "77.472": "2026-12-19T19:47:55+00:00",
+   "62.273": "2026-12-19T19:47:55+00:00",
+   "9D.07D": "2026-12-19T19:47:55+00:00",
+   "78.373": "2026-12-19T19:47:55+00:00",
+   "5B.B61": "2026-12-19T19:47:55+00:00",
+   "D8.768": "2026-12-19T19:47:55+00:00",
+   "ED.76D": "2026-12-19T19:47:55+00:00",
+   "99.57F": "2026-12-19T19:47:55+00:00",
+   "EB.47A": "2026-12-19T19:47:55+00:00",
+   "D5.27F": "2026-12-19T19:47:55+00:00",
+   "81.667": "2026-12-19T19:47:55+00:00",
+   "74.B6D": "2026-12-19T19:47:55+00:00",
+   "17.679": "2026-12-19T19:47:55+00:00",
+   "59.867": "2026-12-19T19:47:55+00:00"
+  },
+  "Elsight": {
+   "27.673": "2026-12-19T19:47:55+00:00",
+   "50.67F": "2026-12-19T19:47:55+00:00",
+   "56.57D": "2026-12-19T19:47:55+00:00",
+   "34.577": "2026-12-19T19:47:55+00:00",
+   "F6.57C": "2026-12-19T19:47:55+00:00",
+   "6E.175": "2026-12-19T19:47:55+00:00"
+  },
+  "Imagry": {
+   "8E.57A": "2026-12-19T19:47:55+00:00",
+   "79.57F": "2026-12-19T19:47:55+00:00",
+   "03.670": "2026-12-19T19:47:55+00:00"
+  },
+  "Scopio Labs": {
+   "01.676": "2026-12-19T19:47:55+00:00"
+  },
+  "Nanox": {
+   "93.478": "2026-12-19T19:47:55+00:00",
+   "67.670": "2026-12-19T19:47:55+00:00"
+  },
+  "Insightec": {
+   "D2.47B": "2026-12-19T19:47:55+00:00",
+   "E4.473": "2026-12-19T19:47:55+00:00",
+   "69.576": "2026-12-19T19:47:55+00:00",
+   "D5.578": "2026-12-19T19:47:55+00:00",
+   "8C.477": "2026-12-19T19:47:55+00:00",
+   "A2.473": "2026-12-19T19:47:55+00:00",
+   "66.574": "2026-12-19T19:47:55+00:00",
+   "17.67D": "2026-12-19T19:47:55+00:00"
+  },
+  "DustPhotonics": {
+   "EB.D67": "2026-12-19T19:47:55+00:00"
+  },
+  "Scodix": {},
+  "Teradyne (SiPh Haifa)": {
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/": "2026-12-19T19:47:55+00:00",
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Optical-Engineer-PIC%2C-Transceiver-%28Teradyne%2C-Haifa%2C-Israel%29/1458990100/": "2026-12-19T19:47:55+00:00",
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/": "2026-12-19T19:47:55+00:00",
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/": "2026-12-19T19:47:55+00:00",
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/": "2026-12-19T19:47:55+00:00",
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/": "2026-12-19T19:47:55+00:00",
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/": "2026-12-19T19:47:55+00:00",
+   "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/": "2026-12-19T19:47:55+00:00"
+  },
+  "Wiliot": {
+   "https://www.wiliot.com/positions/position-04_671": "2026-12-19T19:47:55+00:00",
+   "https://www.wiliot.com/positions/position-52_f66": "2026-12-19T19:47:55+00:00",
+   "https://www.wiliot.com/positions/position-f3_67d": "2026-12-19T19:47:55+00:00",
+   "https://www.wiliot.com/positions/position-2a_f46": "2026-12-19T19:47:55+00:00",
+   "https://www.wiliot.com/positions/position-a6_d68": "2026-12-19T19:47:55+00:00",
+   "https://www.wiliot.com/positions/position-d2_c6b": "2026-12-19T19:47:55+00:00",
+   "https://www.wiliot.com/positions/position-25_575": "2026-12-19T19:47:55+00:00",
+   "https://www.wiliot.com/positions/position-52_451": "2026-12-19T19:47:55+00:00"
+  },
+  "Valens": {
+   "https://www.valens.com/position/pmo-manager/": "2026-12-19T19:47:55+00:00",
+   "https://www.valens.com/position/embedded-sw-engineer/": "2026-12-19T19:47:55+00:00",
+   "https://www.valens.com/position/senior-backend-engineer/": "2026-12-19T19:47:55+00:00"
+  },
+  "ForSight Robotics": {
+   "https://www.forsightrobotics.com/positions/position-27_67d": "2026-12-19T19:47:55+00:00",
+   "https://www.forsightrobotics.com/positions/position-c2_67d": "2026-12-19T19:47:55+00:00",
+   "https://www.forsightrobotics.com/positions/position-c7_574": "2026-12-19T19:47:55+00:00",
+   "https://www.forsightrobotics.com/positions/position-65_577": "2026-12-19T19:47:55+00:00",
+   "https://www.forsightrobotics.com/positions/position-65_572": "2026-12-19T19:47:55+00:00",
+   "https://www.forsightrobotics.com/positions/position-eb_472": "2026-12-19T19:47:55+00:00"
+  },
+  "Classiq": {
+   "https://www.classiq.io/positions/position-72_275": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-32_37b": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-68_371": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-32_362": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-f1_c69": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-65_d6d": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-75_d66": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-96_d6f": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-22_f66": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-7a_379": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-01_478": "2026-12-19T19:47:55+00:00",
+   "https://www.classiq.io/positions/position-a0_571": "2026-12-19T19:47:55+00:00"
+  },
+  "Odysight.ai (ScoutCam)": {
+   "https://www.odysight.ai/career/system-engineer/": "2026-12-19T19:47:55+00:00",
+   "https://www.odysight.ai/career/senior-systems-hw-engineer/": "2026-12-19T19:47:55+00:00"
+  },
+  "UVeye": {
+   "https://uveye.com/job/system-engineer/": "2026-12-19T19:47:55+00:00",
+   "https://uveye.com/job/senior-order-management-analyst/": "2026-12-19T19:47:55+00:00",
+   "https://uveye.com/job/hr-generalist/": "2026-12-19T19:47:55+00:00",
+   "https://uveye.com/job/director-of-accounts/": "2026-12-19T19:47:55+00:00"
+  },
+  "Retym": {
+   "67.051": "2026-12-19T19:47:55+00:00",
+   "69.925": "2026-12-19T19:47:55+00:00",
+   "EE.640": "2026-12-19T19:47:55+00:00",
+   "BE.E50": "2026-12-19T19:47:55+00:00",
+   "B2.F4D": "2026-12-19T19:47:55+00:00",
+   "5E.15A": "2026-12-19T19:47:55+00:00",
+   "4A.341": "2026-12-19T19:47:55+00:00",
+   "6F.A3A": "2026-12-19T19:47:55+00:00",
+   "25.84D": "2026-12-19T19:47:55+00:00",
+   "2F.073": "2026-12-19T19:47:55+00:00",
+   "C2.F44": "2026-12-19T19:47:55+00:00",
+   "79.05B": "2026-12-19T19:47:55+00:00"
+  },
+  "flo Optics": {
+   "69.57C": "2026-12-19T19:47:55+00:00",
+   "B4.278": "2026-12-19T19:47:55+00:00",
+   "73.67D": "2026-12-19T19:47:55+00:00",
+   "A3.577": "2026-12-19T19:47:55+00:00"
+  },
+  "BIRD Aerosystems": {
+   "51.05B": "2026-12-19T19:47:55+00:00",
+   "F7.679": "2026-12-19T19:47:55+00:00",
+   "B6.861": "2026-12-19T19:47:55+00:00",
+   "A0.47D": "2026-12-19T19:47:55+00:00",
+   "C0.F51": "2026-12-19T19:47:55+00:00",
+   "95.D65": "2026-12-19T19:47:55+00:00",
+   "A5.863": "2026-12-19T19:47:55+00:00",
+   "AD.76C": "2026-12-19T19:47:55+00:00",
+   "07.477": "2026-12-19T19:47:55+00:00",
+   "83.E60": "2026-12-19T19:47:55+00:00",
+   "AA.47B": "2026-12-19T19:47:55+00:00",
+   "C7.67D": "2026-12-19T19:47:55+00:00",
+   "AD.260": "2026-12-19T19:47:55+00:00"
+  },
+  "Pixel Sight": {
+   "BF.470": "2026-12-19T19:47:55+00:00",
+   "81.772": "2026-12-19T19:47:55+00:00",
+   "D8.476": "2026-12-19T19:47:55+00:00",
+   "8B.47F": "2026-12-19T19:47:55+00:00",
+   "99.472": "2026-12-19T19:47:55+00:00",
+   "D8.470": "2026-12-19T19:47:55+00:00",
+   "DA.477": "2026-12-19T19:47:55+00:00",
+   "13.679": "2026-12-19T19:47:55+00:00"
+  },
+  "ImageSat International": {
+   "8F.668": "2026-12-19T19:47:55+00:00",
+   "FF.474": "2026-12-19T19:47:55+00:00",
+   "70.379": "2026-12-19T19:47:55+00:00",
+   "F0.675": "2026-12-19T19:47:55+00:00",
+   "05.57B": "2026-12-19T19:47:55+00:00",
+   "C0.47C": "2026-12-19T19:47:55+00:00",
+   "1B.27A": "2026-12-19T19:47:55+00:00"
+  },
+  "Bagira Systems": {
+   "B4.47D": "2026-12-19T19:47:55+00:00",
+   "B4.47D-51.706": "2026-12-19T19:47:55+00:00",
+   "23.F61": "2026-12-19T19:47:55+00:00",
+   "1D.468": "2026-12-19T19:47:55+00:00",
+   "89.573": "2026-12-19T19:47:55+00:00",
+   "51.B6C": "2026-12-19T19:47:55+00:00",
+   "5C.37E": "2026-12-19T19:47:55+00:00",
+   "EF.A22": "2026-12-19T19:47:55+00:00",
+   "64.051": "2026-12-19T19:47:55+00:00",
+   "C3.843": "2026-12-19T19:47:55+00:00",
+   "02.B21": "2026-12-19T19:47:55+00:00",
+   "EA.56E": "2026-12-19T19:47:55+00:00",
+   "D1.D22": "2026-12-19T19:47:55+00:00",
+   "7B.A68": "2026-12-19T19:47:55+00:00",
+   "3B.03C": "2026-12-19T19:47:55+00:00",
+   "7B.B25": "2026-12-19T19:47:55+00:00",
+   "F0.35E": "2026-12-19T19:47:55+00:00",
+   "DB.B20": "2026-12-19T19:47:55+00:00",
+   "50.D47": "2026-12-19T19:47:55+00:00",
+   "1F.D2A": "2026-12-19T19:47:55+00:00"
+  },
+  "InZiv": {},
+  "Samsung Israel": {
+   "81.470": "2026-12-19T19:47:55+00:00",
+   "DF.86A": "2026-12-19T19:47:55+00:00",
+   "AE.47A": "2026-12-19T19:47:55+00:00",
+   "07.67E": "2026-12-19T19:47:55+00:00",
+   "D4.57C": "2026-12-19T19:47:55+00:00",
+   "90.574": "2026-12-19T19:47:55+00:00",
+   "B8.869": "2026-12-19T19:47:55+00:00",
+   "A3.E6B": "2026-12-19T19:47:55+00:00",
+   "15.573": "2026-12-19T19:47:55+00:00",
+   "A5.57D": "2026-12-19T19:47:55+00:00",
+   "E2.374": "2026-12-19T19:47:55+00:00",
+   "CC.C63": "2026-12-19T19:47:55+00:00"
+  },
+  "Augmedics": {},
+  "Lidwave": {
+   "https://www.lidwave.com/wp-content/uploads/2026/06/Head-of-Systems-Integration-Engineering-NPI.pdf": "2026-12-19T19:47:55+00:00",
+   "https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_Senior_Optomechanical_Engineer.pdf": "2026-12-19T19:47:55+00:00",
+   "https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_VP_RD.pdf": "2026-12-19T19:47:55+00:00"
+  },
+  "IARD": {
+   "Optical design engineer": "2026-12-19T19:47:55+00:00"
+  },
+  "Nanomotion": {
+   "System Engineer": "2026-12-19T19:47:55+00:00",
+   "Program Manager - High-End Motion Systems": "2026-12-19T19:47:55+00:00",
+   "Mechanical Engineering Student": "2026-12-19T19:47:55+00:00",
+   "R&D Director": "2026-12-19T19:47:55+00:00",
+   "Sales Operations Administrator": "2026-12-19T19:47:55+00:00",
+   "Product Line Leader Engineer": "2026-12-19T19:47:55+00:00",
+   "Hardware Engineer": "2026-12-19T19:47:55+00:00"
+  },
+  "SPO Precision Optics": {
+   "https://www.spo.tech/jobs/mechanical-engineer-mechanisms-motion-systems/": "2026-12-19T19:47:55+00:00",
+   "https://www.spo.tech/jobs/senior-optomechanical-engineer/": "2026-12-19T19:47:55+00:00"
+  },
+  "Samsung Research Israel": {},
+  "Philips Israel": {
+   "562932": "2026-12-19T19:47:55+00:00"
+  },
+  "Medtronic Israel": {
+   "R82515-1": "2026-12-19T19:47:55+00:00"
+  },
+  "Boston Scientific Yokneam": {
+   "https://jobs.bostonscientific.com/job/Yokneam-Senior-Service-Development-Engineer/1438125400/": "2026-12-19T19:47:55+00:00"
+  },
+  "Sony Semiconductor Israel": {
+   "https://www.altairsemi.com/careers/7A.670": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/26.86B": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/FA.D5A": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/05.27C": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/DA.47E": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/B0.47A": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/3C.37E": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/D3.B6B": "2026-12-19T19:47:55+00:00",
+   "https://www.altairsemi.com/careers/7E.574": "2026-12-19T19:47:55+00:00"
   }
  },
- "tg_offset": 981000194,
+ "tg_offset": 981000195,
  "shown": [
+  "Airobotics|74.B6D",
   "Applied Materials|R2519839",
   "Applied Materials|R2626909",
   "Applied Materials|R2631898",
+  "Applied Materials|R2634003",
+  "BIRD Aerosystems|B6.861",
+  "CI Systems|Electro-Optics Engineer",
   "Credo|835a5ae5-9fdc-43eb-a4a4-d2a1db274670",
   "Elbit Systems|20029",
   "Elbit Systems|20364",
@@ -2272,6 +2591,9 @@
   "Elbit Systems|21120",
   "Elbit Systems|21156",
   "Elbit Systems|21174",
+  "Elbit Systems|21265",
+  "IARD|Optical design engineer",
+  "ImageSat International|FF.474",
   "KLA (Orbotech)|2640817-1",
   "Lumus|3A.759",
   "MKS Ophir|R20492",
@@ -2284,60 +2606,115 @@
   "OpticSolution|3W893V8W",
   "OpticSolution|RYW73546",
   "OpticSolution|X975WWX3",
+  "Prisma Photonics|https://www.prismaphotonics.com/job/electro-optics-physicist/",
+  "Prisma Photonics|https://www.prismaphotonics.com/job/electro-optics-systems-engineer/",
+  "Quantum Art|https://www.quantum-art.tech/positions/position-0f_865",
   "Quantum Source|94410725-95ea-445b-8d41-9ef58519c147",
   "SCD|Student Position in Physics Derivatives Cooled Department",
+  "Samsung Israel|81.470",
+  "Samsung Israel|AE.47A",
   "TriEye|60.867"
  ],
  "last_ranked": [
   {
-   "id": "Elbit Systems|21156",
-   "title": "Electro-Optical Systems Engineering – Student position",
-   "company": "Elbit Systems"
+   "id": "CI Systems|Electro-Optics Engineer",
+   "title": "Electro-Optics Engineer",
+   "company": "CI Systems"
   },
   {
-   "id": "KLA (Orbotech)|2640817-1",
-   "title": "Physicist - Electro Optics Engineer",
-   "company": "KLA (Orbotech)"
+   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/electro-optics-physicist/",
+   "title": "Electro Optics Physicist - Prisma Photonics",
+   "company": "Prisma Photonics"
   },
   {
-   "id": "OpticSolution|X975WWX3",
-   "title": "R&D Electro-Optics Engineer﻿",
-   "company": "OpticSolution"
+   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/electro-optics-systems-engineer/",
+   "title": "Electro Optics Systems Engineer - Prisma Photonics",
+   "company": "Prisma Photonics"
   },
   {
-   "id": "Applied Materials|R2631898",
-   "title": "Physicist  (Advanced Optical Systems)",
-   "company": "Applied Materials"
+   "id": "Samsung Israel|AE.47A",
+   "title": "Computer Vision and 3D Imaging Algorithm Student",
+   "company": "Samsung Israel"
   },
   {
-   "id": "Lumus|3A.759",
-   "title": "Optical Design Engineer-– Advanced R&D",
-   "company": "Lumus"
+   "id": "Quantum Art|https://www.quantum-art.tech/positions/position-0f_865",
+   "title": "Experimental Physicist - EO",
+   "company": "Quantum Art"
   },
   {
-   "id": "SCD|Student Position in Physics Derivatives Cooled Department",
-   "title": "Student Position in Physics Derivatives Cooled Department",
-   "company": "SCD"
+   "id": "IARD|Optical design engineer",
+   "title": "Optical design engineer",
+   "company": "IARD"
   },
   {
-   "id": "Elbit Systems|21174",
-   "title": "Electro-Optical Integration Specialist",
-   "company": "Elbit Systems"
+   "id": "BIRD Aerosystems|B6.861",
+   "title": "EO System Engineer",
+   "company": "BIRD Aerosystems"
   },
   {
-   "id": "Nova|BD.667",
-   "title": "New Technology Research Experimental Physicist",
-   "company": "Nova"
+   "id": "ImageSat International|FF.474",
+   "title": "Mechanical & Thermal Design Engineer",
+   "company": "ImageSat International"
   },
   {
-   "id": "Elbit Systems|20626",
-   "title": "Electro-Optics Operational Research Eng",
-   "company": "Elbit Systems"
+   "id": "Samsung Israel|81.470",
+   "title": "Algorithm Student",
+   "company": "Samsung Israel"
   },
   {
-   "id": "Elbit Systems|20928",
-   "title": "System Engineering Student – Algorithms Team",
-   "company": "Elbit Systems"
+   "id": "Airobotics|74.B6D",
+   "title": "UAS System Engineer – ArduPilot & Flight Control",
+   "company": "Airobotics"
   }
+ ],
+ "bulk_added": [
+  "airobotics",
+  "augmedics",
+  "bagira systems",
+  "bird aerosystems",
+  "boston scientific yokneam",
+  "ci systems",
+  "classiq",
+  "dustphotonics",
+  "elsight",
+  "flo optics",
+  "forsight robotics",
+  "ge healthcare israel",
+  "iard",
+  "imagesat international",
+  "imagry",
+  "insightec",
+  "inziv",
+  "j&j biosense webster",
+  "lidwave",
+  "maris-tech",
+  "medtronic israel",
+  "nanomotion",
+  "nanox",
+  "nextvision",
+  "odysight.ai (scoutcam)",
+  "ofil systems",
+  "philips israel",
+  "pixel sight",
+  "prisma photonics",
+  "qedma",
+  "quantum art",
+  "retym",
+  "ribbon (eci)",
+  "samsung israel",
+  "samsung research israel",
+  "scodix",
+  "scopio labs",
+  "smart shooter",
+  "sony semiconductor israel",
+  "spo precision optics",
+  "teradyne (siph haifa)",
+  "uveye",
+  "uvision",
+  "valens",
+  "vishay israel",
+  "weebit nano",
+  "wiliot",
+  "xtend"
  ]
 }

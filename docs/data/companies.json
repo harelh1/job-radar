@@ -1,516 +1,799 @@
 {
- "updated": "2026-12-19T18:03:45+00:00",
- "pending": [
-  {
-   "name": "Rafael",
-   "reason": "אתר המשרות חסום לסריקה אוטומטית (הגנת בוטים)"
-  },
-  {
-   "name": "Israel Aerospace Industries (IAI / Elta)",
-   "reason": "אתר המשרות חסום לסריקה אוטומטית (הגנת בוטים)"
-  },
-  {
-   "name": "Apple Israel",
-   "reason": "האתר לא הגיב לסריקה"
-  },
-  {
-   "name": "BIRD Aerosystems",
-   "url": "https://www.birdaero.com/careers/",
-   "requested": "2026-11-13T08:25:11+00:00",
-   "reason": "לא הצלחתי לפתוח את הקישור (HTTPError)"
-  }
- ],
+ "updated": "2026-12-19T19:47:56+00:00",
+ "pending": [],
  "companies": [
   {
-   "name": "Elbit Systems",
-   "type": "elbit",
+   "name": "Prisma Photonics",
+   "type": "links",
    "tags": [
-    "ביטחוני",
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 5
+   },
+   "careers_url": "https://www.prismaphotonics.com/careers/",
+   "note": null
+  },
+  {
+   "name": "CI Systems",
+   "type": "blocks",
+   "tags": [
     "אלקטרו-אופטיקה"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 557
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 5
    },
-   "careers_url": "https://elbitsystemscareer.com/jobs/",
+   "careers_url": "https://www.ci-systems.com/careers",
    "note": null
   },
   {
-   "name": "KLA (Orbotech)",
-   "type": "workday",
+   "name": "Quantum Art",
+   "type": "blocks",
    "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
+    "קוונטים",
+    "סטארט-אפ"
    ],
    "status": {
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_ok": "2026-12-07T01:27:33+00:00",
-    "count": 83,
-    "last_try": "2026-12-19T18:03:45+00:00"
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 22
    },
-   "careers_url": null,
+   "careers_url": "https://www.quantum-art.tech/careers",
    "note": null
   },
   {
-   "name": "Applied Materials",
-   "type": "workday",
+   "name": "NextVision",
+   "type": "blocks",
    "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה"
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_ok": "2026-12-10T09:15:47+00:00",
-    "count": 82,
-    "last_try": "2026-12-19T18:03:45+00:00"
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "last_try": "2026-12-19T19:47:55+00:00"
    },
-   "careers_url": null,
+   "careers_url": "https://nextvision-sys.com/careers/",
    "note": null
   },
   {
-   "name": "Intel",
-   "type": "workday",
+   "name": "Qedma",
+   "type": "comeet",
    "tags": [
-    "מוליכים למחצה"
+    "קוונטים",
+    "סטארט-אפ"
    ],
    "status": {
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_ok": "2026-12-19T06:42:10+00:00",
-    "count": 19,
-    "last_try": "2026-12-19T18:03:45+00:00"
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 4
    },
-   "careers_url": null,
+   "careers_url": "https://www.qedma.com/careers/",
    "note": null
   },
   {
-   "name": "NVIDIA",
-   "type": "workday",
+   "name": "Smart Shooter",
+   "type": "comeet",
    "tags": [
-    "מוליכים למחצה",
-    "פוטוניקה"
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
    ],
    "status": {
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_ok": "2026-12-01T23:02:50+00:00",
-    "count": 383,
-    "last_try": "2026-12-19T18:03:45+00:00"
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 9
    },
-   "careers_url": null,
+   "careers_url": "https://www.smart-shooter.com/",
    "note": null
   },
   {
-   "name": "Marvell",
-   "type": "workday",
+   "name": "UVision",
+   "type": "comeet",
    "tags": [
-    "מוליכים למחצה"
+    "ביטחוני"
    ],
    "status": {
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_ok": "2026-12-19T17:25:58+00:00",
-    "count": 7,
-    "last_try": "2026-12-19T18:03:45+00:00"
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 14
    },
-   "careers_url": null,
+   "careers_url": "https://uvisionuav.com/",
    "note": null
   },
   {
-   "name": "HP Indigo",
-   "type": "workday",
+   "name": "Airobotics",
+   "type": "comeet",
+   "tags": [
+    "רחפנים"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 17
+   },
+   "careers_url": "https://www.airoboticsdrones.com/careers/",
+   "note": null
+  },
+  {
+   "name": "Elsight",
+   "type": "comeet",
+   "tags": [
+    "ביטחוני"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 6
+   },
+   "careers_url": "https://www.elsight.com/careers/",
+   "note": null
+  },
+  {
+   "name": "Imagry",
+   "type": "comeet",
    "tags": [
     "דימות"
    ],
    "status": {
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_ok": "2026-12-19T18:01:44+00:00",
-    "count": 11,
-    "last_try": "2026-12-19T18:03:45+00:00"
-   },
-   "careers_url": null,
-   "note": null
-  },
-  {
-   "name": "Nova",
-   "type": "comeet",
-   "tags": [
-    "מוליכים למחצה",
-    "מטרולוגיה אופטית"
-   ],
-   "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 47
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 3
    },
-   "careers_url": null,
+   "careers_url": "https://imagry.co/",
    "note": null
   },
   {
-   "name": "Lumus",
+   "name": "Scopio Labs",
    "type": "comeet",
    "tags": [
-    "אופטיקה",
-    "AR"
-   ],
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 1
-   },
-   "careers_url": null,
-   "note": null
-  },
-  {
-   "name": "TriEye",
-   "type": "comeet",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "גלאים"
-   ],
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 5,
-    "last_try": "2026-11-19T15:38:16+00:00"
-   },
-   "careers_url": null,
-   "note": null
-  },
-  {
-   "name": "Lumenis",
-   "type": "comeet",
-   "tags": [
-    "לייזרים",
+    "דימות",
     "רפואי"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 13,
-    "last_try": "2026-11-19T15:38:16+00:00"
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 1
    },
-   "careers_url": null,
+   "careers_url": "https://scopiolabs.com/careers/",
    "note": null
   },
   {
-   "name": "Arbe Robotics",
+   "name": "Nanox",
    "type": "comeet",
    "tags": [
-    "רדאר",
-    "רכב"
+    "דימות",
+    "רפואי"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 7,
-    "last_try": "2026-12-06T12:06:30+00:00"
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 2
    },
-   "careers_url": null,
+   "careers_url": "https://www.nanox.vision/careers/",
    "note": null
   },
   {
-   "name": "Rail Vision",
+   "name": "Insightec",
    "type": "comeet",
    "tags": [
-    "אלקטרו-אופטיקה",
-    "דימות"
+    "רפואי",
+    "פיזיקה"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 0,
-    "last_try": "2026-12-09T19:53:09+00:00"
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 8
    },
-   "careers_url": null,
+   "careers_url": "https://www.comeet.com/jobs/insightec/4A.004",
    "note": null
   },
   {
-   "name": "Quantum Machines",
+   "name": "DustPhotonics",
    "type": "comeet",
+   "tags": [
+    "פוטוניקה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 1
+   },
+   "careers_url": "https://www.comeet.com/jobs/dustphotonics/05.00B",
+   "note": null
+  },
+  {
+   "name": "Scodix",
+   "type": "comeet",
+   "tags": [
+    "דפוס דיגיטלי"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 0
+   },
+   "careers_url": "https://scodix.com/company/careers/",
+   "note": null
+  },
+  {
+   "name": "Vishay Israel",
+   "type": "workday",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "last_try": "2026-12-19T19:47:55+00:00",
+    "backoff_until": 1797711475
+   },
+   "careers_url": "https://jobs.vishay.com/",
+   "note": null
+  },
+  {
+   "name": "Teradyne (SiPh Haifa)",
+   "type": "links",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 8
+   },
+   "careers_url": "https://jobs.teradyne.com/search/?q=&locationsearch=Israel",
+   "note": null
+  },
+  {
+   "name": "Weebit Nano",
+   "type": "links",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "last_try": "2026-12-19T19:47:55+00:00"
+   },
+   "careers_url": "https://www.weebit-nano.com/careers/",
+   "note": null
+  },
+  {
+   "name": "Wiliot",
+   "type": "links",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 8
+   },
+   "careers_url": "https://www.wiliot.com/careers/",
+   "note": null
+  },
+  {
+   "name": "Valens",
+   "type": "links",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 3
+   },
+   "careers_url": "https://www.valens.com/careers/",
+   "note": null
+  },
+  {
+   "name": "Xtend",
+   "type": "links",
+   "tags": [
+    "ביטחוני",
+    "רחפנים"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "last_try": "2026-12-19T19:47:55+00:00"
+   },
+   "careers_url": "https://www.xtend.me/careers/",
+   "note": null
+  },
+  {
+   "name": "ForSight Robotics",
+   "type": "links",
+   "tags": [
+    "רפואי",
+    "אופטיקה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 6
+   },
+   "careers_url": "https://www.forsightrobotics.com/careers/",
+   "note": null
+  },
+  {
+   "name": "Classiq",
+   "type": "links",
    "tags": [
     "קוונטים"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 24,
-    "last_try": "2026-11-19T15:38:16+00:00"
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 12
    },
-   "careers_url": null,
+   "careers_url": "https://www.classiq.io/careers-page",
    "note": null
   },
   {
-   "name": "OpticSolution",
-   "type": "careerspage",
-   "tags": [
-    "אופטיקה",
-    "ירושלים"
-   ],
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 20
-   },
-   "careers_url": null,
-   "note": null
-  },
-  {
-   "name": "Mobileye",
+   "name": "Odysight.ai (ScoutCam)",
    "type": "links",
    "tags": [
-    "רכב",
-    "דימות",
-    "ירושלים"
+    "דימות"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 139,
-    "last_try": "2026-11-14T16:07:23+00:00"
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 2
    },
-   "careers_url": null,
+   "careers_url": "https://www.scoutcam.com/careers/",
    "note": null
   },
   {
-   "name": "Tower Semiconductor",
-   "type": "links",
+   "name": "UVeye",
+   "type": "blocks",
    "tags": [
+    "ראייה ממוחשבת"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 4
+   },
+   "careers_url": "https://uveye.com/careers/",
+   "note": null
+  },
+  {
+   "name": "Retym",
+   "type": "comeet",
+   "tags": [
+    "פוטוניקה",
     "מוליכים למחצה"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 12
+   },
+   "careers_url": "https://retym.com/careers-2/",
+   "note": null
+  },
+  {
+   "name": "flo Optics",
+   "type": "comeet",
+   "tags": [
+    "אופטיקה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 4
+   },
+   "careers_url": "https://www.flo-optics.com/",
+   "note": null
+  },
+  {
+   "name": "BIRD Aerosystems",
+   "type": "comeet",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 13
+   },
+   "careers_url": "https://www.comeet.com/jobs/birdaero/97.006",
+   "note": null
+  },
+  {
+   "name": "Pixel Sight",
+   "type": "comeet",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 8
+   },
+   "careers_url": "https://www.comeet.com/jobs/pixelsight/7B.00E",
+   "note": null
+  },
+  {
+   "name": "ImageSat International",
+   "type": "comeet",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 7
+   },
+   "careers_url": "https://www.comeet.com/jobs/isi/86.000",
+   "note": null
+  },
+  {
+   "name": "Bagira Systems",
+   "type": "comeet",
+   "tags": [
+    "ביטחוני",
+    "סימולטורים"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 20
+   },
+   "careers_url": "https://www.comeet.com/jobs/bagirasystems/47.006",
+   "note": null
+  },
+  {
+   "name": "InZiv",
+   "type": "comeet",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 0
+   },
+   "careers_url": "https://www.comeet.com/jobs/inziv/78.001",
+   "note": null
+  },
+  {
+   "name": "Samsung Israel",
+   "type": "comeet",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 12
+   },
+   "careers_url": "https://www.comeet.com/jobs/samsung/D4.005",
+   "note": null
+  },
+  {
+   "name": "Augmedics",
+   "type": "comeet",
+   "tags": [
+    "AR",
+    "רפואי"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 0
+   },
+   "careers_url": "https://www.comeet.com/jobs/augmedics/26.00C",
+   "note": null
+  },
+  {
+   "name": "Lidwave",
+   "type": "blocks",
+   "tags": [
+    "LiDAR",
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 3
+   },
+   "careers_url": "https://www.lidwave.com/career/",
+   "note": null
+  },
+  {
+   "name": "Ofil Systems",
+   "type": "blocks",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "UV"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "last_try": "2026-12-19T19:47:55+00:00"
+   },
+   "careers_url": "https://ofilsystems.com/company/about/",
+   "note": null
+  },
+  {
+   "name": "IARD",
+   "type": "blocks",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 1
+   },
+   "careers_url": "https://www.iard.co.il/careers",
+   "note": null
+  },
+  {
+   "name": "Maris-Tech",
+   "type": "blocks",
+   "tags": [
+    "דימות",
+    "ביטחוני"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 403: Forbidden",
+    "last_try": "2026-12-19T19:47:55+00:00"
+   },
+   "careers_url": "https://www.maris-tech.com/about/join-us/",
+   "note": null
+  },
+  {
+   "name": "Nanomotion",
+   "type": "blocks",
+   "tags": [
+    "אופטרוניקה",
+    "מכטרוניקה"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 7
+   },
+   "careers_url": "https://nanomotion.com/careers/",
+   "note": null
+  },
+  {
+   "name": "SPO Precision Optics",
+   "type": "links",
+   "tags": [
+    "אופטיקה",
+    "ייצור אופטי"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 2
+   },
+   "careers_url": "https://www.spo.tech/jobs/",
+   "note": null
+  },
+  {
+   "name": "Samsung Research Israel",
+   "type": "workday",
+   "tags": [
+    "אופטיקה",
+    "מו\"פ רב-לאומי"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
     "count": 0
    },
    "careers_url": null,
    "note": null
   },
   {
-   "name": "Opsys",
-   "type": "links",
+   "name": "Philips Israel",
+   "type": "workday",
    "tags": [
-    "LiDAR",
-    "אלקטרו-אופטיקה"
+    "דימות רפואי"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 8,
-    "last_try": "2026-11-09T20:08:37+00:00"
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 1
    },
    "careers_url": null,
    "note": null
   },
   {
-   "name": "Xsight Labs",
+   "name": "GE HealthCare Israel",
+   "type": "workday",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "last_try": "2026-12-19T19:47:55+00:00",
+    "backoff_until": 1797711475
+   },
+   "careers_url": null,
+   "note": null
+  },
+  {
+   "name": "Medtronic Israel",
+   "type": "workday",
+   "tags": [
+    "רפואי",
+    "דימות"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 1
+   },
+   "careers_url": null,
+   "note": null
+  },
+  {
+   "name": "J&J Biosense Webster",
+   "type": "workday",
+   "tags": [
+    "רפואי"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "last_try": "2026-12-19T19:47:55+00:00",
+    "backoff_until": 1797711475
+   },
+   "careers_url": null,
+   "note": null
+  },
+  {
+   "name": "Ribbon (ECI)",
+   "type": "workday",
+   "tags": [
+    "תקשורת אופטית"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": false,
+    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "last_try": "2026-12-19T19:47:55+00:00",
+    "backoff_until": 1797711475
+   },
+   "careers_url": null,
+   "note": null
+  },
+  {
+   "name": "Boston Scientific Yokneam",
    "type": "links",
    "tags": [
+    "לייזרים רפואיים"
+   ],
+   "status": {
+    "last_scan": 1797709611,
+    "ok": true,
+    "error": null,
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 1
+   },
+   "careers_url": "https://jobs.bostonscientific.com/search/?q=&locationsearch=Israel",
+   "note": null
+  },
+  {
+   "name": "Sony Semiconductor Israel",
+   "type": "links",
+   "tags": [
+    "חיישני תמונה",
     "מוליכים למחצה"
    ],
    "status": {
+    "last_scan": 1797709611,
     "ok": true,
     "error": null,
-    "last_try": "2026-12-19T01:32:18+00:00",
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 23
+    "last_ok": "2026-12-19T19:47:55+00:00",
+    "count": 9
    },
-   "careers_url": null,
-   "note": null
-  },
-  {
-   "name": "Camtek",
-   "type": "links",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 30,
-    "last_try": "2026-12-19T06:44:12+00:00"
-   },
-   "careers_url": "https://www.camtek.com/careers/open-positions/",
-   "note": null
-  },
-  {
-   "name": "Innoviz",
-   "type": "comeet",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 3,
-    "last_try": "2026-11-19T15:38:16+00:00"
-   },
-   "careers_url": "https://www.comeet.com/jobs/innoviz/52.004",
-   "note": null
-  },
-  {
-   "name": "MKS Ophir",
-   "type": "workday",
-   "tags": null,
-   "status": {
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_ok": "2026-12-19T12:47:17+00:00",
-    "count": 21,
-    "last_try": "2026-12-19T18:03:45+00:00"
-   },
-   "careers_url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersEMEA",
-   "note": null
-  },
-  {
-   "name": "SCD",
-   "type": "scd",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 35,
-    "last_try": "2026-12-19T06:44:12+00:00"
-   },
-   "careers_url": "https://www.scd-infrared.com/find-a-job/",
-   "note": null
-  },
-  {
-   "name": "Xsight Labs",
-   "type": "comeet",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 23,
-    "last_try": "2026-12-19T01:32:18+00:00"
-   },
-   "careers_url": "https://www.comeet.com/jobs/xsightlabs/46.00C",
-   "note": null
-  },
-  {
-   "name": "Innoviz",
-   "type": "comeet",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 3,
-    "last_try": "2026-11-19T15:38:16+00:00"
-   },
-   "careers_url": "https://www.comeet.com/jobs/innoviz/52.004",
-   "note": null
-  },
-  {
-   "name": "Quantum Source",
-   "type": "hibob",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 8
-   },
-   "careers_url": "https://qslabshr.careers.hibob.com/",
-   "note": null
-  },
-  {
-   "name": "Credo",
-   "type": "hibob",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 11
-   },
-   "careers_url": "https://credo.careers.hibob.com/",
-   "note": null
-  },
-  {
-   "name": "Corephotonics",
-   "type": "links",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 14,
-    "last_try": "2026-12-19T06:44:12+00:00"
-   },
-   "careers_url": "https://corephotonics.com/careers/",
-   "note": null
-  },
-  {
-   "name": "Orbit",
-   "type": "comeet",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 14,
-    "last_try": "2026-11-19T15:38:16+00:00"
-   },
-   "careers_url": "https://www.orbit-cs.com/careers/",
-   "note": null
-  },
-  {
-   "name": "Raicol Crystals",
-   "type": "links",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 12,
-    "last_try": "2026-11-27T10:09:09+00:00"
-   },
-   "careers_url": "https://www.raicol.com/careers",
-   "note": null
-  },
-  {
-   "name": "QuamCore",
-   "type": "links",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 5
-   },
-   "careers_url": "https://www.quamcore.com/careers",
-   "note": null
-  },
-  {
-   "name": "Alma Lasers",
-   "type": "comeet",
-   "tags": null,
-   "status": {
-    "ok": true,
-    "error": null,
-    "last_ok": "2026-12-19T18:03:45+00:00",
-    "count": 6,
-    "last_try": "2026-11-19T15:38:16+00:00"
-   },
-   "careers_url": "https://www.comeet.com/jobs/almalasers/67.006",
+   "careers_url": "https://www.altairsemi.com/careers/",
    "note": null
   }
  ]
