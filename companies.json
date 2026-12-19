@@ -15,10 +15,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 5
    },
    "initialized": true
@@ -36,10 +36,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 5
    },
    "initialized": true
@@ -59,10 +59,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 22
    },
    "initialized": true
@@ -81,10 +81,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:20:57+00:00"
+    "last_try": "2026-12-19T20:24:45+00:00"
    }
   },
   {
@@ -101,10 +101,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 4
    },
    "initialized": true
@@ -123,10 +123,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 9
    },
    "initialized": true
@@ -144,10 +144,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 14
    },
    "initialized": true
@@ -165,10 +165,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 17
    },
    "initialized": true
@@ -186,10 +186,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 6
    },
    "initialized": true
@@ -207,10 +207,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 3
    },
    "initialized": true
@@ -229,10 +229,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 1
    },
    "initialized": true
@@ -251,10 +251,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 2
    },
    "initialized": true
@@ -273,10 +273,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 8
    },
    "initialized": true
@@ -294,10 +294,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 1
    },
    "initialized": true
@@ -315,10 +315,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 0
    },
    "initialized": true
@@ -337,11 +337,11 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": false,
     "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_try": "2026-12-19T20:20:57+00:00",
-    "backoff_until": 1797713457
+    "last_try": "2026-12-19T20:24:45+00:00",
+    "backoff_until": 1797713685
    }
   },
   {
@@ -358,10 +358,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 8
    },
    "initialized": true
@@ -378,10 +378,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:20:57+00:00"
+    "last_try": "2026-12-19T20:24:45+00:00"
    }
   },
   {
@@ -396,10 +396,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 8
    },
    "initialized": true
@@ -416,10 +416,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 3
    },
    "initialized": true
@@ -437,10 +437,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:20:57+00:00"
+    "last_try": "2026-12-19T20:24:45+00:00"
    }
   },
   {
@@ -456,10 +456,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 6
    },
    "initialized": true
@@ -476,10 +476,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 12
    },
    "initialized": true
@@ -496,10 +496,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 2
    },
    "initialized": true
@@ -519,10 +519,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 4
    },
    "initialized": true
@@ -541,10 +541,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 12
    },
    "initialized": true
@@ -562,10 +562,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 4
    },
    "initialized": true
@@ -584,10 +584,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 13
    },
    "initialized": true
@@ -607,10 +607,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 8
    },
    "initialized": true
@@ -629,10 +629,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 7
    },
    "initialized": true
@@ -651,10 +651,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 20
    },
    "initialized": true
@@ -674,10 +674,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 0
    },
    "initialized": true
@@ -696,10 +696,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 12
    },
    "initialized": true
@@ -718,10 +718,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 0
    },
    "initialized": true
@@ -743,10 +743,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 3
    },
    "initialized": true
@@ -767,10 +767,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:20:57+00:00"
+    "last_try": "2026-12-19T20:24:45+00:00"
    }
   },
   {
@@ -787,10 +787,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 1
    },
    "initialized": true
@@ -810,10 +810,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:20:57+00:00"
+    "last_try": "2026-12-19T20:24:45+00:00"
    }
   },
   {
@@ -830,10 +830,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 7
    },
    "initialized": true
@@ -853,10 +853,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 2
    },
    "initialized": true
@@ -923,12 +923,15 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_try": "2026-12-19T20:20:57+00:00",
-    "backoff_until": 1797713457
-   }
+    "last_scan": 1797711845,
+    "ok": true,
+    "error": null,
+    "last_try": "2026-12-19T20:22:25+00:00",
+    "backoff_until": 1797713545,
+    "last_ok": "2026-12-19T20:24:45+00:00",
+    "count": 1
+   },
+   "initialized": true
   },
   {
    "name": "Medtronic Israel",
@@ -967,11 +970,11 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": false,
     "error": "HTTPError: HTTP Error 429: Too Many Requests",
-    "last_try": "2026-12-19T20:20:57+00:00",
-    "backoff_until": 1797713457
+    "last_try": "2026-12-19T20:24:45+00:00",
+    "backoff_until": 1797713685
    }
   },
   {
@@ -1010,10 +1013,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 1
    },
    "initialized": true
@@ -1032,10 +1035,10 @@
    "added": "2026-12-19T19:46:50+00:00",
    "added_by": "claude",
    "status": {
-    "last_scan": 1797711592,
+    "last_scan": 1797711845,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:20:57+00:00",
+    "last_ok": "2026-12-19T20:24:45+00:00",
     "count": 9
    },
    "initialized": true
