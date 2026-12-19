@@ -2565,7 +2565,8 @@
    "https://www.altairsemi.com/careers/3C.37E": "2026-12-19T19:47:55+00:00",
    "https://www.altairsemi.com/careers/D3.B6B": "2026-12-19T19:47:55+00:00",
    "https://www.altairsemi.com/careers/7E.574": "2026-12-19T19:47:55+00:00"
-  }
+  },
+  "Ribbon (ECI)": {}
  },
  "tg_offset": 981000195,
  "shown": [
@@ -2652,14 +2653,14 @@
    "company": "BIRD Aerosystems"
   },
   {
-   "id": "ImageSat International|FF.474",
-   "title": "Mechanical & Thermal Design Engineer",
-   "company": "ImageSat International"
-  },
-  {
    "id": "Samsung Israel|81.470",
    "title": "Algorithm Student",
    "company": "Samsung Israel"
+  },
+  {
+   "id": "ImageSat International|FF.474",
+   "title": "Mechanical & Thermal Design Engineer",
+   "company": "ImageSat International"
   },
   {
    "id": "Airobotics|74.B6D",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:47:56+00:00",
+ "updated": "2026-12-19T19:49:36+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -159,27 +159,6 @@
    "initial": true
   },
   {
-   "id": "ImageSat International|FF.474",
-   "company": "ImageSat International",
-   "title": "Mechanical & Thermal Design Engineer",
-   "url": "https://www.comeet.com/jobs/isi/86.000/mechanical--thermal-design-engineer/FF.474",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-11-24T10:23:04Z",
-   "score": 38,
-   "reasons": [
-    "דימות/גלאים/מצלמות",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Samsung Israel|81.470",
    "company": "Samsung Israel",
    "title": "Algorithm Student",
@@ -197,6 +176,27 @@
    "tags": [
     "דימות",
     "חיישני תמונה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ImageSat International|FF.474",
+   "company": "ImageSat International",
+   "title": "Mechanical & Thermal Design Engineer",
+   "url": "https://www.comeet.com/jobs/isi/86.000/mechanical--thermal-design-engineer/FF.474",
+   "location": "Or Yehuda, Israel",
+   "department": "",
+   "posted": "2026-11-24T10:23:04Z",
+   "score": 38,
+   "reasons": [
+    "דימות/גלאים/מצלמות",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -790,6 +790,26 @@
    "initial": true
   },
   {
+   "id": "Nanomotion|Hardware Engineer",
+   "company": "Nanomotion",
+   "title": "Hardware Engineer",
+   "url": "https://nanomotion.com/careers/",
+   "location": "Yokneam, Israel",
+   "department": "",
+   "posted": "",
+   "score": 15,
+   "reasons": [
+    "חומרה/מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטרוניקה",
+    "מכטרוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Retym|2F.073",
    "company": "Retym",
    "title": "System Engineer",
@@ -814,21 +834,25 @@
    "initial": true
   },
   {
-   "id": "Nanomotion|Hardware Engineer",
-   "company": "Nanomotion",
-   "title": "Hardware Engineer",
-   "url": "https://nanomotion.com/careers/",
-   "location": "Yokneam, Israel",
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/FA.D5A",
+   "company": "Sony Semiconductor Israel",
+   "title": "Test and Product Engineer",
+   "url": "https://www.altairsemi.com/careers/FA.D5A",
+   "location": "Israel",
    "department": "",
    "posted": "",
-   "score": 15,
+   "score": 13,
    "reasons": [
-    "חומרה/מעבדה"
+    "בדיקות/אינטגרציה",
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
-    "אופטרוניקה",
-    "מכטרוניקה"
+    "חיישני תמונה",
+    "מוליכים למחצה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -859,30 +883,6 @@
    "initial": true
   },
   {
-   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/FA.D5A",
-   "company": "Sony Semiconductor Israel",
-   "title": "Test and Product Engineer",
-   "url": "https://www.altairsemi.com/careers/FA.D5A",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 13,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חיישני תמונה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Smart Shooter|79.576",
    "company": "Smart Shooter",
    "title": "System Engineer",
@@ -901,6 +901,28 @@
    "tags": [
     "אלקטרו-אופטיקה",
     "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Pixel Sight|8B.47F",
+   "company": "Pixel Sight",
+   "title": "Production Quality Specialist",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/production-quality-specialist/8B.47F",
+   "location": "Herzliya, Israel",
+   "department": "Operations",
+   "posted": "2026-11-26T17:25:04Z",
+   "score": 11,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -954,28 +976,6 @@
    "initial": true
   },
   {
-   "id": "Pixel Sight|8B.47F",
-   "company": "Pixel Sight",
-   "title": "Production Quality Specialist",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/production-quality-specialist/8B.47F",
-   "location": "Herzliya, Israel",
-   "department": "Operations",
-   "posted": "2026-11-26T17:25:04Z",
-   "score": 11,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Quantum Art|https://www.quantum-art.tech/positions/position-c4_270",
    "company": "Quantum Art",
    "title": "Python Developer",
@@ -996,6 +996,49 @@
    "initial": true
   },
   {
+   "id": "BIRD Aerosystems|95.D65",
+   "company": "BIRD Aerosystems",
+   "title": "Radar Algorithm Engineer",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/radar-algorithm-engineer/95.D65",
+   "location": "Herzliya, Israel",
+   "department": "R&D",
+   "posted": "2026-11-29T14:07:12Z",
+   "score": 10,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "MATLAB",
+    "Python",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/3C.37E",
+   "company": "Sony Semiconductor Israel",
+   "title": "RFIC Designer",
+   "url": "https://www.altairsemi.com/careers/3C.37E",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 10,
+   "reasons": [
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "חיישני תמונה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Smart Shooter|39.67E",
    "company": "Smart Shooter",
    "title": "ראש/ת צוות ייצור",
@@ -1011,6 +1054,30 @@
    "tags": [
     "אלקטרו-אופטיקה",
     "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Pixel Sight|BF.470",
+   "company": "Pixel Sight",
+   "title": "Embedded Hardware & System Integration Engineer",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/embedded-hardware--system-integration-engineer/BF.470",
+   "location": "Herzliya, Israel",
+   "department": "Engineering",
+   "posted": "2026-11-30T11:03:53Z",
+   "score": 10,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1058,73 +1125,6 @@
    "initial": true
   },
   {
-   "id": "BIRD Aerosystems|95.D65",
-   "company": "BIRD Aerosystems",
-   "title": "Radar Algorithm Engineer",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/radar-algorithm-engineer/95.D65",
-   "location": "Herzliya, Israel",
-   "department": "R&D",
-   "posted": "2026-11-29T14:07:12Z",
-   "score": 10,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "MATLAB",
-    "Python",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|BF.470",
-   "company": "Pixel Sight",
-   "title": "Embedded Hardware & System Integration Engineer",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/embedded-hardware--system-integration-engineer/BF.470",
-   "location": "Herzliya, Israel",
-   "department": "Engineering",
-   "posted": "2026-11-30T11:03:53Z",
-   "score": 10,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/3C.37E",
-   "company": "Sony Semiconductor Israel",
-   "title": "RFIC Designer",
-   "url": "https://www.altairsemi.com/careers/3C.37E",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 10,
-   "reasons": [
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "חיישני תמונה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Wiliot|https://www.wiliot.com/positions/position-f3_67d",
    "company": "Wiliot",
    "title": "Hardware Test and Product Engineer Israel - Caesarea",
@@ -1146,22 +1146,23 @@
    "initial": true
   },
   {
-   "id": "Imagry|79.57F",
-   "company": "Imagry",
-   "title": "Integration (Hardware) Practical Engineer",
-   "url": "https://imagry.co/jobs-at-imagry-autonomous-driving-software-company/co/haifa-israel/79.57F/integration-hardware-practical-engineer/all/",
-   "location": "Haifa, Israel",
-   "department": "Delivery",
-   "posted": "2026-12-14T11:10:39Z",
+   "id": "Classiq|https://www.classiq.io/positions/position-7a_379",
+   "company": "Classiq",
+   "title": "Information Technology System Engineer Product & R&D Israel",
+   "url": "https://www.classiq.io/positions/position-7a_379",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
    "score": 7,
    "reasons": [
-    "בדיקות/אינטגרציה",
+    "הנדסת מערכות",
+    "Python",
     "עבודת מעבדה",
-    "משרת טכנאי/הנדסאי"
+    "דורש 7+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
-    "דימות"
+    "קוונטים"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1191,23 +1192,22 @@
    "initial": true
   },
   {
-   "id": "Classiq|https://www.classiq.io/positions/position-7a_379",
-   "company": "Classiq",
-   "title": "Information Technology System Engineer Product & R&D Israel",
-   "url": "https://www.classiq.io/positions/position-7a_379",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
+   "id": "Imagry|79.57F",
+   "company": "Imagry",
+   "title": "Integration (Hardware) Practical Engineer",
+   "url": "https://imagry.co/jobs-at-imagry-autonomous-driving-software-company/co/haifa-israel/79.57F/integration-hardware-practical-engineer/all/",
+   "location": "Haifa, Israel",
+   "department": "Delivery",
+   "posted": "2026-12-14T11:10:39Z",
    "score": 7,
    "reasons": [
-    "הנדסת מערכות",
-    "Python",
+    "בדיקות/אינטגרציה",
     "עבודת מעבדה",
-    "דורש 7+ שנות ניסיון"
+    "משרת טכנאי/הנדסאי"
    ],
    "kind": "full",
    "tags": [
-    "קוונטים"
+    "דימות"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1262,41 +1262,6 @@
    "tags": [
     "קוונטים",
     "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|0F.47B",
-   "company": "UVision",
-   "title": "Apply Here",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/0F.47B/apply-here/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "~Don't See the Right Role?",
-   "posted": "2026-11-10T00:37:01Z",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|69.925",
-   "company": "Retym",
-   "title": "DFT Engineer",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/69.925/dft-engineer/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "1st priority jobs",
-   "posted": "2026-12-03T10:43:09Z",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1405,6 +1370,41 @@
    "tags": [
     "ביטחוני",
     "סימולטורים"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|69.925",
+   "company": "Retym",
+   "title": "DFT Engineer",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/69.925/dft-engineer/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "1st priority jobs",
+   "posted": "2026-12-03T10:43:09Z",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|0F.47B",
+   "company": "UVision",
+   "title": "Apply Here",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/0F.47B/apply-here/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "~Don't See the Right Role?",
+   "posted": "2026-11-10T00:37:01Z",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1525,6 +1525,28 @@
    "initial": true
   },
   {
+   "id": "BIRD Aerosystems|A5.863",
+   "company": "BIRD Aerosystems",
+   "title": "Radar Systems Engineer",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/radar-systems-engineer/A5.863",
+   "location": "Herzliya, Israel",
+   "department": "R&D",
+   "posted": "2026-11-29T07:56:26Z",
+   "score": 3,
+   "reasons": [
+    "הנדסת מערכות",
+    "MATLAB",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Retym|EE.640",
    "company": "Retym",
    "title": "DSP Algorithm Engineer",
@@ -1543,28 +1565,6 @@
    "tags": [
     "פוטוניקה",
     "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|A5.863",
-   "company": "BIRD Aerosystems",
-   "title": "Radar Systems Engineer",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/radar-systems-engineer/A5.863",
-   "location": "Herzliya, Israel",
-   "department": "R&D",
-   "posted": "2026-11-29T07:56:26Z",
-   "score": 3,
-   "reasons": [
-    "הנדסת מערכות",
-    "MATLAB",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1647,6 +1647,160 @@
    "kind": "full",
    "tags": [
     "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Samsung Israel|DF.86A",
+   "company": "Samsung Israel",
+   "title": "Analog IC Design Engineer",
+   "url": "https://www.comeet.com/jobs/samsung/D4.005/analog-ic-design-engineer/DF.86A",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Sensor Core",
+   "posted": "2026-12-14T08:15:36Z",
+   "score": 1,
+   "reasons": [
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה",
+    "דורש בדיוק את התואר שלך",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Samsung Israel|07.67E",
+   "company": "Samsung Israel",
+   "title": "Digital Design Engineer",
+   "url": "https://www.comeet.com/jobs/samsung/D4.005/digital-design-engineer/07.67E",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Sensor Product",
+   "posted": "2026-12-17T10:44:25Z",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Samsung Israel|90.574",
+   "company": "Samsung Israel",
+   "title": "Firmware Engineer",
+   "url": "https://www.comeet.com/jobs/samsung/D4.005/firmware-engineer/90.574",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Sensor Product",
+   "posted": "2026-12-17T10:53:57Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Samsung Israel|B8.869",
+   "company": "Samsung Israel",
+   "title": "Logic Design Engineer",
+   "url": "https://www.comeet.com/jobs/samsung/D4.005/logic-design-engineer/B8.869",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Memory",
+   "posted": "2026-12-08T08:29:31Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Samsung Israel|15.573",
+   "company": "Samsung Israel",
+   "title": "Machine Learning Engineer",
+   "url": "https://www.comeet.com/jobs/samsung/D4.005/machine-learning-engineer/15.573",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Memory",
+   "posted": "2026-12-17T10:47:40Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Samsung Israel|E2.374",
+   "company": "Samsung Israel",
+   "title": "Senior Digital Verification Engineer",
+   "url": "https://www.comeet.com/jobs/samsung/D4.005/senior-digital-verification-engineer/E2.374",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Memory",
+   "posted": "2026-12-08T08:35:26Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Samsung Israel|CC.C63",
+   "company": "Samsung Israel",
+   "title": "Senior Logic Design Engineer",
+   "url": "https://www.comeet.com/jobs/samsung/D4.005/senior-logic-design-engineer/CC.C63",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Memory",
+   "posted": "2026-12-08T08:35:46Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "חיישני תמונה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1837,110 +1991,16 @@
    "initial": true
   },
   {
-   "id": "Qedma|F4.474",
-   "company": "Qedma",
-   "title": "Senior Backend Engineer",
-   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-backend-engineer/F4.474",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Engineering",
-   "posted": "2026-11-29T10:43:10Z",
+   "id": "BIRD Aerosystems|51.05B",
+   "company": "BIRD Aerosystems",
+   "title": "Aircrafts electrical engineer",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/aircrafts-electrical-engineer/51.05B",
+   "location": "Herzliya, Israel",
+   "department": "Solutions",
+   "posted": "2026-11-17T12:27:56Z",
    "score": 1,
    "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Qedma|CD.677",
-   "company": "Qedma",
-   "title": "Senior Quantum Researcher",
-   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-quantum-researcher/CD.677",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Research",
-   "posted": "2026-12-16T12:15:20Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Qedma|70.576",
-   "company": "Qedma",
-   "title": "Senior Quantum Researcher (Optimization)",
-   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-quantum-researcher-optimization/70.576",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Research",
-   "posted": "2026-12-16T12:04:16Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Qedma|EC.078",
-   "company": "Qedma",
-   "title": "Senior Software Engineer - Algorithms",
-   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-software-engineer---algorithms/EC.078",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-16T12:05:25Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|B3.57E",
-   "company": "Smart Shooter",
-   "title": "Board Design Engineer",
-   "url": "https://www.smart-shooter.com/careers/co/israel/B3.57E/board-design-engineer/all/",
-   "location": "Yagur, Israel",
-   "department": "R&D",
-   "posted": "2026-11-23T14:03:11Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 4+ שנות ניסיון"
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -1951,16 +2011,35 @@
    "initial": true
   },
   {
-   "id": "Smart Shooter|4C.475",
-   "company": "Smart Shooter",
-   "title": "Senior Buyer",
-   "url": "https://www.smart-shooter.com/careers/co/israel/4C.475/senior-buyer/all/",
-   "location": "Yagur, Israel",
-   "department": "Operations",
-   "posted": "2026-12-18T16:21:38Z",
+   "id": "BIRD Aerosystems|F7.679",
+   "company": "BIRD Aerosystems",
+   "title": "Component Engineer",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/component-engineer/F7.679",
+   "location": "Herzliya, Israel",
+   "department": "R&D",
+   "posted": "2026-12-13T14:04:29Z",
    "score": 1,
    "reasons": [
-    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "BIRD Aerosystems|C0.F51",
+   "company": "BIRD Aerosystems",
+   "title": "Project Manager for Products",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/project-manager-for-products/C0.F51",
+   "location": "Herzliya, Israel",
+   "department": "Products",
+   "posted": "2026-11-17T13:14:50Z",
+   "score": 1,
+   "reasons": [
     "משרה בכירה",
     "דורש 7+ שנות ניסיון",
     "תחום פחות רלוונטי"
@@ -1974,327 +2053,241 @@
    "initial": true
   },
   {
-   "id": "Smart Shooter|33.47D",
-   "company": "Smart Shooter",
-   "title": "יוצר/ת תוכן דיגיטלי וסושיאל - פרילנסר/ית",
-   "url": "https://www.smart-shooter.com/careers/co/israel/33.47D/%D7%99%D7%95%D7%A6%D7%A8-%D7%AA-%D7%AA%D7%95%D7%9B%D7%9F-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99-%D7%95%D7%A1%D7%95%D7%A9%D7%99%D7%90%D7%9C-%D7%A4%D7%A8%D7%99%D7%9C%D7%A0%D7%A1%D7%A8-%D7%99%D7%AA/all/",
-   "location": "Yagur, Israel",
-   "department": "Marketing",
-   "posted": "2026-12-16T13:05:00Z",
+   "id": "BIRD Aerosystems|AD.76C",
+   "company": "BIRD Aerosystems",
+   "title": "Sales, Marketing & BD Director",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/sales-marketing--bd-director/AD.76C",
+   "location": "Herzliya, Israel",
+   "department": "Sales",
+   "posted": "2026-12-14T11:32:59Z",
    "score": 1,
    "reasons": [
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|F4.470",
-   "company": "Smart Shooter",
-   "title": "מהנדס/ת ייצור אלקטרוניקה",
-   "url": "https://www.smart-shooter.com/careers/co/israel/F4.470/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%90%d7%9c%d7%a7%d7%98%d7%a8%d7%95%d7%a0%d7%99%d7%a7%d7%94/all/",
-   "location": "Yagur, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-18T16:20:28Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|23.67D",
-   "company": "Smart Shooter",
-   "title": "מהנדס/ת ייצור בכיר/ה",
-   "url": "https://www.smart-shooter.com/careers/co/israel/23.67D/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%91%d7%9b%d7%99%d7%a8-%d7%94/all/",
-   "location": "Yagur, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-07T14:33:29Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|B6.476",
-   "company": "Smart Shooter",
-   "title": "מהנדס/ת ייצור מכונות",
-   "url": "https://www.smart-shooter.com/careers/co/israel/B6.476/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%9e%d7%9b%d7%95%d7%a0%d7%95%d7%aa/all/",
-   "location": "Yagur, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-18T20:06:04Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|99.476",
-   "company": "UVision",
-   "title": "Bookkeeper",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/99.476/bookkeeper/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Finance",
-   "posted": "2026-12-15T15:15:52Z",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|15.57A",
-   "company": "UVision",
-   "title": "C2 Software Team Lead",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/15.57A/c2-software-team-lead/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-08T14:10:06Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|F2.47F",
-   "company": "UVision",
-   "title": "Electro-Mechanical Assembler",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/F2.47F/electro-mechanical-assembler/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Operations",
-   "posted": "2026-12-15T15:56:49Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|3E.575",
-   "company": "UVision",
-   "title": "Finance Operations Specialist",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/3E.575/finance-operations-specialist/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Finance",
-   "posted": "2026-11-30T09:01:07Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|17.67C",
-   "company": "UVision",
-   "title": "Integration Team Lead",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/17.67C/integration-team-lead/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "CPO",
-   "posted": "2026-12-13T07:54:05Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
     "עבודת מעבדה",
     "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|03.470",
-   "company": "UVision",
-   "title": "Manufacturing Engineer",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/03.470/manufacturing-engineer/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Operations",
-   "posted": "2026-12-13T06:35:10Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|41.478",
-   "company": "UVision",
-   "title": "Mechanical Engineer",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/41.478/mechanical-engineer/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-16T06:54:22Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
     "דורש 5+ שנות ניסיון",
     "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
+    "אלקטרו-אופטיקה",
     "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
   },
   {
-   "id": "UVision|7C.374",
-   "company": "UVision",
-   "title": "Production Planning and Control Manager",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/7C.374/production-planning-and-control-manager/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Operations",
-   "posted": "2026-12-19T06:08:07Z",
+   "id": "BIRD Aerosystems|07.477",
+   "company": "BIRD Aerosystems",
+   "title": "Senior RF Engineer",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/senior-rf-engineer/07.477",
+   "location": "Herzliya, Israel",
+   "department": "R&D",
+   "posted": "2026-12-17T08:59:49Z",
    "score": 1,
    "reasons": [
-    "עבודת מעבדה",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
+    "אלקטרו-אופטיקה",
     "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
   },
   {
-   "id": "UVision|F2.47D",
-   "company": "UVision",
-   "title": "Project Manager - LSF",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/F2.47D/project-manager-lsf/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Programs & Projects",
-   "posted": "2026-12-18T09:10:34Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVision|53.470",
-   "company": "UVision",
-   "title": "Real-Time Software Engineer - ROS 2 and NVIDIA Jetson",
-   "url": "https://uvisionuav.com/careers/co/uvision-emek-hefer/53.470/real-time-software-engineer-ros-2-and-nvidia-jetson/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-19T11:53:53Z",
+   "id": "BIRD Aerosystems|AA.47B",
+   "company": "BIRD Aerosystems",
+   "title": "Structural Engineering Analyst",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/structural-engineering-analyst/AA.47B",
+   "location": "Herzliya, Israel",
+   "department": "Solutions",
+   "posted": "2026-12-09T09:22:46Z",
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
+    "אלקטרו-אופטיקה",
     "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
   },
   {
-   "id": "UVision|43.47C",
-   "company": "UVision",
-   "title": "RF & Communication Systems Lead (Hands-On)",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/43.47C/rf-communication-systems-lead-hands-on/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-16T06:57:12Z",
+   "id": "BIRD Aerosystems|C7.67D",
+   "company": "BIRD Aerosystems",
+   "title": "Technical Manager",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/technical-manager/C7.67D",
+   "location": "Herzliya, Israel",
+   "department": "R&D",
+   "posted": "2026-12-17T08:59:11Z",
    "score": 1,
    "reasons": [
+    "MATLAB",
+    "Python",
     "עבודת מעבדה",
     "משרה בכירה",
     "דורש 10+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
+    "אלקטרו-אופטיקה",
     "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
   },
   {
-   "id": "UVision|C1.679",
-   "company": "UVision",
-   "title": "Warehouse Associate",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/C1.679/warehouse-associate/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Operations",
-   "posted": "2026-12-17T08:50:23Z",
+   "id": "BIRD Aerosystems|AD.260",
+   "company": "BIRD Aerosystems",
+   "title": "Warehouse Specialist",
+   "url": "https://www.comeet.com/jobs/birdaero/97.006/warehouse-specialist/AD.260",
+   "location": "Herzliya, Israel",
+   "department": "Operation",
+   "posted": "2026-11-19T11:02:56Z",
    "score": 1,
    "reasons": [
     "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
+    "אלקטרו-אופטיקה",
     "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ImageSat International|8F.668",
+   "company": "ImageSat International",
+   "title": "AI Algorithm Team Leader",
+   "url": "https://www.comeet.com/jobs/isi/86.000/ai-algorithm-team-leader/8F.668",
+   "location": "Or Yehuda, Israel",
+   "department": "",
+   "posted": "2026-11-10T14:18:19Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 20+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ImageSat International|70.379",
+   "company": "ImageSat International",
+   "title": "R&D Technical Project Manager",
+   "url": "https://www.comeet.com/jobs/isi/86.000/rd-technical-project-manager/70.379",
+   "location": "Or Yehuda, Israel",
+   "department": "",
+   "posted": "2026-11-24T10:27:10Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ImageSat International|F0.675",
+   "company": "ImageSat International",
+   "title": "מהנדס/ת מערכות קליטה ושידור (RF)",
+   "url": "https://www.comeet.com/jobs/isi/86.000/----rf/F0.675",
+   "location": "Or Yehuda, Israel",
+   "department": "",
+   "posted": "2026-12-02T14:39:29Z",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ImageSat International|05.57B",
+   "company": "ImageSat International",
+   "title": "מיישם/ת סייבר ואבטחת מידע",
+   "url": "https://www.comeet.com/jobs/isi/86.000/---/05.57B",
+   "location": "Or Yehuda, Israel",
+   "department": "",
+   "posted": "2026-11-25T13:11:51Z",
+   "score": 1,
+   "reasons": [
+    "דורש 4+ שנות ניסיון",
+    "דורש סיווג ביטחוני"
+   ],
+   "kind": "full",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ImageSat International|C0.47C",
+   "company": "ImageSat International",
+   "title": "מנהל/ת מכירות וחוזים",
+   "url": "https://www.comeet.com/jobs/isi/86.000/--/C0.47C",
+   "location": "Or Yehuda, Israel",
+   "department": "",
+   "posted": "2026-11-02T09:54:49Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 4+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ImageSat International|1B.27A",
+   "company": "ImageSat International",
+   "title": "מפעיל/ת לוויין",
+   "url": "https://www.comeet.com/jobs/isi/86.000/None/1B.27A",
+   "location": "Or Yehuda, Israel",
+   "department": "",
+   "posted": "2026-12-06T12:38:30Z",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "חלל",
+    "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -2591,500 +2584,6 @@
    "initial": true
   },
   {
-   "id": "Elsight|27.673",
-   "company": "Elsight",
-   "title": "Algorithms & Data Lead",
-   "url": "https://www.comeet.com/jobs/elsight/B9.006/algorithms--data-lead/27.673",
-   "location": "Ramat Gan, Israel",
-   "department": "R&D",
-   "posted": "2026-12-17T08:16:27Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elsight|50.67F",
-   "company": "Elsight",
-   "title": "Director of Business Development – APAC & UAE",
-   "url": "https://elsight.com/careers/co/menachem-begin-13-icon-building-ramat-gan-israel/50.67f/director-of-business-development-apac-uae/all",
-   "location": "Ramat Gan, Israel",
-   "department": "Business Development",
-   "posted": "2026-12-14T08:43:54Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elsight|56.57D",
-   "company": "Elsight",
-   "title": "IT, AI & Automation Specialist",
-   "url": "https://www.comeet.com/jobs/elsight/B9.006/it-ai--automation-specialist/56.57D",
-   "location": "Ramat Gan, Israel",
-   "department": "CTO Office",
-   "posted": "2026-12-14T11:25:04Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elsight|34.577",
-   "company": "Elsight",
-   "title": "Networking Senior Software Engineer",
-   "url": "https://www.comeet.com/jobs/elsight/B9.006/networking-senior-software-engineer/34.577",
-   "location": "Ramat Gan, Israel",
-   "department": "R&D",
-   "posted": "2026-12-17T09:58:35Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elsight|F6.57C",
-   "company": "Elsight",
-   "title": "Program Manager",
-   "url": "https://www.comeet.com/jobs/elsight/B9.006/program-manager/F6.57C",
-   "location": "Ramat Gan, Israel",
-   "department": "R&D",
-   "posted": "2026-12-17T07:54:50Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Elsight|6E.175",
-   "company": "Elsight",
-   "title": "Sales Operations Manager",
-   "url": "https://www.comeet.com/jobs/elsight/B9.006/sales-operations-manager/6E.175",
-   "location": "Ramat Gan, Israel",
-   "department": "Business Development",
-   "posted": "2026-12-13T15:06:53Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Imagry|8E.57A",
-   "company": "Imagry",
-   "title": "Autonomous Vehicle Operator",
-   "url": "https://imagry.co/jobs-at-imagry-autonomous-driving-software-company/co/haifa-israel/8E.57A/autonomous-vehicle-operator/all/",
-   "location": "Haifa, Israel",
-   "department": "Delivery",
-   "posted": "2026-12-14T17:21:41Z",
-   "score": 1,
-   "reasons": [
-    "דורש 24+ שנות ניסיון",
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Imagry|03.670",
-   "company": "Imagry",
-   "title": "Motion Planning Team Leader / Sr. Engineer",
-   "url": "https://imagry.co/jobs-at-imagry-autonomous-driving-software-company/co/haifa-israel/03.670/motion-planning-team-leader-sr-engineer/all/",
-   "location": "Haifa, Israel",
-   "department": "R&D",
-   "posted": "2026-12-19T02:22:43Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Scopio Labs|01.676",
-   "company": "Scopio Labs",
-   "title": "Financial Controller",
-   "url": "https://scopiolabs.com/careers/co/tel-aviv/01.676/financial-controller/all/",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Finance",
-   "posted": "2026-12-14T16:14:24Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 7+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "רפואי"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Nanox|93.478",
-   "company": "Nanox",
-   "title": "Assistant Controller",
-   "url": "https://www.nanox.vision/careers/co/nanox-vision-israel/93.478/assistant-controller/all/",
-   "location": "Petah Tikva, Israel",
-   "department": "Finance",
-   "posted": "2026-12-17T07:17:12Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "רפואי"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Nanox|67.670",
-   "company": "Nanox",
-   "title": "IT Administrator",
-   "url": "https://www.nanox.vision/careers/co/nanox-vision-israel/67.670/it-administrator/all/",
-   "location": "Petah Tikva, Israel",
-   "department": "IT & Cybersecurity",
-   "posted": "2026-12-10T09:30:03Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "רפואי"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|D2.47B",
-   "company": "Insightec",
-   "title": "Electronics Engineer",
-   "url": "https://insightec.com/de/careers/co/israel-haifa/D2.47B/electronics-engineer/all/",
-   "location": "Tirat Carmel, Israel",
-   "department": "Technical R&D",
-   "posted": "2026-12-19T15:44:43Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|E4.473",
-   "company": "Insightec",
-   "title": "Import export Coordinator",
-   "url": "https://insightec.com/careers/co/israel-haifa/E4.473/import-export-coordinator/all/",
-   "location": "Tirat Carmel, Israel",
-   "department": "Operations",
-   "posted": "2026-12-19T04:09:24Z",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|69.576",
-   "company": "Insightec",
-   "title": "Manufacturing Engineer",
-   "url": "https://insightec.com/careers/co/israel-haifa/69.576/manufacturing-engineer/all/",
-   "location": "Tirat Carmel, Israel",
-   "department": "Operations",
-   "posted": "2026-12-19T15:40:56Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|8C.477",
-   "company": "Insightec",
-   "title": "NPI Procurement Program Manager",
-   "url": "https://insightec.com/careers/co/israel-haifa/8C.477/npi-procurement-program-manager/all/?reccy_job_id=jh7avq221h8845g7c7kwa6g9518hjtp3",
-   "location": "Tirat Carmel, Israel",
-   "department": "Operations",
-   "posted": "2026-12-19T19:13:50Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|A2.473",
-   "company": "Insightec",
-   "title": "Product IT and Infrastructure Team Leader",
-   "url": "https://insightec.com/careers/co/israel-kiryat-ono/A2.473/product-it-and-infrastructure-team-leader/all/",
-   "location": "Kiryat Ono, Israel",
-   "department": "Technical R&D",
-   "posted": "2026-12-19T13:37:37Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|66.574",
-   "company": "Insightec",
-   "title": "Software QA Engineer",
-   "url": "https://insightec.com/careers/co/israel-kiryat-ono/66.574/automation-sw-qa-engineer/all/",
-   "location": "Kiryat Ono, Israel",
-   "department": "Technical R&D",
-   "posted": "2026-12-19T19:46:52Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "DustPhotonics|EB.D67",
-   "company": "DustPhotonics",
-   "title": "Quality Manager",
-   "url": "https://www.comeet.com/jobs/dustphotonics/05.00B/quality-manager/EB.D67",
-   "location": "Modiin, Israel",
-   "department": "Operations",
-   "posted": "2026-12-01T09:40:58Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Customer Production Support Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Solutions Software Engineer, Teradyne Israel",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Wiliot|https://www.wiliot.com/positions/position-04_671",
    "company": "Wiliot",
    "title": "Analog Designer Israel - Caesarea",
@@ -3193,175 +2692,133 @@
    "initial": true
   },
   {
-   "id": "Valens|https://www.valens.com/position/pmo-manager/",
-   "company": "Valens",
-   "title": "PMO Manager Valens HQ, Hod Hasharon, Israel Product, Application & Customer Success (PACS) Full Time",
-   "url": "https://www.valens.com/position/pmo-manager/",
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/7A.670",
+   "company": "Sony Semiconductor Israel",
+   "title": "System Engineer - Communications & Navigation",
+   "url": "https://www.altairsemi.com/careers/7A.670",
    "location": "Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Valens|https://www.valens.com/position/embedded-sw-engineer/",
-   "company": "Valens",
-   "title": "RT Embedded SW Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
-   "url": "https://www.valens.com/position/embedded-sw-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Valens|https://www.valens.com/position/senior-backend-engineer/",
-   "company": "Valens",
-   "title": "Senior Backend Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
-   "url": "https://www.valens.com/position/senior-backend-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-27_67d",
-   "company": "ForSight Robotics",
-   "title": "Product Manager Israel, Caesarea Full time",
-   "url": "https://www.forsightrobotics.com/positions/position-27_67d",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-c2_67d",
-   "company": "ForSight Robotics",
-   "title": "Senior Talent Acquisition Israel, Caesarea Full time",
-   "url": "https://www.forsightrobotics.com/positions/position-c2_67d",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-c7_574",
-   "company": "ForSight Robotics",
-   "title": "Embedded Team Leader Israel, Caesarea Full time",
-   "url": "https://www.forsightrobotics.com/positions/position-c7_574",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-65_577",
-   "company": "ForSight Robotics",
-   "title": "System Software Engineer Israel, Caesarea Full time",
-   "url": "https://www.forsightrobotics.com/positions/position-65_577",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
+    "הנדסת מערכות",
     "עבודת מעבדה",
     "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
-    "רפואי",
-    "אופטיקה"
+    "חיישני תמונה",
+    "מוליכים למחצה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
   },
   {
-   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-eb_472",
-   "company": "ForSight Robotics",
-   "title": "Senior Verification Engineer Israel, Caesarea Full time",
-   "url": "https://www.forsightrobotics.com/positions/position-eb_472",
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/05.27C",
+   "company": "Sony Semiconductor Israel",
+   "title": "Hardware Engineer",
+   "url": "https://www.altairsemi.com/careers/05.27C",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "חיישני תמונה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/DA.47E",
+   "company": "Sony Semiconductor Israel",
+   "title": "RF System Engineer – RFIC & Transceivers",
+   "url": "https://www.altairsemi.com/careers/DA.47E",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "הנדסת מערכות",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "חיישני תמונה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/D3.B6B",
+   "company": "Sony Semiconductor Israel",
+   "title": "SOC Verification Engineer",
+   "url": "https://www.altairsemi.com/careers/D3.B6B",
    "location": "Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
     "בדיקות/אינטגרציה",
-    "משרה בכירה",
-    "דורש 4+ שנות ניסיון"
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
-    "רפואי",
-    "אופטיקה"
+    "חיישני תמונה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/7E.574",
+   "company": "Sony Semiconductor Israel",
+   "title": "SW Engineer - 5G PHY-FW Group",
+   "url": "https://www.altairsemi.com/careers/7E.574",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "חיישני תמונה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Odysight.ai (ScoutCam)|https://www.odysight.ai/career/senior-systems-hw-engineer/",
+   "company": "Odysight.ai (ScoutCam)",
+   "title": "Senior Systems/HW Engineer",
+   "url": "https://www.odysight.ai/career/senior-systems-hw-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -3566,22 +3023,129 @@
    "initial": true
   },
   {
-   "id": "Odysight.ai (ScoutCam)|https://www.odysight.ai/career/senior-systems-hw-engineer/",
-   "company": "Odysight.ai (ScoutCam)",
-   "title": "Senior Systems/HW Engineer",
-   "url": "https://www.odysight.ai/career/senior-systems-hw-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
+   "id": "Insightec|D2.47B",
+   "company": "Insightec",
+   "title": "Electronics Engineer",
+   "url": "https://insightec.com/de/careers/co/israel-haifa/D2.47B/electronics-engineer/all/",
+   "location": "Tirat Carmel, Israel",
+   "department": "Technical R&D",
+   "posted": "2026-12-19T15:44:43Z",
    "score": 1,
    "reasons": [
     "עבודת מעבדה",
-    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "פיזיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Insightec|E4.473",
+   "company": "Insightec",
+   "title": "Import export Coordinator",
+   "url": "https://insightec.com/careers/co/israel-haifa/E4.473/import-export-coordinator/all/",
+   "location": "Tirat Carmel, Israel",
+   "department": "Operations",
+   "posted": "2026-12-19T04:09:24Z",
+   "score": 1,
+   "reasons": [
     "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
-    "דימות"
+    "רפואי",
+    "פיזיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Insightec|69.576",
+   "company": "Insightec",
+   "title": "Manufacturing Engineer",
+   "url": "https://insightec.com/careers/co/israel-haifa/69.576/manufacturing-engineer/all/",
+   "location": "Tirat Carmel, Israel",
+   "department": "Operations",
+   "posted": "2026-12-19T15:40:56Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "פיזיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Insightec|8C.477",
+   "company": "Insightec",
+   "title": "NPI Procurement Program Manager",
+   "url": "https://insightec.com/careers/co/israel-haifa/8C.477/npi-procurement-program-manager/all/?reccy_job_id=jh7avq221h8845g7c7kwa6g9518hjtp3",
+   "location": "Tirat Carmel, Israel",
+   "department": "Operations",
+   "posted": "2026-12-19T19:13:50Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "פיזיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Insightec|A2.473",
+   "company": "Insightec",
+   "title": "Product IT and Infrastructure Team Leader",
+   "url": "https://insightec.com/careers/co/israel-kiryat-ono/A2.473/product-it-and-infrastructure-team-leader/all/",
+   "location": "Kiryat Ono, Israel",
+   "department": "Technical R&D",
+   "posted": "2026-12-19T13:37:37Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "פיזיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Insightec|66.574",
+   "company": "Insightec",
+   "title": "Software QA Engineer",
+   "url": "https://insightec.com/careers/co/israel-kiryat-ono/66.574/automation-sw-qa-engineer/all/",
+   "location": "Kiryat Ono, Israel",
+   "department": "Technical R&D",
+   "posted": "2026-12-19T19:46:52Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "פיזיקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -3640,704 +3204,6 @@
    "kind": "full",
    "tags": [
     "ראייה ממוחשבת"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|67.051",
-   "company": "Retym",
-   "title": "Analog Design Engineer",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/67.051/analog-design-engineer/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "1st priority jobs",
-   "posted": "2026-12-19T15:25:22Z",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|BE.E50",
-   "company": "Retym",
-   "title": "Mixed Signal Verification Engineer",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/BE.E50/mixed-signal-verification-engineer/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "1st priority jobs",
-   "posted": "2026-12-17T04:58:40Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|B2.F4D",
-   "company": "Retym",
-   "title": "Mixed-Signal Verification Team Lead",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/B2.F4D/mixed-signal-verification-team-lead/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "1st priority jobs",
-   "posted": "2026-12-08T10:24:55Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|5E.15A",
-   "company": "Retym",
-   "title": "Senior Analog Design Engineer",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/5E.15A/senior-analog-design-engineer/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "1st priority jobs",
-   "posted": "2026-12-15T03:43:54Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|4A.341",
-   "company": "Retym",
-   "title": "Senior MXS Verification Engineer",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/4A.341/senior-mxs-verification-engineer/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "1st priority jobs",
-   "posted": "2026-12-19T15:50:16Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|6F.A3A",
-   "company": "Retym",
-   "title": "Senior Verification Engineer",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/6F.A3A/senior-verification-engineer/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "1st priority jobs",
-   "posted": "2026-12-19T19:18:23Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|25.84D",
-   "company": "Retym",
-   "title": "System Director Manager",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/25.84D/system-director-manager/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "System & SW",
-   "posted": "2026-12-19T19:23:04Z",
-   "score": 1,
-   "reasons": [
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|C2.F44",
-   "company": "Retym",
-   "title": "Verification Lead",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/C2.F44/verification-lead/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "Engineering",
-   "posted": "2026-11-02T11:37:13Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Retym|79.05B",
-   "company": "Retym",
-   "title": "VLSI Design Engineer",
-   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/79.05B/vlsi-design-engineer/all/",
-   "location": "Ramat Gan, Israel",
-   "department": "Chip Design",
-   "posted": "2026-12-17T11:53:56Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "flo Optics|69.57C",
-   "company": "flo Optics",
-   "title": "Field Service Engineer",
-   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/field-service-engineer/69.57C",
-   "location": "Petah Tikva, Israel",
-   "department": "Support",
-   "posted": "2026-11-23T10:13:44Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "flo Optics|B4.278",
-   "company": "flo Optics",
-   "title": "New Product Introduction (NPI) Engineer",
-   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/new-product-introduction-npi-engineer/B4.278",
-   "location": "Petah Tikva, Israel",
-   "department": "Engineering",
-   "posted": "2026-09-06T14:18:31Z",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "flo Optics|73.67D",
-   "company": "flo Optics",
-   "title": "Senior Process Researcher",
-   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/senior-process-researcher/73.67D",
-   "location": "Petah Tikva, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-07T15:09:39Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "flo Optics|A3.577",
-   "company": "flo Optics",
-   "title": "Software Engineer",
-   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/software-engineer/A3.577",
-   "location": "Petah Tikva, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-01T08:33:26Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|51.05B",
-   "company": "BIRD Aerosystems",
-   "title": "Aircrafts electrical engineer",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/aircrafts-electrical-engineer/51.05B",
-   "location": "Herzliya, Israel",
-   "department": "Solutions",
-   "posted": "2026-11-17T12:27:56Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|F7.679",
-   "company": "BIRD Aerosystems",
-   "title": "Component Engineer",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/component-engineer/F7.679",
-   "location": "Herzliya, Israel",
-   "department": "R&D",
-   "posted": "2026-12-13T14:04:29Z",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|C0.F51",
-   "company": "BIRD Aerosystems",
-   "title": "Project Manager for Products",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/project-manager-for-products/C0.F51",
-   "location": "Herzliya, Israel",
-   "department": "Products",
-   "posted": "2026-11-17T13:14:50Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|AD.76C",
-   "company": "BIRD Aerosystems",
-   "title": "Sales, Marketing & BD Director",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/sales-marketing--bd-director/AD.76C",
-   "location": "Herzliya, Israel",
-   "department": "Sales",
-   "posted": "2026-12-14T11:32:59Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|07.477",
-   "company": "BIRD Aerosystems",
-   "title": "Senior RF Engineer",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/senior-rf-engineer/07.477",
-   "location": "Herzliya, Israel",
-   "department": "R&D",
-   "posted": "2026-12-17T08:59:49Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|AA.47B",
-   "company": "BIRD Aerosystems",
-   "title": "Structural Engineering Analyst",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/structural-engineering-analyst/AA.47B",
-   "location": "Herzliya, Israel",
-   "department": "Solutions",
-   "posted": "2026-12-09T09:22:46Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|C7.67D",
-   "company": "BIRD Aerosystems",
-   "title": "Technical Manager",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/technical-manager/C7.67D",
-   "location": "Herzliya, Israel",
-   "department": "R&D",
-   "posted": "2026-12-17T08:59:11Z",
-   "score": 1,
-   "reasons": [
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|AD.260",
-   "company": "BIRD Aerosystems",
-   "title": "Warehouse Specialist",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/warehouse-specialist/AD.260",
-   "location": "Herzliya, Israel",
-   "department": "Operation",
-   "posted": "2026-11-19T11:02:56Z",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|81.772",
-   "company": "Pixel Sight",
-   "title": "Executive assistant to CEO",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/executive-assistant-to-ceo/81.772",
-   "location": "Herzliya, Israel",
-   "department": "People & Operations",
-   "posted": "2026-12-19T19:24:58Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|D8.476",
-   "company": "Pixel Sight",
-   "title": "Manufacturing Operations Manager",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/manufacturing-operations-manager/D8.476",
-   "location": "Herzliya, Israel",
-   "department": "Operations",
-   "posted": "2026-12-03T08:11:58Z",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון",
-    "דורש סיווג ביטחוני"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|99.472",
-   "company": "Pixel Sight",
-   "title": "Senior Applied Researcher – Computer Vision & AI",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/senior-applied-researcher--computer-vision--ai/99.472",
-   "location": "Herzliya, Israel",
-   "department": "Research",
-   "posted": "2026-12-16T09:22:42Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|DA.477",
-   "company": "Pixel Sight",
-   "title": "VP of Sales – Defense Technology",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/vp-of-sales--defense-technology/DA.477",
-   "location": "Herzliya, Israel",
-   "department": "Management",
-   "posted": "2026-12-18T03:11:22Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|13.679",
-   "company": "Pixel Sight",
-   "title": "VP Operations",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/vp-operations/13.679",
-   "location": "Herzliya, Israel",
-   "department": "People & Operations",
-   "posted": "2026-12-18T03:10:17Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ImageSat International|8F.668",
-   "company": "ImageSat International",
-   "title": "AI Algorithm Team Leader",
-   "url": "https://www.comeet.com/jobs/isi/86.000/ai-algorithm-team-leader/8F.668",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-11-10T14:18:19Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 20+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ImageSat International|70.379",
-   "company": "ImageSat International",
-   "title": "R&D Technical Project Manager",
-   "url": "https://www.comeet.com/jobs/isi/86.000/rd-technical-project-manager/70.379",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-11-24T10:27:10Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ImageSat International|F0.675",
-   "company": "ImageSat International",
-   "title": "מהנדס/ת מערכות קליטה ושידור (RF)",
-   "url": "https://www.comeet.com/jobs/isi/86.000/----rf/F0.675",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-12-02T14:39:29Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ImageSat International|05.57B",
-   "company": "ImageSat International",
-   "title": "מיישם/ת סייבר ואבטחת מידע",
-   "url": "https://www.comeet.com/jobs/isi/86.000/---/05.57B",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-11-25T13:11:51Z",
-   "score": 1,
-   "reasons": [
-    "דורש 4+ שנות ניסיון",
-    "דורש סיווג ביטחוני"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ImageSat International|C0.47C",
-   "company": "ImageSat International",
-   "title": "מנהל/ת מכירות וחוזים",
-   "url": "https://www.comeet.com/jobs/isi/86.000/--/C0.47C",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-11-02T09:54:49Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 4+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ImageSat International|1B.27A",
-   "company": "ImageSat International",
-   "title": "מפעיל/ת לוויין",
-   "url": "https://www.comeet.com/jobs/isi/86.000/None/1B.27A",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-12-06T12:38:30Z",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -4606,226 +3472,6 @@
    "initial": true
   },
   {
-   "id": "Samsung Israel|DF.86A",
-   "company": "Samsung Israel",
-   "title": "Analog IC Design Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/analog-ic-design-engineer/DF.86A",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Sensor Core",
-   "posted": "2026-12-14T08:15:36Z",
-   "score": 1,
-   "reasons": [
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה",
-    "דורש בדיוק את התואר שלך",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|07.67E",
-   "company": "Samsung Israel",
-   "title": "Digital Design Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/digital-design-engineer/07.67E",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Sensor Product",
-   "posted": "2026-12-17T10:44:25Z",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|90.574",
-   "company": "Samsung Israel",
-   "title": "Firmware Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/firmware-engineer/90.574",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Sensor Product",
-   "posted": "2026-12-17T10:53:57Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|B8.869",
-   "company": "Samsung Israel",
-   "title": "Logic Design Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/logic-design-engineer/B8.869",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Memory",
-   "posted": "2026-12-08T08:29:31Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|15.573",
-   "company": "Samsung Israel",
-   "title": "Machine Learning Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/machine-learning-engineer/15.573",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Memory",
-   "posted": "2026-12-17T10:47:40Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|E2.374",
-   "company": "Samsung Israel",
-   "title": "Senior Digital Verification Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/senior-digital-verification-engineer/E2.374",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Memory",
-   "posted": "2026-12-08T08:35:26Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|CC.C63",
-   "company": "Samsung Israel",
-   "title": "Senior Logic Design Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/senior-logic-design-engineer/CC.C63",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Memory",
-   "posted": "2026-12-08T08:35:46Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Lidwave|https://www.lidwave.com/wp-content/uploads/2026/06/Head-of-Systems-Integration-Engineering-NPI.pdf",
-   "company": "Lidwave",
-   "title": "Head of Systems Integration Engineering (NPI)",
-   "url": "https://www.lidwave.com/wp-content/uploads/2026/06/Head-of-Systems-Integration-Engineering-NPI.pdf",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "LiDAR",
-    "פוטוניקה",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Lidwave|https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_Senior_Optomechanical_Engineer.pdf",
-   "company": "Lidwave",
-   "title": "Senior Optomechanical Engineer",
-   "url": "https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_Senior_Optomechanical_Engineer.pdf",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "LiDAR",
-    "פוטוניקה",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Lidwave|https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_VP_RD.pdf",
-   "company": "Lidwave",
-   "title": "VP R&D",
-   "url": "https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_VP_RD.pdf",
-   "location": "Jerusalem, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "LiDAR",
-    "פוטוניקה",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Nanomotion|Program Manager - High-End Motion Systems",
    "company": "Nanomotion",
    "title": "Program Manager - High-End Motion Systems",
@@ -4924,6 +3570,1471 @@
    "tags": [
     "אופטרוניקה",
     "מכטרוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|B3.57E",
+   "company": "Smart Shooter",
+   "title": "Board Design Engineer",
+   "url": "https://www.smart-shooter.com/careers/co/israel/B3.57E/board-design-engineer/all/",
+   "location": "Yagur, Israel",
+   "department": "R&D",
+   "posted": "2026-11-23T14:03:11Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|4C.475",
+   "company": "Smart Shooter",
+   "title": "Senior Buyer",
+   "url": "https://www.smart-shooter.com/careers/co/israel/4C.475/senior-buyer/all/",
+   "location": "Yagur, Israel",
+   "department": "Operations",
+   "posted": "2026-12-18T16:21:38Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|33.47D",
+   "company": "Smart Shooter",
+   "title": "יוצר/ת תוכן דיגיטלי וסושיאל - פרילנסר/ית",
+   "url": "https://www.smart-shooter.com/careers/co/israel/33.47D/%D7%99%D7%95%D7%A6%D7%A8-%D7%AA-%D7%AA%D7%95%D7%9B%D7%9F-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99-%D7%95%D7%A1%D7%95%D7%A9%D7%99%D7%90%D7%9C-%D7%A4%D7%A8%D7%99%D7%9C%D7%A0%D7%A1%D7%A8-%D7%99%D7%AA/all/",
+   "location": "Yagur, Israel",
+   "department": "Marketing",
+   "posted": "2026-12-16T13:05:00Z",
+   "score": 1,
+   "reasons": [
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|F4.470",
+   "company": "Smart Shooter",
+   "title": "מהנדס/ת ייצור אלקטרוניקה",
+   "url": "https://www.smart-shooter.com/careers/co/israel/F4.470/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%90%d7%9c%d7%a7%d7%98%d7%a8%d7%95%d7%a0%d7%99%d7%a7%d7%94/all/",
+   "location": "Yagur, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-18T16:20:28Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|23.67D",
+   "company": "Smart Shooter",
+   "title": "מהנדס/ת ייצור בכיר/ה",
+   "url": "https://www.smart-shooter.com/careers/co/israel/23.67D/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%91%d7%9b%d7%99%d7%a8-%d7%94/all/",
+   "location": "Yagur, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-07T14:33:29Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|B6.476",
+   "company": "Smart Shooter",
+   "title": "מהנדס/ת ייצור מכונות",
+   "url": "https://www.smart-shooter.com/careers/co/israel/B6.476/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%9e%d7%9b%d7%95%d7%a0%d7%95%d7%aa/all/",
+   "location": "Yagur, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-18T20:06:04Z",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|67.051",
+   "company": "Retym",
+   "title": "Analog Design Engineer",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/67.051/analog-design-engineer/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "1st priority jobs",
+   "posted": "2026-12-19T15:25:22Z",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|BE.E50",
+   "company": "Retym",
+   "title": "Mixed Signal Verification Engineer",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/BE.E50/mixed-signal-verification-engineer/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "1st priority jobs",
+   "posted": "2026-12-17T04:58:40Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|B2.F4D",
+   "company": "Retym",
+   "title": "Mixed-Signal Verification Team Lead",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/B2.F4D/mixed-signal-verification-team-lead/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "1st priority jobs",
+   "posted": "2026-12-08T10:24:55Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|5E.15A",
+   "company": "Retym",
+   "title": "Senior Analog Design Engineer",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/5E.15A/senior-analog-design-engineer/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "1st priority jobs",
+   "posted": "2026-12-15T03:43:54Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|4A.341",
+   "company": "Retym",
+   "title": "Senior MXS Verification Engineer",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/4A.341/senior-mxs-verification-engineer/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "1st priority jobs",
+   "posted": "2026-12-19T15:50:16Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|6F.A3A",
+   "company": "Retym",
+   "title": "Senior Verification Engineer",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/6F.A3A/senior-verification-engineer/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "1st priority jobs",
+   "posted": "2026-12-19T19:18:23Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|25.84D",
+   "company": "Retym",
+   "title": "System Director Manager",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/25.84D/system-director-manager/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "System & SW",
+   "posted": "2026-12-19T19:23:04Z",
+   "score": 1,
+   "reasons": [
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|C2.F44",
+   "company": "Retym",
+   "title": "Verification Lead",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/C2.F44/verification-lead/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "Engineering",
+   "posted": "2026-11-02T11:37:13Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Retym|79.05B",
+   "company": "Retym",
+   "title": "VLSI Design Engineer",
+   "url": "https://retym.com/careers-2/co/ramat-gan-tel-aviv-area/79.05B/vlsi-design-engineer/all/",
+   "location": "Ramat Gan, Israel",
+   "department": "Chip Design",
+   "posted": "2026-12-17T11:53:56Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Pixel Sight|81.772",
+   "company": "Pixel Sight",
+   "title": "Executive assistant to CEO",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/executive-assistant-to-ceo/81.772",
+   "location": "Herzliya, Israel",
+   "department": "People & Operations",
+   "posted": "2026-12-19T19:24:58Z",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Pixel Sight|D8.476",
+   "company": "Pixel Sight",
+   "title": "Manufacturing Operations Manager",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/manufacturing-operations-manager/D8.476",
+   "location": "Herzliya, Israel",
+   "department": "Operations",
+   "posted": "2026-12-03T08:11:58Z",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון",
+    "דורש סיווג ביטחוני"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Pixel Sight|99.472",
+   "company": "Pixel Sight",
+   "title": "Senior Applied Researcher – Computer Vision & AI",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/senior-applied-researcher--computer-vision--ai/99.472",
+   "location": "Herzliya, Israel",
+   "department": "Research",
+   "posted": "2026-12-16T09:22:42Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Pixel Sight|DA.477",
+   "company": "Pixel Sight",
+   "title": "VP of Sales – Defense Technology",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/vp-of-sales--defense-technology/DA.477",
+   "location": "Herzliya, Israel",
+   "department": "Management",
+   "posted": "2026-12-18T03:11:22Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Pixel Sight|13.679",
+   "company": "Pixel Sight",
+   "title": "VP Operations",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/vp-operations/13.679",
+   "location": "Herzliya, Israel",
+   "department": "People & Operations",
+   "posted": "2026-12-18T03:10:17Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Customer Production Support Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Solutions Software Engineer, Teradyne Israel",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|99.476",
+   "company": "UVision",
+   "title": "Bookkeeper",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/99.476/bookkeeper/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Finance",
+   "posted": "2026-12-15T15:15:52Z",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|15.57A",
+   "company": "UVision",
+   "title": "C2 Software Team Lead",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/15.57A/c2-software-team-lead/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-08T14:10:06Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|F2.47F",
+   "company": "UVision",
+   "title": "Electro-Mechanical Assembler",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/F2.47F/electro-mechanical-assembler/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Operations",
+   "posted": "2026-12-15T15:56:49Z",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|3E.575",
+   "company": "UVision",
+   "title": "Finance Operations Specialist",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/3E.575/finance-operations-specialist/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Finance",
+   "posted": "2026-11-30T09:01:07Z",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|17.67C",
+   "company": "UVision",
+   "title": "Integration Team Lead",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/17.67C/integration-team-lead/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "CPO",
+   "posted": "2026-12-13T07:54:05Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|03.470",
+   "company": "UVision",
+   "title": "Manufacturing Engineer",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/03.470/manufacturing-engineer/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Operations",
+   "posted": "2026-12-13T06:35:10Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|41.478",
+   "company": "UVision",
+   "title": "Mechanical Engineer",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/41.478/mechanical-engineer/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-16T06:54:22Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|7C.374",
+   "company": "UVision",
+   "title": "Production Planning and Control Manager",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/7C.374/production-planning-and-control-manager/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Operations",
+   "posted": "2026-12-19T06:08:07Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|F2.47D",
+   "company": "UVision",
+   "title": "Project Manager - LSF",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/F2.47D/project-manager-lsf/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Programs & Projects",
+   "posted": "2026-12-18T09:10:34Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|53.470",
+   "company": "UVision",
+   "title": "Real-Time Software Engineer - ROS 2 and NVIDIA Jetson",
+   "url": "https://uvisionuav.com/careers/co/uvision-emek-hefer/53.470/real-time-software-engineer-ros-2-and-nvidia-jetson/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-19T11:53:53Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|43.47C",
+   "company": "UVision",
+   "title": "RF & Communication Systems Lead (Hands-On)",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/43.47C/rf-communication-systems-lead-hands-on/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-16T06:57:12Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "UVision|C1.679",
+   "company": "UVision",
+   "title": "Warehouse Associate",
+   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/C1.679/warehouse-associate/all/",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Operations",
+   "posted": "2026-12-17T08:50:23Z",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-27_67d",
+   "company": "ForSight Robotics",
+   "title": "Product Manager Israel, Caesarea Full time",
+   "url": "https://www.forsightrobotics.com/positions/position-27_67d",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-c2_67d",
+   "company": "ForSight Robotics",
+   "title": "Senior Talent Acquisition Israel, Caesarea Full time",
+   "url": "https://www.forsightrobotics.com/positions/position-c2_67d",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-c7_574",
+   "company": "ForSight Robotics",
+   "title": "Embedded Team Leader Israel, Caesarea Full time",
+   "url": "https://www.forsightrobotics.com/positions/position-c7_574",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-65_577",
+   "company": "ForSight Robotics",
+   "title": "System Software Engineer Israel, Caesarea Full time",
+   "url": "https://www.forsightrobotics.com/positions/position-65_577",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-eb_472",
+   "company": "ForSight Robotics",
+   "title": "Senior Verification Engineer Israel, Caesarea Full time",
+   "url": "https://www.forsightrobotics.com/positions/position-eb_472",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "משרה בכירה",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Imagry|8E.57A",
+   "company": "Imagry",
+   "title": "Autonomous Vehicle Operator",
+   "url": "https://imagry.co/jobs-at-imagry-autonomous-driving-software-company/co/haifa-israel/8E.57A/autonomous-vehicle-operator/all/",
+   "location": "Haifa, Israel",
+   "department": "Delivery",
+   "posted": "2026-12-14T17:21:41Z",
+   "score": 1,
+   "reasons": [
+    "דורש 24+ שנות ניסיון",
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Imagry|03.670",
+   "company": "Imagry",
+   "title": "Motion Planning Team Leader / Sr. Engineer",
+   "url": "https://imagry.co/jobs-at-imagry-autonomous-driving-software-company/co/haifa-israel/03.670/motion-planning-team-leader-sr-engineer/all/",
+   "location": "Haifa, Israel",
+   "department": "R&D",
+   "posted": "2026-12-19T02:22:43Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Qedma|F4.474",
+   "company": "Qedma",
+   "title": "Senior Backend Engineer",
+   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-backend-engineer/F4.474",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Engineering",
+   "posted": "2026-11-29T10:43:10Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Qedma|CD.677",
+   "company": "Qedma",
+   "title": "Senior Quantum Researcher",
+   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-quantum-researcher/CD.677",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Research",
+   "posted": "2026-12-16T12:15:20Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Qedma|70.576",
+   "company": "Qedma",
+   "title": "Senior Quantum Researcher (Optimization)",
+   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-quantum-researcher-optimization/70.576",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Research",
+   "posted": "2026-12-16T12:04:16Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Qedma|EC.078",
+   "company": "Qedma",
+   "title": "Senior Software Engineer - Algorithms",
+   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-software-engineer---algorithms/EC.078",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-16T12:05:25Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elsight|27.673",
+   "company": "Elsight",
+   "title": "Algorithms & Data Lead",
+   "url": "https://www.comeet.com/jobs/elsight/B9.006/algorithms--data-lead/27.673",
+   "location": "Ramat Gan, Israel",
+   "department": "R&D",
+   "posted": "2026-12-17T08:16:27Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elsight|50.67F",
+   "company": "Elsight",
+   "title": "Director of Business Development – APAC & UAE",
+   "url": "https://elsight.com/careers/co/menachem-begin-13-icon-building-ramat-gan-israel/50.67f/director-of-business-development-apac-uae/all",
+   "location": "Ramat Gan, Israel",
+   "department": "Business Development",
+   "posted": "2026-12-14T08:43:54Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elsight|56.57D",
+   "company": "Elsight",
+   "title": "IT, AI & Automation Specialist",
+   "url": "https://www.comeet.com/jobs/elsight/B9.006/it-ai--automation-specialist/56.57D",
+   "location": "Ramat Gan, Israel",
+   "department": "CTO Office",
+   "posted": "2026-12-14T11:25:04Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elsight|34.577",
+   "company": "Elsight",
+   "title": "Networking Senior Software Engineer",
+   "url": "https://www.comeet.com/jobs/elsight/B9.006/networking-senior-software-engineer/34.577",
+   "location": "Ramat Gan, Israel",
+   "department": "R&D",
+   "posted": "2026-12-17T09:58:35Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elsight|F6.57C",
+   "company": "Elsight",
+   "title": "Program Manager",
+   "url": "https://www.comeet.com/jobs/elsight/B9.006/program-manager/F6.57C",
+   "location": "Ramat Gan, Israel",
+   "department": "R&D",
+   "posted": "2026-12-17T07:54:50Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Elsight|6E.175",
+   "company": "Elsight",
+   "title": "Sales Operations Manager",
+   "url": "https://www.comeet.com/jobs/elsight/B9.006/sales-operations-manager/6E.175",
+   "location": "Ramat Gan, Israel",
+   "department": "Business Development",
+   "posted": "2026-12-13T15:06:53Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Scopio Labs|01.676",
+   "company": "Scopio Labs",
+   "title": "Financial Controller",
+   "url": "https://scopiolabs.com/careers/co/tel-aviv/01.676/financial-controller/all/",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Finance",
+   "posted": "2026-12-14T16:14:24Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 7+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "רפואי"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Nanox|93.478",
+   "company": "Nanox",
+   "title": "Assistant Controller",
+   "url": "https://www.nanox.vision/careers/co/nanox-vision-israel/93.478/assistant-controller/all/",
+   "location": "Petah Tikva, Israel",
+   "department": "Finance",
+   "posted": "2026-12-17T07:17:12Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "רפואי"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Nanox|67.670",
+   "company": "Nanox",
+   "title": "IT Administrator",
+   "url": "https://www.nanox.vision/careers/co/nanox-vision-israel/67.670/it-administrator/all/",
+   "location": "Petah Tikva, Israel",
+   "department": "IT & Cybersecurity",
+   "posted": "2026-12-10T09:30:03Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות",
+    "רפואי"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "DustPhotonics|EB.D67",
+   "company": "DustPhotonics",
+   "title": "Quality Manager",
+   "url": "https://www.comeet.com/jobs/dustphotonics/05.00B/quality-manager/EB.D67",
+   "location": "Modiin, Israel",
+   "department": "Operations",
+   "posted": "2026-12-01T09:40:58Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Valens|https://www.valens.com/position/pmo-manager/",
+   "company": "Valens",
+   "title": "PMO Manager Valens HQ, Hod Hasharon, Israel Product, Application & Customer Success (PACS) Full Time",
+   "url": "https://www.valens.com/position/pmo-manager/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Valens|https://www.valens.com/position/embedded-sw-engineer/",
+   "company": "Valens",
+   "title": "RT Embedded SW Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
+   "url": "https://www.valens.com/position/embedded-sw-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Valens|https://www.valens.com/position/senior-backend-engineer/",
+   "company": "Valens",
+   "title": "Senior Backend Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
+   "url": "https://www.valens.com/position/senior-backend-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 6+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "flo Optics|69.57C",
+   "company": "flo Optics",
+   "title": "Field Service Engineer",
+   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/field-service-engineer/69.57C",
+   "location": "Petah Tikva, Israel",
+   "department": "Support",
+   "posted": "2026-11-23T10:13:44Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "flo Optics|B4.278",
+   "company": "flo Optics",
+   "title": "New Product Introduction (NPI) Engineer",
+   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/new-product-introduction-npi-engineer/B4.278",
+   "location": "Petah Tikva, Israel",
+   "department": "Engineering",
+   "posted": "2026-09-06T14:18:31Z",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "flo Optics|73.67D",
+   "company": "flo Optics",
+   "title": "Senior Process Researcher",
+   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/senior-process-researcher/73.67D",
+   "location": "Petah Tikva, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-07T15:09:39Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "flo Optics|A3.577",
+   "company": "flo Optics",
+   "title": "Software Engineer",
+   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/software-engineer/A3.577",
+   "location": "Petah Tikva, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-01T08:33:26Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Lidwave|https://www.lidwave.com/wp-content/uploads/2026/06/Head-of-Systems-Integration-Engineering-NPI.pdf",
+   "company": "Lidwave",
+   "title": "Head of Systems Integration Engineering (NPI)",
+   "url": "https://www.lidwave.com/wp-content/uploads/2026/06/Head-of-Systems-Integration-Engineering-NPI.pdf",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "LiDAR",
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Lidwave|https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_Senior_Optomechanical_Engineer.pdf",
+   "company": "Lidwave",
+   "title": "Senior Optomechanical Engineer",
+   "url": "https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_Senior_Optomechanical_Engineer.pdf",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "LiDAR",
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Lidwave|https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_VP_RD.pdf",
+   "company": "Lidwave",
+   "title": "VP R&D",
+   "url": "https://www.lidwave.com/wp-content/uploads/2026/06/Lidwave_VP_RD.pdf",
+   "location": "Jerusalem, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "LiDAR",
+    "פוטוניקה",
+    "סטארט-אפ"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -5029,117 +5140,6 @@
    "kind": "full",
    "tags": [
     "לייזרים רפואיים"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/7A.670",
-   "company": "Sony Semiconductor Israel",
-   "title": "System Engineer - Communications & Navigation",
-   "url": "https://www.altairsemi.com/careers/7A.670",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "הנדסת מערכות",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חיישני תמונה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/05.27C",
-   "company": "Sony Semiconductor Israel",
-   "title": "Hardware Engineer",
-   "url": "https://www.altairsemi.com/careers/05.27C",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "Python",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חיישני תמונה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/DA.47E",
-   "company": "Sony Semiconductor Israel",
-   "title": "RF System Engineer – RFIC & Transceivers",
-   "url": "https://www.altairsemi.com/careers/DA.47E",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "הנדסת מערכות",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חיישני תמונה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/D3.B6B",
-   "company": "Sony Semiconductor Israel",
-   "title": "SOC Verification Engineer",
-   "url": "https://www.altairsemi.com/careers/D3.B6B",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חיישני תמונה",
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/7E.574",
-   "company": "Sony Semiconductor Israel",
-   "title": "SW Engineer - 5G PHY-FW Group",
-   "url": "https://www.altairsemi.com/careers/7E.574",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "חיישני תמונה",
-    "מוליכים למחצה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
