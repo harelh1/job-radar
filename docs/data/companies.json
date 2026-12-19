@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:24:46+00:00",
+ "updated": "2026-12-19T20:26:41+00:00",
  "pending": [],
  "companies": [
   {
@@ -10,10 +10,10 @@
     "סטארט-אפ"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 5
    },
    "careers_url": "https://www.prismaphotonics.com/careers/",
@@ -26,10 +26,10 @@
     "אלקטרו-אופטיקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 5
    },
    "careers_url": "https://www.ci-systems.com/careers",
@@ -43,10 +43,10 @@
     "סטארט-אפ"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 22
    },
    "careers_url": "https://www.quantum-art.tech/careers",
@@ -60,10 +60,10 @@
     "ביטחוני"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:24:45+00:00"
+    "last_try": "2026-12-19T20:26:41+00:00"
    },
    "careers_url": "https://nextvision-sys.com/careers/",
    "note": null
@@ -76,10 +76,10 @@
     "סטארט-אפ"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 4
    },
    "careers_url": "https://www.qedma.com/careers/",
@@ -93,10 +93,10 @@
     "ביטחוני"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 9
    },
    "careers_url": "https://www.smart-shooter.com/",
@@ -109,10 +109,10 @@
     "ביטחוני"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 14
    },
    "careers_url": "https://uvisionuav.com/",
@@ -125,10 +125,10 @@
     "רחפנים"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 17
    },
    "careers_url": "https://www.airoboticsdrones.com/careers/",
@@ -141,10 +141,10 @@
     "ביטחוני"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 6
    },
    "careers_url": "https://www.elsight.com/careers/",
@@ -157,10 +157,10 @@
     "דימות"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 3
    },
    "careers_url": "https://imagry.co/",
@@ -174,10 +174,10 @@
     "רפואי"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 1
    },
    "careers_url": "https://scopiolabs.com/careers/",
@@ -191,10 +191,10 @@
     "רפואי"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 2
    },
    "careers_url": "https://www.nanox.vision/careers/",
@@ -208,10 +208,10 @@
     "פיזיקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 8
    },
    "careers_url": "https://www.comeet.com/jobs/insightec/4A.004",
@@ -224,10 +224,10 @@
     "פוטוניקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 1
    },
    "careers_url": "https://www.comeet.com/jobs/dustphotonics/05.00B",
@@ -240,10 +240,10 @@
     "דפוס דיגיטלי"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 0
    },
    "careers_url": "https://scodix.com/company/careers/",
@@ -256,11 +256,13 @@
     "מוליכים למחצה"
    ],
    "status": {
-    "last_scan": 1797711845,
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "last_scan": 1797711966,
+    "ok": true,
+    "error": null,
     "last_try": "2026-12-19T20:24:45+00:00",
-    "backoff_until": 1797713685
+    "backoff_until": 1797713685,
+    "last_ok": "2026-12-19T20:26:41+00:00",
+    "count": 2
    },
    "careers_url": "https://jobs.vishay.com/",
    "note": null
@@ -273,10 +275,10 @@
     "פוטוניקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 8
    },
    "careers_url": "https://jobs.teradyne.com/search/?q=&locationsearch=Israel",
@@ -289,10 +291,10 @@
     "מוליכים למחצה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:24:45+00:00"
+    "last_try": "2026-12-19T20:26:41+00:00"
    },
    "careers_url": "https://www.weebit-nano.com/careers/",
    "note": null
@@ -304,10 +306,10 @@
     "מוליכים למחצה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 8
    },
    "careers_url": "https://www.wiliot.com/careers/",
@@ -320,10 +322,10 @@
     "מוליכים למחצה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 3
    },
    "careers_url": "https://www.valens.com/careers/",
@@ -337,10 +339,10 @@
     "רחפנים"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:24:45+00:00"
+    "last_try": "2026-12-19T20:26:41+00:00"
    },
    "careers_url": "https://www.xtend.me/careers/",
    "note": null
@@ -353,10 +355,10 @@
     "אופטיקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 6
    },
    "careers_url": "https://www.forsightrobotics.com/careers/",
@@ -369,10 +371,10 @@
     "קוונטים"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 12
    },
    "careers_url": "https://www.classiq.io/careers-page",
@@ -385,10 +387,10 @@
     "דימות"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 2
    },
    "careers_url": "https://www.scoutcam.com/careers/",
@@ -401,10 +403,10 @@
     "ראייה ממוחשבת"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 4
    },
    "careers_url": "https://uveye.com/careers/",
@@ -418,10 +420,10 @@
     "מוליכים למחצה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 12
    },
    "careers_url": "https://retym.com/careers-2/",
@@ -434,10 +436,10 @@
     "אופטיקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 4
    },
    "careers_url": "https://www.flo-optics.com/",
@@ -451,10 +453,10 @@
     "ביטחוני"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 13
    },
    "careers_url": "https://www.comeet.com/jobs/birdaero/97.006",
@@ -469,10 +471,10 @@
     "סטארט-אפ"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 8
    },
    "careers_url": "https://www.comeet.com/jobs/pixelsight/7B.00E",
@@ -486,10 +488,10 @@
     "אלקטרו-אופטיקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 7
    },
    "careers_url": "https://www.comeet.com/jobs/isi/86.000",
@@ -503,10 +505,10 @@
     "סימולטורים"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 20
    },
    "careers_url": "https://www.comeet.com/jobs/bagirasystems/47.006",
@@ -521,10 +523,10 @@
     "סטארט-אפ"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 0
    },
    "careers_url": "https://www.comeet.com/jobs/inziv/78.001",
@@ -538,10 +540,10 @@
     "חיישני תמונה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 12
    },
    "careers_url": "https://www.comeet.com/jobs/samsung/D4.005",
@@ -555,10 +557,10 @@
     "רפואי"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 0
    },
    "careers_url": "https://www.comeet.com/jobs/augmedics/26.00C",
@@ -573,10 +575,10 @@
     "סטארט-אפ"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 3
    },
    "careers_url": "https://www.lidwave.com/career/",
@@ -590,10 +592,10 @@
     "UV"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:24:45+00:00"
+    "last_try": "2026-12-19T20:26:41+00:00"
    },
    "careers_url": "https://ofilsystems.com/company/about/",
    "note": null
@@ -606,10 +608,10 @@
     "ביטחוני"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 1
    },
    "careers_url": "https://www.iard.co.il/careers",
@@ -623,10 +625,10 @@
     "ביטחוני"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": false,
     "error": "HTTPError: HTTP Error 403: Forbidden",
-    "last_try": "2026-12-19T20:24:45+00:00"
+    "last_try": "2026-12-19T20:26:41+00:00"
    },
    "careers_url": "https://www.maris-tech.com/about/join-us/",
    "note": null
@@ -639,10 +641,10 @@
     "מכטרוניקה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 7
    },
    "careers_url": "https://nanomotion.com/careers/",
@@ -656,10 +658,10 @@
     "ייצור אופטי"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 2
    },
    "careers_url": "https://www.spo.tech/jobs/",
@@ -746,11 +748,13 @@
     "רפואי"
    ],
    "status": {
-    "last_scan": 1797711845,
-    "ok": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests",
+    "last_scan": 1797711966,
+    "ok": true,
+    "error": null,
     "last_try": "2026-12-19T20:24:45+00:00",
-    "backoff_until": 1797713685
+    "backoff_until": 1797713685,
+    "last_ok": "2026-12-19T20:26:41+00:00",
+    "count": 0
    },
    "careers_url": null,
    "note": null
@@ -780,10 +784,10 @@
     "לייזרים רפואיים"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 1
    },
    "careers_url": "https://jobs.bostonscientific.com/search/?q=&locationsearch=Israel",
@@ -797,10 +801,10 @@
     "מוליכים למחצה"
    ],
    "status": {
-    "last_scan": 1797711845,
+    "last_scan": 1797711966,
     "ok": true,
     "error": null,
-    "last_ok": "2026-12-19T20:24:45+00:00",
+    "last_ok": "2026-12-19T20:26:41+00:00",
     "count": 9
    },
    "careers_url": "https://www.altairsemi.com/careers/",
