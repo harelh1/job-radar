@@ -4,10 +4,29 @@ Each adapter takes the company's config dict and returns a list of jobs:
   {key, title, url, location, department, description, posted}
 `key` must be stable for the same job across scans.
 """
+import html
 import re
+import threading
+import time
+import urllib.error
 import urllib.parse
 
 from net import fetch, fetch_json, strip_html
+
+# Workday rate-limits hard (HTTP 429): one Workday company at a time, short pause between calls.
+_WD_LOCK = threading.Lock()
+_WD_BLOCKED = {}  # host -> time until which we don't call it
+
+
+def _wd_json(url, body=None):
+    for attempt in range(2):
+        try:
+            time.sleep(0.7)
+            return fetch_json(url, body)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 1:
+                raise  # the company is then paused for 30 min (scan.py BACKOFF_429)
+            time.sleep(6)
 
 ISRAEL_WORDS = [
     "israel", "ישראל", "tel aviv", "tel-aviv", "תל אביב", "jerusalem", "ירושלים", "haifa", "חיפה",
@@ -56,13 +75,18 @@ def comeet(c):
 
 # ---------------------------------------------------------------- Workday
 def workday(c):
+    with _WD_LOCK:
+        return _workday(c)
+
+
+def _workday(c):
     host, tenant, site = c["host"], c["tenant"], c["site"]
     base = f"https://{host}/wday/cxs/{tenant}/{site}"
     out, offset, total = [], 0, None
     while True:
         body = {"appliedFacets": {}, "limit": 20, "offset": offset,
                 "searchText": c.get("search", "Israel")}
-        j = fetch_json(base + "/jobs", body)
+        j = _wd_json(base + "/jobs", body)
         posts = j.get("jobPostings") or []
         if total is None:          # Workday only reports the total on the first page
             total = j.get("total") or 0
@@ -86,12 +110,22 @@ def workday(c):
 
 def workday_detail(job):
     """Fetch description + real locations for one Workday job (only for new jobs)."""
+    host = urllib.parse.urlparse(job["_detail"]).netloc
+    if _WD_BLOCKED.get(host, 0) > time.time():
+        job["_failed"] = True  # rate-limited: try this job again next pass
+        return
     try:
-        d = fetch_json(job["_detail"]).get("jobPostingInfo", {})
+        with _WD_LOCK:
+            time.sleep(0.7)
+            d = fetch_json(job["_detail"]).get("jobPostingInfo", {})
         job["description"] = strip_html(d.get("jobDescription", ""))
         locs = [d.get("location", "")] + (d.get("additionalLocations") or [])
         job["location"] = ", ".join(x for x in locs if x) or job["location"]
         job["employment"] = d.get("timeType", "")
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            _WD_BLOCKED[host] = time.time() + 900
+            job["_failed"] = True
     except Exception:
         pass
 
@@ -267,6 +301,8 @@ def links(c):
             continue
         seen.add(href)
         text = strip_html(m.group(2))
+        if re.fullmatch(NAV_TEXT, text, re.I) or re.search(r"[?&](?:location|lang|department|dept|filter|category|team)=", href):
+            continue  # menu / language / filter links, not jobs
         generic = not text or len(text) < 4 or re.fullmatch(r"(?:" + GENERIC_TEXT + r")[\s>»›→←‹«<.:!-]*", text, re.I)
         if generic:
             slug = [s for s in urllib.parse.urlparse(href).path.split("/") if s]
@@ -276,12 +312,46 @@ def links(c):
             text = (words[-1] if words else "").replace("-", " ").replace("_", " ").strip().title()
         out.append({"key": href, "title": text[:150], "url": href, "location": c.get("location", ""),
                     "department": "", "description": "", "posted": "", "_page": True,
-                    "_need_title": not text})
+                    "_need_title": not text or bool(c.get("title_from_page"))})
+    return out
+
+
+# ---------------------------------------------------------------- all jobs written on one page
+def blocks(c):
+    """Careers page that lists every job inline (accordion / cards).
+    `title_rx` (group 1 = job title) marks the start of each job; the text up to the next
+    match is the job description. Optional `link_rx` (group 1) = the job's own link inside the block."""
+    page = fetch(c["url"])
+    ms = list(re.finditer(c["title_rx"], page, re.S | re.I))
+    out, seen = [], set()
+    for i, m in enumerate(ms):
+        end = ms[i + 1].start() if i + 1 < len(ms) else min(len(page), m.end() + 15000)
+        block = page[m.start():end]
+        title = strip_html(m.group(1))[:150]
+        if len(title) < 3 or title.lower() in seen:
+            continue
+        seen.add(title.lower())
+        href = None
+        if c.get("link_rx"):
+            lm = re.search(c["link_rx"], block, re.I)
+            if lm:
+                href = urllib.parse.urljoin(c["url"], html.unescape(lm.group(1)))
+        loc = c.get("location", "")
+        if c.get("location_rx"):
+            lm = re.search(c["location_rx"], block, re.S | re.I)
+            loc = strip_html(lm.group(1)) if lm else loc
+        out.append({"key": href or title, "title": title, "url": href or c["url"],
+                    "location": loc, "department": "",
+                    "description": strip_html(block)[:6000], "posted": ""})
     return out
 
 
 GENERIC_TEXT = (r"apply( now)?|read more|more( info)?|details|view( job| position)?|learn more|לפרטים|"
                 r"הגש(ת)? מועמדות|למשרה|קרא עוד|לפרטים נוספים|view open positions|search jobs|job alerts")
+
+NAV_TEXT = (r"\s*(?:careers?|jobs?|job openings|open positions|current openings|join (?:us|our team)(?: \w+)?|"
+            r"we'?re hiring|english|deutsch|français|עברית|home|about( us)?|contact( us)?|"
+            r"tel aviv|israel|united states|usa|all positions|קריירה|משרות|דרושים)\s*")
 
 FOREIGN = re.compile(r"\b(india|bangalore|bengaluru|germany|munich|usa|u\.s\.|united states|detroit|california|"
                      r"texas|china|shanghai|beijing|japan|tokyo|korea|uk|united kingdom|london|france|paris|italy|"
@@ -299,7 +369,7 @@ def page_detail(job, need_location):
                 if m:
                     cands += [s.strip() for s in re.split(r"\s[|–—]\s|\|", strip_html(m.group(1)))]
             cands = [s for s in cands if len(s) > 3 and not s.isdigit() and s.lower() not in ("careers", "jobs")]
-            job["title"] = max(cands, key=len)[:150] if cands else job["url"]
+            job["title"] = max(cands, key=len)[:150] if cands else (job["title"] or job["url"])
         txt = strip_html(page)[:15000]
         job["description"] = txt
         if need_location and not job["location"]:
@@ -314,5 +384,5 @@ def page_detail(job, need_location):
 ADAPTERS = {
     "comeet": comeet, "workday": workday, "greenhouse": greenhouse, "lever": lever,
     "smartrecruiters": smartrecruiters, "ashby": ashby, "workable": workable, "hibob": hibob, "elbit": elbit,
-    "careerspage": careerspage, "links": links, "scd": scd,
+    "careerspage": careerspage, "links": links, "scd": scd, "blocks": blocks,
 }

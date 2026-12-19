@@ -29,6 +29,12 @@ SETTINGS = P("settings.json")
 SEEN = P("state", "seen.json")
 JOBS_OUT = P("docs", "data", "jobs.json")
 COMP_OUT = P("docs", "data", "companies.json")
+ADD_FILE = P("scanner", "add_companies.json")   # companies prepared by Claude, merged in automatically
+
+# Big ATSs rate-limit us if we hit them every 2 minutes - scan them less often.
+MIN_INTERVAL = {"workday": 900, "elbit": 300}
+BACKOFF_429 = 1800
+MAX_DETAILS = 40   # job pages fetched per company per pass
 
 
 def now():
@@ -62,12 +68,17 @@ def scan_company(c, known):
     fresh = [j for j in raw if f"{c['name']}|{j['key']}" not in known]
     # details only for jobs we haven't scored before
     need = [j for j in fresh if j.get("_detail") or j.get("_page")]
+    for j in need[MAX_DETAILS:]:
+        j["_failed"] = True  # too many at once - the rest come in the next passes
+    need = need[:MAX_DETAILS]
     if need:
         with cf.ThreadPoolExecutor(8) as ex:
             list(ex.map(lambda j: workday_detail(j) if j.get("_detail")
                         else page_detail(j, c.get("need_israel_check", False)), need))
     for j in raw:
         jid = f"{c['name']}|{j['key']}"
+        if jid not in known and j.get("_failed"):
+            continue
         rec = known.get(jid, j)
         if c.get("israel_only") or c.get("need_israel_check"):
             if not in_israel(rec.get("location"), rec.get("title")):
@@ -190,11 +201,43 @@ def handle_commands(companies, settings, state, jobs_by_company):
     return added
 
 
+def merge_additions(companies, state):
+    """Add companies from scanner/add_companies.json once each (a later /remove sticks),
+    and drop duplicate names (keep the newest entry)."""
+    extra = load(ADD_FILE, {"companies": []})
+    done = set(state.setdefault("bulk_added", []))
+    for cfg in extra.get("companies", []):
+        key = cfg["name"].lower()
+        if key in done:
+            continue
+        done.add(key)
+        if cfg.get("replace") or not any(c["name"].lower() == key for c in companies["companies"]):
+            companies["companies"] = [c for c in companies["companies"] if c["name"].lower() != key]
+            companies["companies"].append({k: v for k, v in cfg.items() if k != "replace"}
+                                          | {"added": now(), "added_by": "claude"})
+        companies["pending"] = [p for p in companies.get("pending", []) if p["name"].lower() != key]
+    state["bulk_added"] = sorted(done)
+    uniq = {}
+    for c in companies["companies"]:
+        uniq.pop(c["name"].lower(), None)
+        uniq[c["name"].lower()] = c
+    companies["companies"] = list(uniq.values())
+
+
+def due(c, t):
+    """Is it time to scan this company? (rate-limit friendly)"""
+    st = c.get("status", {})
+    if st.get("backoff_until", 0) > t:
+        return False
+    return t - st.get("last_scan", 0) >= c.get("min_interval", MIN_INTERVAL.get(c["type"], 0))
+
+
 # ------------------------------------------------------------------ one full pass
 def run_once(args):
     companies = load(COMPANIES, {"companies": [], "pending": []})
     settings = load(SETTINGS, {"alert_min_score": 55})
     state = load(SEEN, {"seen": {}, "tg_offset": 0})
+    merge_additions(companies, state)
     prev = load(JOBS_OUT, {"jobs": []})
     known = {j["id"]: j for j in prev.get("jobs", [])}
     jobs_by_company = {}
@@ -209,8 +252,12 @@ def run_once(args):
         print("TELEGRAM_CHAT_ID not set yet - send /start to the bot to get it. Not scanning until then.")
         return True
 
+    t_now = time.time()
     todo = [c for c in companies["companies"] if c.get("enabled", True)
+            and (c["name"] in newly_added or not c.get("initialized") or due(c, t_now))
             and (not args.only or c["name"].lower() == args.only.lower())]
+    for c in todo:
+        c.setdefault("status", {})["last_scan"] = int(t_now)
     results = {}
     with cf.ThreadPoolExecutor(10) as ex:
         futs = {ex.submit(scan_company, c, known): c for c in todo}
@@ -225,6 +272,8 @@ def run_once(args):
         st = c.setdefault("status", {})
         if err:
             st.update(ok=False, error=err, last_try=now())
+            if "429" in err:
+                st["backoff_until"] = int(time.time()) + BACKOFF_429
             print(f"  ✗ {c['name']}: {err}")
             continue  # keep previous jobs of this company
         st.update(ok=True, error=None, last_ok=now(), count=len(jobs))
@@ -275,7 +324,8 @@ def run_once(args):
     save(SEEN, state)
     print(f"[{now()}] scanned {len(todo)} companies, {len(all_jobs)} jobs, {len(alerts)} alerts")
     changed = ({j["id"] for j in all_jobs} != set(known)) or state.get("tg_offset") != tg_offset0 \
-        or json.dumps(settings) != settings0 or ok0 != {c["name"]: c.get("status", {}).get("ok") for c in todo}
+        or json.dumps(settings) != settings0 \
+        or ok0 != {c["name"]: c.get("status", {}).get("ok") for c in companies["companies"]}
     return changed
 
 
