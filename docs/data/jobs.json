@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:25:18+00:00",
+ "updated": "2026-12-20T13:37:44+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -66,28 +66,6 @@
    "tags": [
     "פוטוניקה",
     "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|AE.47A",
-   "company": "Samsung Israel",
-   "title": "Computer Vision and 3D Imaging Algorithm Student",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/computer-vision-and-3d-imaging-algorithm-student/AE.47A",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Multimedia Algorithm",
-   "posted": "2026-12-14T15:36:33Z",
-   "score": 57,
-   "reasons": [
-    "משרת סטודנט",
-    "דימות/גלאים/מצלמות",
-    "Python"
-   ],
-   "kind": "student",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -405,30 +383,6 @@
    "tags": [
     "חיישני תמונה",
     "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "BIRD Aerosystems|A0.47D",
-   "company": "BIRD Aerosystems",
-   "title": "Junior System Engineer",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/junior-system-engineer/A0.47D",
-   "location": "Herzliya, Israel",
-   "department": "R&D",
-   "posted": "2026-12-14T09:30:28Z",
-   "score": 32,
-   "reasons": [
-    "משרת ג'וניור",
-    "הנדסת מערכות",
-    "Python",
-    "עבודת מעבדה",
-    "דורש בדיוק את התואר שלך"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1143,29 +1097,6 @@
    "initial": true
   },
   {
-   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-65_572",
-   "company": "ForSight Robotics",
-   "title": "System Engineer Israel, Caesarea Full time",
-   "url": "https://www.forsightrobotics.com/positions/position-65_572",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 10,
-   "reasons": [
-    "הנדסת מערכות",
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "NextVision|Integrators",
    "company": "NextVision",
    "title": "Integrators",
@@ -1489,6 +1420,30 @@
    "initial": true
   },
   {
+   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
+   "company": "Prisma Photonics",
+   "title": "Senior Data Engineer - Prisma Photonics",
+   "url": "https://www.prismaphotonics.com/job/senior-data-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 5,
+   "reasons": [
+    "אופטיקה/פוטוניקה בכותרת",
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-devops/",
    "company": "Prisma Photonics",
    "title": "Senior DevOps - Prisma Photonics",
@@ -1517,30 +1472,6 @@
    "company": "Prisma Photonics",
    "title": "Senior Full Stack Engineer - Prisma Photonics",
    "url": "https://www.prismaphotonics.com/job/senior-full-stack-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 5,
-   "reasons": [
-    "אופטיקה/פוטוניקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
-   "company": "Prisma Photonics",
-   "title": "Senior Data Engineer - Prisma Photonics",
-   "url": "https://www.prismaphotonics.com/job/senior-data-engineer/",
    "location": "Israel",
    "department": "",
    "posted": "",
@@ -1829,30 +1760,6 @@
     "Python",
     "עבודת מעבדה",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|E2.374",
-   "company": "Samsung Israel",
-   "title": "Senior Digital Verification Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/senior-digital-verification-engineer/E2.374",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Memory",
-   "posted": "2026-12-08T08:35:26Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 4+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -3551,27 +3458,6 @@
    "initial": true
   },
   {
-   "id": "Nanomotion|Program Manager - High-End Motion Systems",
-   "company": "Nanomotion",
-   "title": "Program Manager - High-End Motion Systems",
-   "url": "https://nanomotion.com/careers/",
-   "location": "Yokneam, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטרוניקה",
-    "מכטרוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Nanomotion|Mechanical Engineering Student",
    "company": "Nanomotion",
    "title": "Mechanical Engineering Student",
@@ -3665,29 +3551,6 @@
    "reasons": [
     "עבודת מעבדה",
     "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|4C.475",
-   "company": "Smart Shooter",
-   "title": "Senior Buyer",
-   "url": "https://www.smart-shooter.com/careers/co/israel/4C.475/senior-buyer/all/",
-   "location": "Yagur, Israel",
-   "department": "Operations",
-   "posted": "2026-12-18T16:21:38Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון",
-    "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
@@ -4116,17 +3979,18 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "company": "Teradyne (SiPh Haifa)",
-   "title": "Solutions Software Engineer, Teradyne Israel",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
+    "חומרה/מעבדה",
     "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -4159,10 +4023,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -4181,18 +4045,17 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
    "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "title": "Solutions Software Engineer, Teradyne Israel",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
-    "חומרה/מעבדה",
     "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -4899,26 +4762,6 @@
     "משרה בכירה",
     "דורש 8+ שנות ניסיון",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Valens|https://www.valens.com/position/embedded-sw-engineer/",
-   "company": "Valens",
-   "title": "RT Embedded SW Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
-   "url": "https://www.valens.com/position/embedded-sw-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "דורש 4+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -5738,10 +5581,51 @@
    "initial": true
   },
   {
-   "id": "Boston Scientific Yokneam|https://jobs.bostonscientific.com/job/Yokneam-Controller/1460187100/",
+   "id": "Nanomotion|Project Manager - High-End Motion Systems",
+   "company": "Nanomotion",
+   "title": "Project Manager - High-End Motion Systems",
+   "url": "https://nanomotion.com/careers/",
+   "location": "Yokneam, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטרוניקה",
+    "מכטרוניקה"
+   ],
+   "first_seen": "2026-12-20T13:37:44+00:00"
+  },
+  {
+   "id": "Qedma|12.771",
+   "company": "Qedma",
+   "title": "Senior Quantum Error Correction Researcher",
+   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-quantum-error-correction-researcher/12.771",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Research",
+   "posted": "2026-12-20T12:25:36Z",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-20T13:37:44+00:00"
+  },
+  {
+   "id": "Boston Scientific Yokneam|https://jobs.bostonscientific.com/job/Yokneam-Financial-Controller/1460187100/",
    "company": "Boston Scientific Yokneam",
-   "title": "Controller",
-   "url": "https://jobs.bostonscientific.com/job/Yokneam-Controller/1460187100/",
+   "title": "Financial Controller",
+   "url": "https://jobs.bostonscientific.com/job/Yokneam-Financial-Controller/1460187100/",
    "location": "Yokneam, Israel",
    "department": "",
    "posted": "",
@@ -5754,7 +5638,7 @@
    "tags": [
     "לייזרים רפואיים"
    ],
-   "first_seen": "2026-12-20T07:25:18+00:00"
+   "first_seen": "2026-12-20T13:37:44+00:00"
   }
  ]
 }
