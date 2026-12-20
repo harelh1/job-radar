@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:55:41+00:00",
+ "updated": "2026-12-20T07:25:18+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1489,30 +1489,6 @@
    "initial": true
   },
   {
-   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
-   "company": "Prisma Photonics",
-   "title": "Senior Data Engineer - Prisma Photonics",
-   "url": "https://www.prismaphotonics.com/job/senior-data-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 5,
-   "reasons": [
-    "אופטיקה/פוטוניקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-devops/",
    "company": "Prisma Photonics",
    "title": "Senior DevOps - Prisma Photonics",
@@ -1541,6 +1517,30 @@
    "company": "Prisma Photonics",
    "title": "Senior Full Stack Engineer - Prisma Photonics",
    "url": "https://www.prismaphotonics.com/job/senior-full-stack-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 5,
+   "reasons": [
+    "אופטיקה/פוטוניקה בכותרת",
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
+   "company": "Prisma Photonics",
+   "title": "Senior Data Engineer - Prisma Photonics",
+   "url": "https://www.prismaphotonics.com/job/senior-data-engineer/",
    "location": "Israel",
    "department": "",
    "posted": "",
@@ -4222,26 +4222,6 @@
    "initial": true
   },
   {
-   "id": "UVision|15.57A",
-   "company": "UVision",
-   "title": "C2 Software Team Lead",
-   "url": "https://uvisionuav.com/careers/co/uvision-air-ltd-emek-hefer/15.57A/c2-software-team-lead/all/",
-   "location": "Emek Hefer Industrial Park, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-08T14:10:06Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "UVision|F2.47F",
    "company": "UVision",
    "title": "Electro-Mechanical Assembler",
@@ -5756,6 +5736,25 @@
    ],
    "first_seen": "2026-12-19T23:12:23+00:00",
    "initial": true
+  },
+  {
+   "id": "Boston Scientific Yokneam|https://jobs.bostonscientific.com/job/Yokneam-Controller/1460187100/",
+   "company": "Boston Scientific Yokneam",
+   "title": "Controller",
+   "url": "https://jobs.bostonscientific.com/job/Yokneam-Controller/1460187100/",
+   "location": "Yokneam, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "לייזרים רפואיים"
+   ],
+   "first_seen": "2026-12-20T07:25:18+00:00"
   }
  ]
 }
