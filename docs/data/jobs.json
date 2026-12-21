@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:38:57+00:00",
+ "updated": "2026-12-21T13:31:27+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1173,6 +1173,27 @@
    "initial": true
   },
   {
+   "id": "Insightec|72.775",
+   "company": "Insightec",
+   "title": "Software QA Engineer",
+   "url": "https://www.comeet.com/jobs/insightec/4A.004/software-qa-engineer/72.775",
+   "location": "Tirat Carmel, Israel",
+   "department": "Technical R&D",
+   "posted": "2026-12-21T12:13:53Z",
+   "score": 9,
+   "reasons": [
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "פיזיקה"
+   ],
+   "first_seen": "2026-12-21T13:31:27+00:00"
+  },
+  {
    "id": "Wiliot|https://www.wiliot.com/positions/position-f3_67d",
    "company": "Wiliot",
    "title": "Hardware Test and Product Engineer Israel - Caesarea",
@@ -2340,27 +2361,6 @@
     "משרה בכירה",
     "דורש 4+ שנות ניסיון",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "חלל",
-    "אלקטרו-אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "ImageSat International|1B.27A",
-   "company": "ImageSat International",
-   "title": "מפעיל/ת לוויין",
-   "url": "https://www.comeet.com/jobs/isi/86.000/None/1B.27A",
-   "location": "Or Yehuda, Israel",
-   "department": "",
-   "posted": "2026-12-06T12:38:30Z",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי",
-    "משרת טכנאי/הנדסאי"
    ],
    "kind": "full",
    "tags": [
@@ -3944,31 +3944,6 @@
    "reasons": [
     "דורש 3+ שנות ניסיון",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|D8.476",
-   "company": "Pixel Sight",
-   "title": "Manufacturing Operations Manager",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/manufacturing-operations-manager/D8.476",
-   "location": "Herzliya, Israel",
-   "department": "Operations",
-   "posted": "2026-12-03T08:11:58Z",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון",
-    "דורש סיווג ביטחוני"
    ],
    "kind": "full",
    "tags": [
@@ -5960,29 +5935,6 @@
    "first_seen": "2026-12-20T20:58:33+00:00"
   },
   {
-   "id": "Medtronic Israel|R77275",
-   "company": "Medtronic Israel",
-   "title": "Senior Test Engineer",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Test-Engineer_R77275",
-   "location": "Caesarea, Haifa, Israel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "דימות"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
-  },
-  {
    "id": "Medtronic Israel|R80129-1",
    "company": "Medtronic Israel",
    "title": "Electrical Engineer.",
@@ -6060,6 +6012,109 @@
     "דימות"
    ],
    "first_seen": "2026-12-20T20:58:33+00:00"
+  },
+  {
+   "id": "Airobotics|42.778",
+   "company": "Airobotics",
+   "title": "Marcom Manager",
+   "url": "https://www.comeet.com/jobs/airobotics/AA.005/marcom-manager/42.778",
+   "location": "Petah Tikva, Israel",
+   "department": "Marketing",
+   "posted": "2026-12-21T09:57:23Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-21T13:31:27+00:00"
+  },
+  {
+   "id": "Classiq|https://www.classiq.io/positions/position-49_674",
+   "company": "Classiq",
+   "title": "Data Engineer – Scientific & Business Data Product & R&D Israel",
+   "url": "https://www.classiq.io/positions/position-49_674",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים"
+   ],
+   "first_seen": "2026-12-21T13:31:27+00:00"
+  },
+  {
+   "id": "Smart Shooter|52.779",
+   "company": "Smart Shooter",
+   "title": "מנהל/ת שירות לקוחות טכני",
+   "url": "https://www.comeet.com/jobs/smart-shooter/0B.00A/---/52.779",
+   "location": "Yagur, Israel",
+   "department": "Operations",
+   "posted": "2026-12-21T11:55:09Z",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-21T13:31:27+00:00"
+  },
+  {
+   "id": "Pixel Sight|49.470",
+   "company": "Pixel Sight",
+   "title": "Senior Software Developer - Real-Time Platform & Edge Systems",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/senior-software-developer---real-time-platform--edge-systems/49.470",
+   "location": "Herzliya, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-21T09:06:56Z",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 6+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-21T13:31:27+00:00"
+  },
+  {
+   "id": "Samsung Research Israel|R122847",
+   "company": "Samsung Research Israel",
+   "title": "Operations and Tech support Specialist",
+   "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/22-Aharon-Bert-st-Petah-Tikva-Israel/Operations-and-Tech-support-Specialist_R122847",
+   "location": "22 Aharon Bert st., Petah Tikva, Israel",
+   "department": "",
+   "posted": "Posted 8 Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "מו\"פ רב-לאומי"
+   ],
+   "first_seen": "2026-12-21T13:31:27+00:00"
   }
  ]
 }
