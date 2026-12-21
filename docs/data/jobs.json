@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:36:47+00:00",
+ "updated": "2026-12-21T21:49:20+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -200,6 +200,25 @@
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
+  },
+  {
+   "id": "Valens|https://www.valens.com/position/vi-student/",
+   "company": "Valens",
+   "title": "V&I Student Israel R&D Student",
+   "url": "https://www.valens.com/position/vi-student/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 37,
+   "reasons": [
+    "משרת סטודנט",
+    "מו\"פ/אלגוריתמים/עיבוד אותות"
+   ],
+   "kind": "student",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-21T21:49:20+00:00"
   },
   {
    "id": "Quantum Art|https://www.quantum-art.tech/positions/position-50_679",
@@ -1511,6 +1530,23 @@
     "ראייה ממוחשבת"
    ],
    "first_seen": "2026-12-20T20:58:33+00:00"
+  },
+  {
+   "id": "Quantum Art|https://www.quantum-art.tech/positions/position-92_778",
+   "company": "Quantum Art",
+   "title": "Strategic Partnerships & Business Development",
+   "url": "https://www.quantum-art.tech/positions/position-92_778",
+   "location": "Ness Ziona, Israel",
+   "department": "",
+   "posted": "",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "קוונטים",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-21T21:49:20+00:00"
   },
   {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
@@ -4797,27 +4833,6 @@
    "initial": true
   },
   {
-   "id": "Valens|https://www.valens.com/position/pmo-manager/",
-   "company": "Valens",
-   "title": "PMO Manager Valens HQ, Hod Hasharon, Israel Product, Application & Customer Success (PACS) Full Time",
-   "url": "https://www.valens.com/position/pmo-manager/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Valens|https://www.valens.com/position/senior-backend-engineer/",
    "company": "Valens",
    "title": "Senior Backend Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
@@ -6115,6 +6130,26 @@
     "מו\"פ רב-לאומי"
    ],
    "first_seen": "2026-12-21T13:31:27+00:00"
+  },
+  {
+   "id": "Valens|https://www.valens.com/position/pmo-manager-2/",
+   "company": "Valens",
+   "title": "PMO Manager Israel Product, Application and Customer Success (PACS) Employee",
+   "url": "https://www.valens.com/position/pmo-manager-2/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-21T21:49:20+00:00"
   }
  ]
 }
