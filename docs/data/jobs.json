@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:58:33+00:00",
+ "updated": "2026-12-21T00:13:20+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -5799,6 +5799,82 @@
    "first_seen": "2026-12-20T17:56:07+00:00"
   },
   {
+   "id": "GE HealthCare Israel|R4051250-1",
+   "company": "GE HealthCare Israel",
+   "title": "Program Manager",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Program-Manager_R4051250-1",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted 3 Days Ago",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-20T20:58:33+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4051084-1",
+   "company": "GE HealthCare Israel",
+   "title": "Senior AI Engineer",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Senior-AI-Engineer_R4051084-1",
+   "location": "Haifa HEALTHCARE HA IL 2",
+   "department": "",
+   "posted": "Posted 7 Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-20T20:58:33+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4051077-1",
+   "company": "GE HealthCare Israel",
+   "title": "Warehouse Associate",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Warehouse-Associate_R4051077-1",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted 7 Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-20T20:58:33+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4050750-1",
+   "company": "GE HealthCare Israel",
+   "title": "Senior AI Engineer",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Senior-AI-Engineer_R4050750-1",
+   "location": "Haifa HEALTHCARE HA IL 2",
+   "department": "",
+   "posted": "Posted 12 Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-20T20:58:33+00:00"
+  },
+  {
    "id": "Medtronic Israel|R66249-1",
    "company": "Medtronic Israel",
    "title": "Israel Country Director EA & IHS Leader",
@@ -5982,82 +6058,6 @@
    "tags": [
     "רפואי",
     "דימות"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
-  },
-  {
-   "id": "GE HealthCare Israel|R4051250-1",
-   "company": "GE HealthCare Israel",
-   "title": "Program Manager",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Program-Manager_R4051250-1",
-   "location": "Haifa",
-   "department": "",
-   "posted": "Posted 3 Days Ago",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות רפואי"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
-  },
-  {
-   "id": "GE HealthCare Israel|R4051084-1",
-   "company": "GE HealthCare Israel",
-   "title": "Senior AI Engineer",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Senior-AI-Engineer_R4051084-1",
-   "location": "Haifa HEALTHCARE HA IL 2",
-   "department": "",
-   "posted": "Posted 7 Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות רפואי"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
-  },
-  {
-   "id": "GE HealthCare Israel|R4051077-1",
-   "company": "GE HealthCare Israel",
-   "title": "Warehouse Associate",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Warehouse-Associate_R4051077-1",
-   "location": "Haifa",
-   "department": "",
-   "posted": "Posted 7 Days Ago",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות רפואי"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
-  },
-  {
-   "id": "GE HealthCare Israel|R4050750-1",
-   "company": "GE HealthCare Israel",
-   "title": "Senior AI Engineer",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Senior-AI-Engineer_R4050750-1",
-   "location": "Haifa HEALTHCARE HA IL 2",
-   "department": "",
-   "posted": "Posted 12 Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות רפואי"
    ],
    "first_seen": "2026-12-20T20:58:33+00:00"
   }
