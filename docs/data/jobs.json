@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:49:20+00:00",
+ "updated": "2026-12-22T02:55:05+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -998,10 +998,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Senior Silicon Photonics PIC Design Engineer (SiPh Test Solutions, Haifa, Israel)",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -1022,10 +1022,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Senior Silicon Photonics PIC Design Engineer (SiPh Test Solutions, Haifa, Israel)",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -1190,6 +1190,24 @@
    ],
    "first_seen": "2026-12-19T23:12:23+00:00",
    "initial": true
+  },
+  {
+   "id": "Ribbon (ECI)|REQ-2026-3077",
+   "company": "Ribbon (ECI)",
+   "title": "Global Repair Operations Specialist",
+   "url": "https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/Israel-Petah-Tikva/Global-Repair-Services---Third-Party-Management-Specialist_REQ-2026-3077",
+   "location": "Israel, Petah-Tikva",
+   "department": "",
+   "posted": "",
+   "score": 10,
+   "reasons": [
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "תקשורת אופטית"
+   ],
+   "first_seen": "2026-12-22T02:55:05+00:00"
   },
   {
    "id": "Insightec|72.775",
@@ -2698,6 +2716,29 @@
    "initial": true
   },
   {
+   "id": "Valens|https://www.valens.com/position/senior-backend-engineer/",
+   "company": "Valens",
+   "title": "Senior Backend Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
+   "url": "https://www.valens.com/position/senior-backend-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 6+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Wiliot|https://www.wiliot.com/positions/position-04_671",
    "company": "Wiliot",
    "title": "Analog Designer Israel - Caesarea",
@@ -4060,6 +4101,50 @@
    "initial": true
   },
   {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Customer Production Support Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
@@ -4094,50 +4179,6 @@
     "חומרה/מעבדה",
     "עבודת מעבדה",
     "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Customer Production Support Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -4828,29 +4869,6 @@
    "kind": "full",
    "tags": [
     "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Valens|https://www.valens.com/position/senior-backend-engineer/",
-   "company": "Valens",
-   "title": "Senior Backend Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
-   "url": "https://www.valens.com/position/senior-backend-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
