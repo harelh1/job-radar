@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:55:05+00:00",
+ "updated": "2026-12-22T09:41:13+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -695,24 +695,6 @@
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
-  },
-  {
-   "id": "UVeye|https://uveye.com/job/quality-reliability-manager/",
-   "company": "UVeye",
-   "title": "R&D Integration Engineer",
-   "url": "https://uveye.com/job/quality-reliability-manager/",
-   "location": "Tel-Aviv",
-   "department": "",
-   "posted": "",
-   "score": 25,
-   "reasons": [
-    "בדיקות/אינטגרציה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ראייה ממוחשבת"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
   },
   {
    "id": "Smart Shooter|73.677",
@@ -2824,29 +2806,6 @@
    "initial": true
   },
   {
-   "id": "Wiliot|https://www.wiliot.com/positions/position-52_451",
-   "company": "Wiliot",
-   "title": "Senior Verification Engineer Israel - Caesarea",
-   "url": "https://www.wiliot.com/positions/position-52_451",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "MATLAB",
-    "Python",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/7A.670",
    "company": "Sony Semiconductor Israel",
    "title": "System Engineer - Communications & Navigation",
@@ -4767,28 +4726,6 @@
    "initial": true
   },
   {
-   "id": "Elsight|6E.175",
-   "company": "Elsight",
-   "title": "Sales Operations Manager",
-   "url": "https://www.comeet.com/jobs/elsight/B9.006/sales-operations-manager/6E.175",
-   "location": "Ramat Gan, Israel",
-   "department": "Business Development",
-   "posted": "2026-12-13T15:06:53Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Scopio Labs|01.676",
    "company": "Scopio Labs",
    "title": "Financial Controller",
@@ -5241,25 +5178,6 @@
     "Python",
     "דורש 8+ שנות ניסיון",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
-   "initial": true
-  },
-  {
-   "id": "Weebit Nano|https://www.weebit-nano.com/job/failure-analysis-engineer/",
-   "company": "Weebit Nano",
-   "title": "Failure Analysis Engineer",
-   "url": "https://www.weebit-nano.com/job/failure-analysis-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -5923,28 +5841,6 @@
    "first_seen": "2026-12-20T20:58:33+00:00"
   },
   {
-   "id": "Medtronic Israel|R77436-1",
-   "company": "Medtronic Israel",
-   "title": "Mechanical Engineering Manager",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Mechanical-Engineering-Manager_R77436-1",
-   "location": "Caesarea, Haifa, Israel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "דימות"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
-  },
-  {
    "id": "Medtronic Israel|R80007-1",
    "company": "Medtronic Israel",
    "title": "Senior Software DevOps Engineer",
@@ -6168,6 +6064,44 @@
     "מוליכים למחצה"
    ],
    "first_seen": "2026-12-21T21:49:20+00:00"
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/bookkeeper/",
+   "company": "Weebit Nano",
+   "title": "Bookkeeper",
+   "url": "https://www.weebit-nano.com/job/bookkeeper/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-22T09:41:13+00:00"
+  },
+  {
+   "id": "Philips Israel|594674",
+   "company": "Philips Israel",
+   "title": "Product Industrialization Engineer",
+   "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Haifa/Product-Industrialization-Engineer_594674",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted 14 Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-22T09:41:13+00:00"
   }
  ]
 }
