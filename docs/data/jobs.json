@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:41:13+00:00",
+ "updated": "2026-12-22T17:15:22+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -716,26 +716,6 @@
    "tags": [
     "אלקטרו-אופטיקה",
     "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Samsung Israel|A3.E6B",
-   "company": "Samsung Israel",
-   "title": "Machine Learning Algorithm Engineer",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/machine-learning-algorithm-engineer/A3.E6B",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Multimedia Algorithm",
-   "posted": "2026-12-17T10:59:35Z",
-   "score": 22,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות",
-    "חיישני תמונה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -4682,28 +4662,6 @@
    "initial": true
   },
   {
-   "id": "Elsight|34.577",
-   "company": "Elsight",
-   "title": "Networking Senior Software Engineer",
-   "url": "https://www.comeet.com/jobs/elsight/B9.006/networking-senior-software-engineer/34.577",
-   "location": "Ramat Gan, Israel",
-   "department": "R&D",
-   "posted": "2026-12-17T09:58:35Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Elsight|F6.57C",
    "company": "Elsight",
    "title": "Program Manager",
@@ -6102,6 +6060,24 @@
     "דימות רפואי"
    ],
    "first_seen": "2026-12-22T09:41:13+00:00"
+  },
+  {
+   "id": "flo Optics|F5.774",
+   "company": "flo Optics",
+   "title": "מחסנאי/ת",
+   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/None/F5.774",
+   "location": "Petah Tikva, Israel",
+   "department": "Supply Chain",
+   "posted": "2026-12-22T13:26:19Z",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה"
+   ],
+   "first_seen": "2026-12-22T17:15:22+00:00"
   }
  ]
 }
