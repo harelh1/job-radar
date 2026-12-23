@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:00:24+00:00",
+ "updated": "2026-12-23T02:01:13+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -4040,28 +4040,6 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Customer Production Support Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
@@ -4084,18 +4062,17 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
    "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "title": "Solutions Software Engineer, Teradyne Israel",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
-    "חומרה/מעבדה",
     "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -4128,17 +4105,40 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "company": "Teradyne (SiPh Haifa)",
-   "title": "Solutions Software Engineer, Teradyne Israel",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
+    "חומרה/מעבדה",
     "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Customer Production Support Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
