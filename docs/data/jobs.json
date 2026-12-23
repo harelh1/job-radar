@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:36:48+00:00",
+ "updated": "2026-12-23T15:59:37+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -200,25 +200,6 @@
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
-  },
-  {
-   "id": "Valens|https://www.valens.com/position/vi-student/",
-   "company": "Valens",
-   "title": "V&I Student Israel R&D Student",
-   "url": "https://www.valens.com/position/vi-student/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 37,
-   "reasons": [
-    "משרת סטודנט",
-    "מו\"פ/אלגוריתמים/עיבוד אותות"
-   ],
-   "kind": "student",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-21T21:49:20+00:00"
   },
   {
    "id": "Quantum Art|https://www.quantum-art.tech/positions/position-50_679",
@@ -979,10 +960,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Senior Silicon Photonics PIC Design Engineer (SiPh Test Solutions, Haifa, Israel)",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -1003,10 +984,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Senior Silicon Photonics PIC Design Engineer (SiPh Test Solutions, Haifa, Israel)",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -2729,29 +2710,6 @@
    "initial": true
   },
   {
-   "id": "Valens|https://www.valens.com/position/senior-backend-engineer/",
-   "company": "Valens",
-   "title": "Senior Backend Engineer Valens HQ, Hod Hasharon, Israel R&D Full Time",
-   "url": "https://www.valens.com/position/senior-backend-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Wiliot|https://www.wiliot.com/positions/position-04_671",
    "company": "Wiliot",
    "title": "Analog Designer Israel - Caesarea",
@@ -3163,26 +3121,6 @@
    "kind": "full",
    "tags": [
     "קוונטים"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|66.574",
-   "company": "Insightec",
-   "title": "Software QA Engineer",
-   "url": "https://insightec.com/careers/co/israel-kiryat-ono/66.574/automation-sw-qa-engineer/all/",
-   "location": "Kiryat Ono, Israel",
-   "department": "Technical R&D",
-   "posted": "2026-12-19T19:46:52Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -4091,49 +4029,6 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Solutions Software Engineer, Teradyne Israel",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
@@ -4146,6 +4041,28 @@
     "חומרה/מעבדה",
     "עבודת מעבדה",
     "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -4190,6 +4107,27 @@
     "Python",
     "עבודת מעבדה",
     "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Solutions Software Engineer, Teradyne Israel",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -4468,28 +4406,6 @@
    "initial": true
   },
   {
-   "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-c2_67d",
-   "company": "ForSight Robotics",
-   "title": "Senior Talent Acquisition Israel, Caesarea Full time",
-   "url": "https://www.forsightrobotics.com/positions/position-c2_67d",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "ForSight Robotics|https://www.forsightrobotics.com/positions/position-c7_574",
    "company": "ForSight Robotics",
    "title": "Embedded Team Leader Israel, Caesarea Full time",
@@ -4614,30 +4530,6 @@
     "Python",
     "עבודת מעבדה",
     "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Qedma|EC.078",
-   "company": "Qedma",
-   "title": "Senior Software Engineer - Algorithms",
-   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-software-engineer---algorithms/EC.078",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-16T12:05:25Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -5952,25 +5844,6 @@
    "first_seen": "2026-12-20T20:58:33+00:00"
   },
   {
-   "id": "Airobotics|42.778",
-   "company": "Airobotics",
-   "title": "Marcom Manager",
-   "url": "https://www.comeet.com/jobs/airobotics/AA.005/marcom-manager/42.778",
-   "location": "Petah Tikva, Israel",
-   "department": "Marketing",
-   "posted": "2026-12-21T09:57:23Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רחפנים"
-   ],
-   "first_seen": "2026-12-21T13:31:27+00:00"
-  },
-  {
    "id": "Classiq|https://www.classiq.io/positions/position-49_674",
    "company": "Classiq",
    "title": "Data Engineer – Scientific & Business Data Product & R&D Israel",
@@ -6171,6 +6044,86 @@
     "סטארט-אפ"
    ],
    "first_seen": "2026-12-23T08:36:48+00:00"
+  },
+  {
+   "id": "Airobotics|1D.B6E",
+   "company": "Airobotics",
+   "title": "Controller",
+   "url": "https://www.airoboticsdrones.com/careers/co/petah-tikva/1D.B6E/controller/all/",
+   "location": "Petah Tikva, Israel",
+   "department": "Finance",
+   "posted": "2026-12-23T10:24:17Z",
+   "score": 1,
+   "reasons": [
+    "דורש 4+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-23T15:59:37+00:00"
+  },
+  {
+   "id": "Valens|https://www.valens.com/position/senior-physical-design-engineer/",
+   "company": "Valens",
+   "title": "Senior Physical Design Engineer Israel R&D Employee",
+   "url": "https://www.valens.com/position/senior-physical-design-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "פיזיקה",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-23T15:59:37+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4047191",
+   "company": "GE HealthCare Israel",
+   "title": "Lead Clinical Applications Engineer",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Lead-Clinical-Applications-Engineer_R4047191",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-23T15:59:37+00:00"
+  },
+  {
+   "id": "Qedma|E5.772",
+   "company": "Qedma",
+   "title": "Bookkeeper & Payroll Specialist",
+   "url": "https://www.comeet.com/jobs/qedma/7A.006/bookkeeper--payroll-specialist/E5.772",
+   "location": "Tel Aviv-Yafo, Israel",
+   "department": "Finance",
+   "posted": "2026-12-23T11:39:04Z",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-23T15:59:37+00:00"
   }
  ]
 }
