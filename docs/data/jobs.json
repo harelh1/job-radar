@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:59:37+00:00",
+ "updated": "2026-12-23T21:07:58+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -6065,27 +6065,6 @@
    "first_seen": "2026-12-23T15:59:37+00:00"
   },
   {
-   "id": "Valens|https://www.valens.com/position/senior-physical-design-engineer/",
-   "company": "Valens",
-   "title": "Senior Physical Design Engineer Israel R&D Employee",
-   "url": "https://www.valens.com/position/senior-physical-design-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "פיזיקה",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-23T15:59:37+00:00"
-  },
-  {
    "id": "GE HealthCare Israel|R4047191",
    "company": "GE HealthCare Israel",
    "title": "Lead Clinical Applications Engineer",
@@ -6122,6 +6101,27 @@
    "tags": [
     "קוונטים",
     "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-23T15:59:37+00:00"
+  },
+  {
+   "id": "Valens|https://www.valens.com/position/senior-physical-design-engineer/",
+   "company": "Valens",
+   "title": "Senior Physical Design Engineer Israel R&D Employee",
+   "url": "https://www.valens.com/position/senior-physical-design-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "פיזיקה",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
    ],
    "first_seen": "2026-12-23T15:59:37+00:00"
   }
