@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:01:13+00:00",
+ "updated": "2026-12-23T08:36:48+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -782,6 +782,25 @@
    "initial": true
   },
   {
+   "id": "GE HealthCare Israel|R4049839-1",
+   "company": "GE HealthCare Israel",
+   "title": "Service Systems Engineer – Molecular Imaging",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Lead-Service-Integrator--LSI-_R4049839-1",
+   "location": "Haifa HEALTHCARE HA IL 2",
+   "department": "",
+   "posted": "Posted Yesterday",
+   "score": 20,
+   "reasons": [
+    "דימות/גלאים/מצלמות",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-23T08:36:48+00:00"
+  },
+  {
    "id": "Quantum Art|https://www.quantum-art.tech/positions/position-c9_e61",
    "company": "Quantum Art",
    "title": "Quantum Applications Researcher",
@@ -1172,6 +1191,22 @@
    "first_seen": "2026-12-22T02:55:05+00:00"
   },
   {
+   "id": "GE HealthCare Israel|R4046558-1",
+   "company": "GE HealthCare Israel",
+   "title": "Advanced Manufacturing Engineer",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Advanced-Manufacturing-Engineer_R4046558-1",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted 21 Days Ago",
+   "score": 10,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-23T08:36:48+00:00"
+  },
+  {
    "id": "Insightec|72.775",
    "company": "Insightec",
    "title": "Software QA Engineer",
@@ -1527,6 +1562,22 @@
     "סטארט-אפ"
    ],
    "first_seen": "2026-12-21T21:49:20+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4050009-1",
+   "company": "GE HealthCare Israel",
+   "title": "Documentation Engineer",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Documentation-Engineer_R4050009-1",
+   "location": "Haifa HEALTHCARE HA IL 2",
+   "department": "",
+   "posted": "Posted 27 Days Ago",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-23T08:36:48+00:00"
   },
   {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
@@ -3117,6 +3168,26 @@
    "initial": true
   },
   {
+   "id": "Insightec|66.574",
+   "company": "Insightec",
+   "title": "Software QA Engineer",
+   "url": "https://insightec.com/careers/co/israel-kiryat-ono/66.574/automation-sw-qa-engineer/all/",
+   "location": "Kiryat Ono, Israel",
+   "department": "Technical R&D",
+   "posted": "2026-12-19T19:46:52Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "פיזיקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Insightec|D2.47B",
    "company": "Insightec",
    "title": "Electronics Engineer",
@@ -3215,26 +3286,6 @@
     "משרה בכירה",
     "דורש 5+ שנות ניסיון",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Insightec|66.574",
-   "company": "Insightec",
-   "title": "Software QA Engineer",
-   "url": "https://insightec.com/careers/co/israel-kiryat-ono/66.574/automation-sw-qa-engineer/all/",
-   "location": "Kiryat Ono, Israel",
-   "department": "Technical R&D",
-   "posted": "2026-12-19T19:46:52Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה"
    ],
    "kind": "full",
    "tags": [
@@ -6078,6 +6129,48 @@
     "אופטיקה"
    ],
    "first_seen": "2026-12-22T17:15:22+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4050392-1",
+   "company": "GE HealthCare Israel",
+   "title": "Project Manager",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Project-Manager_R4050392-1",
+   "location": "Haifa HEALTHCARE HA IL 2",
+   "department": "",
+   "posted": "Posted 15 Days Ago",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-23T08:36:48+00:00"
+  },
+  {
+   "id": "Pixel Sight|79.473",
+   "company": "Pixel Sight",
+   "title": "Account Director- Defense & Security",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/account-director--defense--security/79.473",
+   "location": "Herzliya, Israel",
+   "department": "",
+   "posted": "2026-12-23T06:50:47Z",
+   "score": 1,
+   "reasons": [
+    "רקע אלקטרו-אופטי",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-23T08:36:48+00:00"
   }
  ]
 }
