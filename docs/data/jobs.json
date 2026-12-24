@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:24:02+00:00",
+ "updated": "2026-12-24T07:33:46+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -5722,26 +5722,6 @@
    "first_seen": "2026-12-20T20:58:33+00:00"
   },
   {
-   "id": "Medtronic Israel|R76497-1",
-   "company": "Medtronic Israel",
-   "title": "Senior Mechanical Design Engineer",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Senior-Mechanical-Design-Engineer_R76497-1",
-   "location": "Caesarea, Haifa, Israel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי",
-    "דימות"
-   ],
-   "first_seen": "2026-12-20T20:58:33+00:00"
-  },
-  {
    "id": "Medtronic Israel|R80007-1",
    "company": "Medtronic Israel",
    "title": "Senior Software DevOps Engineer",
@@ -6124,6 +6104,28 @@
     "מוליכים למחצה"
    ],
    "first_seen": "2026-12-23T15:59:37+00:00"
+  },
+  {
+   "id": "Medtronic Israel|R82682-1",
+   "company": "Medtronic Israel",
+   "title": "Senior Algorithm Engineer - Computer Vision & AI",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Herzliya-Tel-Aviv-Israel/Senior-Algorithm-Engineer---Computer-Vision---AI_R82682-1",
+   "location": "Herzliya, Tel Aviv, Israel",
+   "department": "",
+   "posted": "Posted 27 Days Ago",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "דימות"
+   ],
+   "first_seen": "2026-12-24T07:33:46+00:00"
   }
  ]
 }
