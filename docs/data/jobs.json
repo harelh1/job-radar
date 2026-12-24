@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:33:46+00:00",
+ "updated": "2026-12-24T15:04:21+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -491,6 +491,26 @@
    "initial": true
   },
   {
+   "id": "Smart Shooter|77.770",
+   "company": "Smart Shooter",
+   "title": "עובד/ת ייצור – הדבקות אופטיות",
+   "url": "https://www.comeet.com/jobs/smart-shooter/0B.00A/----/77.770",
+   "location": "Yagur, Israel",
+   "department": "Operations",
+   "posted": "2026-12-24T13:17:19Z",
+   "score": 28,
+   "reasons": [
+    "אופטיקה/פוטוניקה בכותרת",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-24T15:04:21+00:00"
+  },
+  {
    "id": "Classiq|https://www.classiq.io/positions/position-75_d66",
    "company": "Classiq",
    "title": "Quantum Error Correction Researcher Product & R&D Israel",
@@ -960,10 +980,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Senior Silicon Photonics PIC Design Engineer (SiPh Test Solutions, Haifa, Israel)",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -984,10 +1004,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Senior Silicon Photonics PIC Design Engineer (SiPh Test Solutions, Haifa, Israel)",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434408800/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Senior-Silicon-Photonics-PIC-Design-Engineer-%28SiPh-Test-Solutions%2C-Haifa%2C-Israel%29/1434417700/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -1869,26 +1889,6 @@
    "company": "Quantum Art",
    "title": "Software Architect",
    "url": "https://www.quantum-art.tech/positions/position-9e_47e",
-   "location": "Ness Ziona, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Quantum Art|https://www.quantum-art.tech/positions/position-0f_47c",
-   "company": "Quantum Art",
-   "title": "Senior Software Engineer – Quantum Software Infrastructure",
-   "url": "https://www.quantum-art.tech/positions/position-0f_47c",
    "location": "Ness Ziona, Israel",
    "department": "",
    "posted": "",
@@ -3555,27 +3555,6 @@
    "initial": true
   },
   {
-   "id": "Nanomotion|Mechanical Engineering Student",
-   "company": "Nanomotion",
-   "title": "Mechanical Engineering Student",
-   "url": "https://nanomotion.com/careers/",
-   "location": "Yokneam, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרת סטודנט",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "student",
-   "tags": [
-    "אופטרוניקה",
-    "מכטרוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Nanomotion|R&D Director",
    "company": "Nanomotion",
    "title": "R&D Director",
@@ -3668,27 +3647,6 @@
    "score": 1,
    "reasons": [
     "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|F4.470",
-   "company": "Smart Shooter",
-   "title": "מהנדס/ת ייצור אלקטרוניקה",
-   "url": "https://www.smart-shooter.com/careers/co/israel/F4.470/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%90%d7%9c%d7%a7%d7%98%d7%a8%d7%95%d7%a0%d7%99%d7%a7%d7%94/all/",
-   "location": "Yagur, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-18T16:20:28Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -4517,29 +4475,6 @@
    "initial": true
   },
   {
-   "id": "Qedma|70.576",
-   "company": "Qedma",
-   "title": "Senior Quantum Researcher (Optimization)",
-   "url": "https://www.comeet.com/jobs/qedma/7A.006/senior-quantum-researcher-optimization/70.576",
-   "location": "Tel Aviv-Yafo, Israel",
-   "department": "Research",
-   "posted": "2026-12-16T12:04:16Z",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Elsight|27.673",
    "company": "Elsight",
    "title": "Algorithms & Data Lead",
@@ -4763,27 +4698,6 @@
     "מו\"פ/אלגוריתמים/עיבוד אותות",
     "עבודת מעבדה",
     "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "flo Optics|A3.577",
-   "company": "flo Optics",
-   "title": "Software Engineer",
-   "url": "https://www.comeet.com/jobs/flo_optics/EA.00E/software-engineer/A3.577",
-   "location": "Petah Tikva, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-01T08:33:26Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
     "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
@@ -5153,49 +5067,6 @@
    "initial": true
   },
   {
-   "id": "NextVision|Account manager and Sales Representative",
-   "company": "NextVision",
-   "title": "Account manager and Sales Representative",
-   "url": "https://nextvision-sys.com/careers/",
-   "location": "Ra'anana, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
-   "initial": true
-  },
-  {
-   "id": "NextVision|Technical Marketing & Industry Relations Coordinator",
-   "company": "NextVision",
-   "title": "Technical Marketing & Industry Relations Coordinator",
-   "url": "https://nextvision-sys.com/careers/",
-   "location": "Ra'anana, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
-   "initial": true
-  },
-  {
    "id": "NextVision|Configuration Control Manager",
    "company": "NextVision",
    "title": "Configuration Control Manager",
@@ -5229,29 +5100,6 @@
     "עבודת מעבדה",
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
-   "initial": true
-  },
-  {
-   "id": "NextVision|Pre/Post Sale Technical Support Specialist",
-   "company": "NextVision",
-   "title": "Pre/Post Sale Technical Support Specialist",
-   "url": "https://nextvision-sys.com/careers/",
-   "location": "Ra'anana, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון",
-    "תחום פחות רלוונטי"
    ],
    "kind": "full",
    "tags": [
