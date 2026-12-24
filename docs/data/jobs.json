@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:04:21+00:00",
+ "updated": "2026-12-24T20:34:55+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -200,6 +200,27 @@
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
+  },
+  {
+   "id": "GE HealthCare Israel|R4049440",
+   "company": "GE HealthCare Israel",
+   "title": "Algorithm Verification Engineer",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Algorithm-Verification-Engineer_R4049440",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted 29 Days Ago",
+   "score": 37,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "MATLAB",
+    "Python",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-24T20:34:55+00:00"
   },
   {
    "id": "Quantum Art|https://www.quantum-art.tech/positions/position-50_679",
@@ -1565,22 +1586,6 @@
    "first_seen": "2026-12-21T21:49:20+00:00"
   },
   {
-   "id": "GE HealthCare Israel|R4050009-1",
-   "company": "GE HealthCare Israel",
-   "title": "Documentation Engineer",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Documentation-Engineer_R4050009-1",
-   "location": "Haifa HEALTHCARE HA IL 2",
-   "department": "",
-   "posted": "Posted 27 Days Ago",
-   "score": 6,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "דימות רפואי"
-   ],
-   "first_seen": "2026-12-23T08:36:48+00:00"
-  },
-  {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
    "company": "Prisma Photonics",
    "title": "Senior Data Engineer - Prisma Photonics",
@@ -1714,6 +1719,25 @@
     "דימות רפואי"
    ],
    "first_seen": "2026-12-20T20:58:33+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4051440-1",
+   "company": "GE HealthCare Israel",
+   "title": "AI Scientist",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/AI-Scientist_R4051440-1",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 4,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-24T20:34:55+00:00"
   },
   {
    "id": "BIRD Aerosystems|A5.863",
@@ -2927,6 +2951,88 @@
    "initial": true
   },
   {
+   "id": "Smart Shooter|B3.57E",
+   "company": "Smart Shooter",
+   "title": "Board Design Engineer",
+   "url": "https://www.smart-shooter.com/careers/co/israel/B3.57E/board-design-engineer/all/",
+   "location": "Yagur, Israel",
+   "department": "R&D",
+   "posted": "2026-11-23T14:03:11Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|33.47D",
+   "company": "Smart Shooter",
+   "title": "יוצר/ת תוכן דיגיטלי וסושיאל - פרילנסר/ית",
+   "url": "https://www.smart-shooter.com/careers/co/israel/33.47D/%D7%99%D7%95%D7%A6%D7%A8-%D7%AA-%D7%AA%D7%95%D7%9B%D7%9F-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99-%D7%95%D7%A1%D7%95%D7%A9%D7%99%D7%90%D7%9C-%D7%A4%D7%A8%D7%99%D7%9C%D7%A0%D7%A1%D7%A8-%D7%99%D7%AA/all/",
+   "location": "Yagur, Israel",
+   "department": "Marketing",
+   "posted": "2026-12-16T13:05:00Z",
+   "score": 1,
+   "reasons": [
+    "דורש 4+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|23.67D",
+   "company": "Smart Shooter",
+   "title": "מהנדס/ת ייצור בכיר/ה",
+   "url": "https://www.smart-shooter.com/careers/co/israel/23.67D/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%91%d7%9b%d7%99%d7%a8-%d7%94/all/",
+   "location": "Yagur, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-07T14:33:29Z",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Smart Shooter|B6.476",
+   "company": "Smart Shooter",
+   "title": "מהנדס/ת ייצור מכונות",
+   "url": "https://www.smart-shooter.com/careers/co/israel/B6.476/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%9e%d7%9b%d7%95%d7%a0%d7%95%d7%aa/all/",
+   "location": "Yagur, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-18T20:06:04Z",
+   "score": 1,
+   "reasons": [
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Classiq|https://www.classiq.io/positions/position-72_275",
    "company": "Classiq",
    "title": "Regional Sales Director, CEE GTM Warsaw",
@@ -3611,88 +3717,6 @@
    "tags": [
     "אופטרוניקה",
     "מכטרוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|B3.57E",
-   "company": "Smart Shooter",
-   "title": "Board Design Engineer",
-   "url": "https://www.smart-shooter.com/careers/co/israel/B3.57E/board-design-engineer/all/",
-   "location": "Yagur, Israel",
-   "department": "R&D",
-   "posted": "2026-11-23T14:03:11Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|33.47D",
-   "company": "Smart Shooter",
-   "title": "יוצר/ת תוכן דיגיטלי וסושיאל - פרילנסר/ית",
-   "url": "https://www.smart-shooter.com/careers/co/israel/33.47D/%D7%99%D7%95%D7%A6%D7%A8-%D7%AA-%D7%AA%D7%95%D7%9B%D7%9F-%D7%93%D7%99%D7%92%D7%99%D7%98%D7%9C%D7%99-%D7%95%D7%A1%D7%95%D7%A9%D7%99%D7%90%D7%9C-%D7%A4%D7%A8%D7%99%D7%9C%D7%A0%D7%A1%D7%A8-%D7%99%D7%AA/all/",
-   "location": "Yagur, Israel",
-   "department": "Marketing",
-   "posted": "2026-12-16T13:05:00Z",
-   "score": 1,
-   "reasons": [
-    "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|23.67D",
-   "company": "Smart Shooter",
-   "title": "מהנדס/ת ייצור בכיר/ה",
-   "url": "https://www.smart-shooter.com/careers/co/israel/23.67D/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%91%d7%9b%d7%99%d7%a8-%d7%94/all/",
-   "location": "Yagur, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-07T14:33:29Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Smart Shooter|B6.476",
-   "company": "Smart Shooter",
-   "title": "מהנדס/ת ייצור מכונות",
-   "url": "https://www.smart-shooter.com/careers/co/israel/B6.476/%d7%9e%d7%94%d7%a0%d7%93%d7%a1-%d7%aa-%d7%99%d7%99%d7%a6%d7%95%d7%a8-%d7%9e%d7%9b%d7%95%d7%a0%d7%95%d7%aa/all/",
-   "location": "Yagur, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-18T20:06:04Z",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -5672,27 +5696,6 @@
    "first_seen": "2026-12-20T20:58:33+00:00"
   },
   {
-   "id": "Classiq|https://www.classiq.io/positions/position-49_674",
-   "company": "Classiq",
-   "title": "Data Engineer – Scientific & Business Data Product & R&D Israel",
-   "url": "https://www.classiq.io/positions/position-49_674",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "Python",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים"
-   ],
-   "first_seen": "2026-12-21T13:31:27+00:00"
-  },
-  {
    "id": "Smart Shooter|52.779",
    "company": "Smart Shooter",
    "title": "מנהל/ת שירות לקוחות טכני",
@@ -5710,6 +5713,27 @@
    "tags": [
     "אלקטרו-אופטיקה",
     "ביטחוני"
+   ],
+   "first_seen": "2026-12-21T13:31:27+00:00"
+  },
+  {
+   "id": "Classiq|https://www.classiq.io/positions/position-49_674",
+   "company": "Classiq",
+   "title": "Data Engineer – Scientific & Business Data Product & R&D Israel",
+   "url": "https://www.classiq.io/positions/position-49_674",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים"
    ],
    "first_seen": "2026-12-21T13:31:27+00:00"
   },
@@ -5974,6 +5998,63 @@
     "דימות"
    ],
    "first_seen": "2026-12-24T07:33:46+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4049962-1",
+   "company": "GE HealthCare Israel",
+   "title": "Lead Service Integrator",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Lead-Service-Integrator_R4049962-1",
+   "location": "Haifa HEALTHCARE HA IL 2, Jacksonville",
+   "department": "",
+   "posted": "Posted 28 Days Ago",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-24T20:34:55+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4047305-1",
+   "company": "GE HealthCare Israel",
+   "title": "Senior Mechanical Designer",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Senior-Mechanical-Designer_R4047305-1",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted 29 Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 8+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-24T20:34:55+00:00"
+  },
+  {
+   "id": "GE HealthCare Israel|R4049837-1",
+   "company": "GE HealthCare Israel",
+   "title": "Quality - Design Controls Manager",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Quality---Design-Controls-Manager_R4049837-1",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted 30 Days Ago",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-24T20:34:55+00:00"
   }
  ]
 }
