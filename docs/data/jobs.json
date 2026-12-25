@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:30:21+00:00",
+ "updated": "2026-12-25T20:03:04+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1600,6 +1600,22 @@
     "רפואי"
    ],
    "first_seen": "2026-12-25T00:39:41+00:00"
+  },
+  {
+   "id": "UVeye|https://uveye.com/job/talent-acquisition-partner/",
+   "company": "UVeye",
+   "title": "System Integrator – Operations",
+   "url": "https://uveye.com/job/talent-acquisition-partner/",
+   "location": "Tel-Aviv",
+   "department": "",
+   "posted": "",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ראייה ממוחשבת"
+   ],
+   "first_seen": "2026-12-25T20:03:04+00:00"
   },
   {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
@@ -3351,26 +3367,6 @@
    "tags": [
     "רפואי",
     "פיזיקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "UVeye|https://uveye.com/job/system-engineer/",
-   "company": "UVeye",
-   "title": "System Engineering Manager",
-   "url": "https://uveye.com/job/system-engineer/",
-   "location": "Tel-Aviv",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "הנדסת מערכות",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "ראייה ממוחשבת"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -6127,6 +6123,97 @@
     "רפואי"
    ],
    "first_seen": "2026-12-25T00:39:41+00:00"
+  },
+  {
+   "id": "UVeye|https://uveye.com/job/system-integrator-operations/",
+   "company": "UVeye",
+   "title": "System Engineering Manager",
+   "url": "https://uveye.com/job/system-integrator-operations/",
+   "location": "Tel-Aviv",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "הנדסת מערכות",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ראייה ממוחשבת"
+   ],
+   "first_seen": "2026-12-25T20:03:04+00:00"
+  },
+  {
+   "id": "UVeye|https://uveye.com/job/mechanical-engineer/",
+   "company": "UVeye",
+   "title": "Mechanical Engineer",
+   "url": "https://uveye.com/job/mechanical-engineer/",
+   "location": "Tel-Aviv",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "ראייה ממוחשבת"
+   ],
+   "first_seen": "2026-12-25T20:03:04+00:00"
+  },
+  {
+   "id": "UVeye|https://uveye.com/job/engineering-director/",
+   "company": "UVeye",
+   "title": "Engineering Director",
+   "url": "https://uveye.com/job/engineering-director/",
+   "location": "Tel-Aviv",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ראייה ממוחשבת"
+   ],
+   "first_seen": "2026-12-25T20:03:04+00:00"
+  },
+  {
+   "id": "J&J Biosense Webster|R-111945",
+   "company": "J&J Biosense Webster",
+   "title": "Sales representative",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Ramat-Gan-Tel-Aviv-District-Israel/Sales-representative_R-111945",
+   "location": "Ramat Gan, Tel Aviv District, Israel, Caesarea, Haifa District, Israel, Kibbutz Shefayim, Center District, Israel, Yokneam, Israel, Kiryat-Ono, Tel Aviv District, Israel, Kfar Saba, Center District, Israel, Nes-Ziona, Center District, Israel, Yokneam, Haifa District, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי"
+   ],
+   "first_seen": "2026-12-25T20:03:04+00:00"
+  },
+  {
+   "id": "J&J Biosense Webster|R-108324-5",
+   "company": "J&J Biosense Webster",
+   "title": "Digital Board design and FPGA",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Yokneam-Haifa-District-Israel/Digital-Board-design-and-FPGA_R-108324-5",
+   "location": "Yokneam, Haifa District, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי"
+   ],
+   "first_seen": "2026-12-25T20:03:04+00:00"
   }
  ]
 }
