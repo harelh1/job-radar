@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T03:27:39+00:00",
+ "updated": "2026-12-26T10:29:01+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -3406,6 +3406,25 @@
    "initial": true
   },
   {
+   "id": "UVeye|https://uveye.com/job/system-engineer/",
+   "company": "UVeye",
+   "title": "System Engineering Manager",
+   "url": "https://uveye.com/job/system-engineer/",
+   "location": "Tel-Aviv",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "הנדסת מערכות",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ראייה ממוחשבת"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00"
+  },
+  {
    "id": "UVeye|https://uveye.com/job/hr-generalist/",
    "company": "UVeye",
    "title": "Mechanical Engineer",
@@ -4057,6 +4076,49 @@
    "initial": true
   },
   {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Solutions Software Engineer, Teradyne Israel",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Customer Production Support Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
@@ -4111,49 +4173,6 @@
    "score": 1,
    "reasons": [
     "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Solutions Software Engineer, Teradyne Israel",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Customer Production Support Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
     "עבודת מעבדה",
     "דורש 3+ שנות ניסיון"
    ],
