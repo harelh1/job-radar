@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:36:16+00:00",
+ "updated": "2026-12-26T20:24:17+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -6421,6 +6421,30 @@
     "דימות"
    ],
    "first_seen": "2026-12-26T03:27:39+00:00"
+  },
+  {
+   "id": "Pixel Sight|D1.775",
+   "company": "Pixel Sight",
+   "title": "Senior System Test / QA Engineer",
+   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/senior-system-test--qa-engineer/D1.775",
+   "location": "Herzliya, Israel",
+   "department": "Engineering",
+   "posted": "2026-12-26T20:10:38Z",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "רקע אלקטרו-אופטי",
+    "Python",
+    "עבודת מעבדה",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-26T20:24:17+00:00"
   }
  ]
 }
