@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:52:15+00:00",
+ "updated": "2026-12-26T03:27:39+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -4057,53 +4057,10 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Solutions Software Engineer, Teradyne Israel",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Customer Production Support Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
@@ -4144,16 +4101,59 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101700/",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "location": "Haifa, Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
     "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Solutions Software Engineer, Teradyne Israel",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Customer Production Support Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
     "עבודת מעבדה",
     "דורש 3+ שנות ניסיון"
    ],
@@ -6325,6 +6325,83 @@
     "דימות"
    ],
    "first_seen": "2026-12-25T23:52:15+00:00"
+  },
+  {
+   "id": "Ribbon (ECI)|REQ-2026-3018",
+   "company": "Ribbon (ECI)",
+   "title": "Global Commercial Services Associate",
+   "url": "https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/Israel-Petah-Tikva/Global-Commercial-Services-Specialist_REQ-2026-3018",
+   "location": "Israel, Petah-Tikva",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "תקשורת אופטית"
+   ],
+   "first_seen": "2026-12-26T03:27:39+00:00"
+  },
+  {
+   "id": "Medtronic Israel|R84053-2",
+   "company": "Medtronic Israel",
+   "title": "Calibration Technician and Quality Control Inspector",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Jerusalem-Jerusalem-Israel/Calibration-Technician-and-Quality-Control-Inspector_R84053-2",
+   "location": "Jerusalem, Jerusalem, Israel",
+   "department": "",
+   "posted": "Posted 2 Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "דימות"
+   ],
+   "first_seen": "2026-12-26T03:27:39+00:00"
+  },
+  {
+   "id": "Medtronic Israel|R78537-1",
+   "company": "Medtronic Israel",
+   "title": "Senior Manufacturing Quality Engineer - temporary position (1-year contract)",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Yoqneam-Illit-North-Israel/Senior-Manufacturing-Quality-Engineer---temporary-position--6-month-contract-_R78537-1",
+   "location": "Yoqneam Illit, North, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "דימות"
+   ],
+   "first_seen": "2026-12-26T03:27:39+00:00"
+  },
+  {
+   "id": "Medtronic Israel|R84081-1",
+   "company": "Medtronic Israel",
+   "title": "Warehouse Operator",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Yoqneam-Illit-North-Israel/Warehouse-Operator_R84081-1",
+   "location": "Yoqneam Illit, North, Israel",
+   "department": "",
+   "posted": "Posted 3 Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי",
+    "דימות"
+   ],
+   "first_seen": "2026-12-26T03:27:39+00:00"
   }
  ]
 }
