@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:47:58+00:00",
+ "updated": "2026-12-27T16:38:30+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -2118,26 +2118,6 @@
    "initial": true
   },
   {
-   "id": "BIRD Aerosystems|F7.679",
-   "company": "BIRD Aerosystems",
-   "title": "Component Engineer",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/component-engineer/F7.679",
-   "location": "Herzliya, Israel",
-   "department": "R&D",
-   "posted": "2026-12-13T14:04:29Z",
-   "score": 1,
-   "reasons": [
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "BIRD Aerosystems|C0.F51",
    "company": "BIRD Aerosystems",
    "title": "Project Manager for Products",
@@ -2729,29 +2709,6 @@
     "עבודת מעבדה",
     "משרה בכירה",
     "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רחפנים"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Airobotics|D5.27F",
-   "company": "Airobotics",
-   "title": "System Validation Manager",
-   "url": "https://www.airoboticsdrones.com/careers/co/petah-tikva/D5.27F/system-validation-manager/all/",
-   "location": "Petah Tikva, Israel",
-   "department": "R&D",
-   "posted": "2026-12-17T08:16:59Z",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
    ],
    "kind": "full",
    "tags": [
@@ -6445,6 +6402,28 @@
     "ביטחוני"
    ],
    "first_seen": "2026-12-27T09:40:41+00:00"
+  },
+  {
+   "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/1F.573",
+   "company": "Sony Semiconductor Israel",
+   "title": "Senior Algorithm Engineer: Wireless Communications & Navigation",
+   "url": "https://www.altairsemi.com/careers/1F.573",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "חיישני תמונה",
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-27T16:38:30+00:00"
   }
  ]
 }
