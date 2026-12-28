@@ -2325,7 +2325,8 @@
    "53.470": "2026-12-19T19:47:55+00:00",
    "43.47C": "2026-12-19T19:47:55+00:00",
    "13.470": "2026-12-19T19:47:55+00:00",
-   "C1.679": "2026-12-19T19:47:55+00:00"
+   "C1.679": "2026-12-19T19:47:55+00:00",
+   "78.77F": "2026-12-28T18:02:16+00:00"
   },
   "Airobotics": {
    "0A.67D": "2026-12-19T19:47:55+00:00",
@@ -2347,7 +2348,9 @@
    "59.867": "2026-12-19T19:47:55+00:00",
    "73.A65": "2026-12-20T17:56:07+00:00",
    "42.778": "2026-12-21T13:31:27+00:00",
-   "1D.B6E": "2026-12-23T15:59:37+00:00"
+   "1D.B6E": "2026-12-23T15:59:37+00:00",
+   "28.77D": "2026-12-28T18:02:16+00:00",
+   "68.471": "2026-12-28T18:02:16+00:00"
   },
   "Elsight": {
    "27.673": "2026-12-19T19:47:55+00:00",
@@ -2434,7 +2437,8 @@
    "https://www.classiq.io/positions/position-7a_379": "2026-12-19T19:47:55+00:00",
    "https://www.classiq.io/positions/position-01_478": "2026-12-19T19:47:55+00:00",
    "https://www.classiq.io/positions/position-a0_571": "2026-12-19T19:47:55+00:00",
-   "https://www.classiq.io/positions/position-49_674": "2026-12-21T13:31:27+00:00"
+   "https://www.classiq.io/positions/position-49_674": "2026-12-21T13:31:27+00:00",
+   "https://www.classiq.io/positions/position-59_67a": "2026-12-28T18:02:16+00:00"
   },
   "Odysight.ai (ScoutCam)": {
    "https://www.odysight.ai/career/system-engineer/": "2026-12-19T19:47:55+00:00",
@@ -2676,7 +2680,10 @@
    "R-101491": "2026-12-27T20:59:50+00:00",
    "R-087909-4": "2026-12-27T20:59:50+00:00",
    "R-080950": "2026-12-27T20:59:50+00:00",
-   "R-100261": "2026-12-27T20:59:50+00:00"
+   "R-100261": "2026-12-27T20:59:50+00:00",
+   "R-117765": "2026-12-28T18:02:16+00:00",
+   "R-069067-2": "2026-12-28T18:02:16+00:00",
+   "R-087063-3": "2026-12-28T18:02:16+00:00"
   },
   "NextVision": {
    "Integrators": "2026-12-19T23:12:23+00:00",
@@ -2695,7 +2702,9 @@
    "https://www.weebit-nano.com/job/devops-and-data-engineer/": "2026-12-19T23:12:23+00:00",
    "https://www.weebit-nano.com/job/failure-analysis-engineer/": "2026-12-19T23:12:23+00:00",
    "https://www.weebit-nano.com/job/analog-design-engineer/": "2026-12-19T23:12:23+00:00",
-   "https://www.weebit-nano.com/job/bookkeeper/": "2026-12-22T09:41:13+00:00"
+   "https://www.weebit-nano.com/job/bookkeeper/": "2026-12-22T09:41:13+00:00",
+   "https://www.weebit-nano.com/job/electronic-test-technician/": "2026-12-28T18:02:16+00:00",
+   "https://www.weebit-nano.com/job/experienced-analog-design-engineer/": "2026-12-28T18:02:16+00:00"
   },
   "Xtend": {
    "https://xtend.me/careers/warehouse-worker/": "2026-12-19T23:12:23+00:00",

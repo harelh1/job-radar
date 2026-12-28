@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:28:12+00:00",
+ "updated": "2026-12-28T18:02:16+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -89,27 +89,6 @@
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
-  },
-  {
-   "id": "Medtronic Israel|R84212-1",
-   "company": "Medtronic Israel",
-   "title": "Algorithm Test Engineer – Student Position",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Caesarea-Haifa-Israel/Algorithm-Test-Engineer---Student-Position_R84212-1",
-   "location": "Caesarea, Haifa, Israel",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 47,
-   "reasons": [
-    "משרת סטודנט",
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה"
-   ],
-   "kind": "student",
-   "tags": [
-    "רפואי",
-    "דימות"
-   ],
-   "first_seen": "2026-12-27T20:59:50+00:00"
   },
   {
    "id": "IARD|Optical design engineer",
@@ -529,27 +508,6 @@
     "דימות"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Weebit Nano|https://www.weebit-nano.com/job/test-characterization-engineer/",
-   "company": "Weebit Nano",
-   "title": "Test & Characterization Engineer",
-   "url": "https://www.weebit-nano.com/job/test-characterization-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 29,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "Python",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
    "initial": true
   },
   {
@@ -1008,31 +966,6 @@
    "tags": [
     "חיישני תמונה",
     "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|D8.470",
-   "company": "Pixel Sight",
-   "title": "Senior System Engineer – Hardware & Electro-Optical Systems",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/senior-system-engineer--hardware--electro-optical-systems/D8.470",
-   "location": "Herzliya, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-17T11:11:20Z",
-   "score": 13,
-   "reasons": [
-    "אלקטרו-אופטיקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -1766,58 +1699,10 @@
    "first_seen": "2026-12-28T00:45:06+00:00"
   },
   {
-   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-devops/",
-   "company": "Prisma Photonics",
-   "title": "Senior DevOps - Prisma Photonics",
-   "url": "https://www.prismaphotonics.com/job/senior-devops/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 5,
-   "reasons": [
-    "אופטיקה/פוטוניקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-full-stack-engineer/",
    "company": "Prisma Photonics",
    "title": "Senior Full Stack Engineer - Prisma Photonics",
    "url": "https://www.prismaphotonics.com/job/senior-full-stack-engineer/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 5,
-   "reasons": [
-    "אופטיקה/פוטוניקה בכותרת",
-    "רקע אלקטרו-אופטי",
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "פוטוניקה",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-data-engineer/",
-   "company": "Prisma Photonics",
-   "title": "Senior Data Engineer - Prisma Photonics",
-   "url": "https://www.prismaphotonics.com/job/senior-data-engineer/",
    "location": "Israel",
    "department": "",
    "posted": "",
@@ -2182,26 +2067,6 @@
    "reasons": [
     "משרה בכירה",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "קוונטים",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Quantum Art|https://www.quantum-art.tech/positions/position-0f_867",
-   "company": "Quantum Art",
-   "title": "Sr. Electrical Engineer",
-   "url": "https://www.quantum-art.tech/positions/position-0f_867",
-   "location": "Ness Ziona, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
    ],
    "kind": "full",
    "tags": [
@@ -3555,29 +3420,6 @@
    "initial": true
   },
   {
-   "id": "Bagira Systems|23.F61",
-   "company": "Bagira Systems",
-   "title": "Construction Project Manager",
-   "url": "https://bagirasys.com/careers/co/project-management/23.F61/construction-project-manager/",
-   "location": "Modiin, Israel",
-   "department": "Project Management",
-   "posted": "2026-12-19T18:24:21Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "ביטחוני",
-    "סימולטורים"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Bagira Systems|1D.468",
    "company": "Bagira Systems",
    "title": "DevOps Lead (Modiin)",
@@ -4212,28 +4054,6 @@
    "initial": true
   },
   {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Field Application Engineer",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "חומרה/מעבדה",
-    "עבודת מעבדה",
-    "דורש 10+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436099100/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Field Application Engineer",
@@ -4246,6 +4066,28 @@
     "חומרה/מעבדה",
     "עבודת מעבדה",
     "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Field Application Engineer",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Field-Application-Engineer/1436101100/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "חומרה/מעבדה",
+    "עבודת מעבדה",
+    "דורש 10+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -5098,27 +4940,6 @@
     "דימות"
    ],
    "first_seen": "2026-12-19T23:12:23+00:00"
-  },
-  {
-   "id": "Weebit Nano|https://www.weebit-nano.com/job/test-manager/",
-   "company": "Weebit Nano",
-   "title": "Test Manager",
-   "url": "https://www.weebit-nano.com/job/test-manager/",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
-   "initial": true
   },
   {
    "id": "Weebit Nano|https://www.weebit-nano.com/job/senior-product-engineer/",
@@ -6155,25 +5976,6 @@
    "first_seen": "2026-12-24T20:34:55+00:00"
   },
   {
-   "id": "J&J Biosense Webster|R-111202-1",
-   "company": "J&J Biosense Webster",
-   "title": "Healthcare Partnerships & Access Manager",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Kibbutz-Shefayim-Center-District-Israel/Healthcare-Partnerships---Access-Manager_R-111202-1",
-   "location": "Kibbutz Shefayim, Center District, Israel",
-   "department": "",
-   "posted": "Posted Today",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי"
-   ],
-   "first_seen": "2026-12-25T00:39:41+00:00"
-  },
-  {
    "id": "J&J Biosense Webster|R-116788",
    "company": "J&J Biosense Webster",
    "title": "Immunology Team Manager",
@@ -6480,25 +6282,6 @@
    "first_seen": "2026-12-26T20:24:17+00:00"
   },
   {
-   "id": "BIRD Aerosystems|A5.478",
-   "company": "BIRD Aerosystems",
-   "title": "Project Operations Manager",
-   "url": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
-   "location": "Herzliya, Israel",
-   "department": "Products",
-   "posted": "2026-12-27T09:01:13Z",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני"
-   ],
-   "first_seen": "2026-12-27T09:40:41+00:00"
-  },
-  {
    "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/1F.573",
    "company": "Sony Semiconductor Israel",
    "title": "Senior Algorithm Engineer: Wireless Communications & Navigation",
@@ -6783,6 +6566,183 @@
     "מוליכים למחצה"
    ],
    "first_seen": "2026-12-28T07:28:12+00:00"
+  },
+  {
+   "id": "Airobotics|28.77D",
+   "company": "Airobotics",
+   "title": "Bid & Tender Specialist",
+   "url": "https://www.airoboticsdrones.com/careers/co/petah-tikva/28.77D/bid-tender-specialist/all/",
+   "location": "Petah Tikva, Israel",
+   "department": "Sales",
+   "posted": "2026-12-28T14:57:54Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "Airobotics|68.471",
+   "company": "Airobotics",
+   "title": "UAS Instructor",
+   "url": "https://www.airoboticsdrones.com/careers/co/petah-tikva/68.471/uas-instructor/all/",
+   "location": "Petah Tikva, Israel",
+   "department": "Operations",
+   "posted": "2026-12-28T08:59:36Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה"
+   ],
+   "kind": "full",
+   "tags": [
+    "רחפנים"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/electronic-test-technician/",
+   "company": "Weebit Nano",
+   "title": "Electronic Test Technician",
+   "url": "https://www.weebit-nano.com/job/electronic-test-technician/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "בדיקות/אינטגרציה",
+    "Python",
+    "עבודת מעבדה",
+    "תחום פחות רלוונטי",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "Weebit Nano|https://www.weebit-nano.com/job/experienced-analog-design-engineer/",
+   "company": "Weebit Nano",
+   "title": "Experienced Analog Design Engineer",
+   "url": "https://www.weebit-nano.com/job/experienced-analog-design-engineer/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "Classiq|https://www.classiq.io/positions/position-59_67a",
+   "company": "Classiq",
+   "title": "Senior DevOps Engineer Product & R&D Israel",
+   "url": "https://www.classiq.io/positions/position-59_67a",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "UVision|78.77F",
+   "company": "UVision",
+   "title": "Head of Global Marcom",
+   "url": "https://www.comeet.com/jobs/uvision/6B.00D/head-of-global-marcom/78.77F",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "Marketing & Sales",
+   "posted": "2026-12-28T15:32:21Z",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 7+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "J&J Biosense Webster|R-117765",
+   "company": "J&J Biosense Webster",
+   "title": "Senior Systems Engineer",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Yokneam-Haifa-District-Israel/Senior-Systems-Engineer_R-117765",
+   "location": "Yokneam, Haifa District, Israel",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "הנדסת מערכות",
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "J&J Biosense Webster|R-069067-2",
+   "company": "J&J Biosense Webster",
+   "title": "Medical Device Sales Representative- Central Israel (Shfela area)",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Kibbutz-Shefayim-Center-District-Israel/Medical-Device-Sales-Representative_R-069067-2",
+   "location": "Kibbutz Shefayim, Center District, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "J&J Biosense Webster|R-087063-3",
+   "company": "J&J Biosense Webster",
+   "title": "Medical device Sales Representative- Jerusalem area",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Kibbutz-Shefayim-Center-District-Israel/Medical-device-Sales-Representative_R-087063-3",
+   "location": "Kibbutz Shefayim, Center District, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי"
+   ],
+   "first_seen": "2026-12-28T18:02:16+00:00"
   }
  ]
 }
