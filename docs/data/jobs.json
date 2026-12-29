@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:51:36+00:00",
+ "updated": "2026-12-29T16:50:13+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -1722,6 +1722,38 @@
    "first_seen": "2026-12-28T00:45:06+00:00"
   },
   {
+   "id": "GE HealthCare Israel|R4051738-1",
+   "company": "GE HealthCare Israel",
+   "title": "Production Associate",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Production-Associate_R4051738-1",
+   "location": "Haifa",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-29T16:50:13+00:00"
+  },
+  {
+   "id": "UVision|58.779",
+   "company": "UVision",
+   "title": "Chief Information Officer (CIO)",
+   "url": "https://www.comeet.com/jobs/uvision/6B.00D/chief-information-officer-cio/58.779",
+   "location": "Emek Hefer Industrial Park, Israel",
+   "department": "COO",
+   "posted": "2026-12-29T14:28:10Z",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-29T16:50:13+00:00"
+  },
+  {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-full-stack-engineer/",
    "company": "Prisma Photonics",
    "title": "Senior Full Stack Engineer - Prisma Photonics",
@@ -2689,28 +2721,6 @@
     "Python",
     "עבודת מעבדה",
     "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "רחפנים"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Airobotics|EB.47A",
-   "company": "Airobotics",
-   "title": "Simulation & Automation Team Lead",
-   "url": "https://www.airoboticsdrones.com/careers/co/petah-tikva-kyriat-arye/EB.47A/simulation-automation-team-lead/all/",
-   "location": "Petah Tikva, Israel",
-   "department": "R&D",
-   "posted": "2026-12-18T08:41:12Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -3979,28 +3989,6 @@
     "עבודת מעבדה",
     "משרה בכירה",
     "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Pixel Sight|13.679",
-   "company": "Pixel Sight",
-   "title": "VP Operations",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/vp-operations/13.679",
-   "location": "Herzliya, Israel",
-   "department": "People & Operations",
-   "posted": "2026-12-18T03:10:17Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה"
    ],
    "kind": "full",
    "tags": [
@@ -5633,29 +5621,6 @@
    "first_seen": "2026-12-21T13:31:27+00:00"
   },
   {
-   "id": "Pixel Sight|49.470",
-   "company": "Pixel Sight",
-   "title": "Senior Software Developer - Real-Time Platform & Edge Systems",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/senior-software-developer---real-time-platform--edge-systems/49.470",
-   "location": "Herzliya, Israel",
-   "department": "Engineering",
-   "posted": "2026-12-21T09:06:56Z",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 6+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-21T13:31:27+00:00"
-  },
-  {
    "id": "Samsung Research Israel|R122847",
    "company": "Samsung Research Israel",
    "title": "Operations and Tech support Specialist",
@@ -5748,28 +5713,6 @@
    "kind": "full",
    "tags": [
     "דימות רפואי"
-   ],
-   "first_seen": "2026-12-23T08:36:48+00:00"
-  },
-  {
-   "id": "Pixel Sight|79.473",
-   "company": "Pixel Sight",
-   "title": "Account Director- Defense & Security",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/account-director--defense--security/79.473",
-   "location": "Herzliya, Israel",
-   "department": "",
-   "posted": "2026-12-23T06:50:47Z",
-   "score": 1,
-   "reasons": [
-    "רקע אלקטרו-אופטי",
-    "משרה בכירה",
-    "דורש 7+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
    ],
    "first_seen": "2026-12-23T08:36:48+00:00"
   },
@@ -5874,25 +5817,6 @@
     "דימות"
    ],
    "first_seen": "2026-12-24T07:33:46+00:00"
-  },
-  {
-   "id": "GE HealthCare Israel|R4049962-1",
-   "company": "GE HealthCare Israel",
-   "title": "Lead Service Integrator",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Lead-Service-Integrator_R4049962-1",
-   "location": "Haifa HEALTHCARE HA IL 2, Jacksonville",
-   "department": "",
-   "posted": "Posted 28 Days Ago",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
-    "דורש 3+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "דימות רפואי"
-   ],
-   "first_seen": "2026-12-24T20:34:55+00:00"
   },
   {
    "id": "GE HealthCare Israel|R4047305-1",
@@ -6072,26 +5996,6 @@
    "reasons": [
     "עבודת מעבדה",
     "דורש 4+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי"
-   ],
-   "first_seen": "2026-12-25T23:52:15+00:00"
-  },
-  {
-   "id": "J&J Biosense Webster|R-109017",
-   "company": "J&J Biosense Webster",
-   "title": "Engineering Team Leader",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Nes-Ziona-Center-District-Israel/Engineering-Team-Leader_R-109017",
-   "location": "Nes-Ziona, Center District, Israel",
-   "department": "",
-   "posted": "Posted 30+ Days Ago",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 8+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -6682,6 +6586,47 @@
     "מוליכים למחצה"
    ],
    "first_seen": "2026-12-28T18:02:16+00:00"
+  },
+  {
+   "id": "Classiq|https://www.classiq.io/positions/position-a6_778",
+   "company": "Classiq",
+   "title": "Global Strategic Project Manager GTM Israel",
+   "url": "https://www.classiq.io/positions/position-a6_778",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 3+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "קוונטים"
+   ],
+   "first_seen": "2026-12-29T16:50:13+00:00"
+  },
+  {
+   "id": "J&J Biosense Webster|R-106587",
+   "company": "J&J Biosense Webster",
+   "title": "Global Distribution and Customer Logistics Manager",
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Kibbutz-Shefayim-Center-District-Israel/Global-Distribution-and-Customer-Logistics-Manager_R-106587",
+   "location": "Kibbutz Shefayim, Center District, Israel",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "רפואי"
+   ],
+   "first_seen": "2026-12-29T16:50:13+00:00"
   }
  ]
 }
