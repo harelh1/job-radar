@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:07:57+00:00",
+ "updated": "2026-12-30T17:39:09+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -407,28 +407,6 @@
    "first_seen": "2026-12-30T10:07:57+00:00"
   },
   {
-   "id": "Wiliot|https://www.wiliot.com/positions/position-a6_d68",
-   "company": "Wiliot",
-   "title": "RF System Integration Engineer Israel - Caesarea",
-   "url": "https://www.wiliot.com/positions/position-a6_d68",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 33,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "MATLAB",
-    "Python",
-    "עבודת מעבדה"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/26.86B",
    "company": "Sony Semiconductor Israel",
    "title": "Silicon Test & Product Engineer",
@@ -616,21 +594,21 @@
    "initial": true
   },
   {
-   "id": "Airobotics|5B.B61",
-   "company": "Airobotics",
-   "title": "Prototyping & Flight Test Specialist",
-   "url": "https://www.airoboticsdrones.com/careers/co/petah-tikva/5B.B61/prototype-integrator/all/",
-   "location": "Petah Tikva, Israel",
-   "department": "R&D",
-   "posted": "2026-12-19T05:09:47Z",
+   "id": "Nanomotion|System Engineer",
+   "company": "Nanomotion",
+   "title": "System Engineer",
+   "url": "https://nanomotion.com/careers/",
+   "location": "Yokneam, Israel",
+   "department": "",
+   "posted": "",
    "score": 25,
    "reasons": [
-    "בדיקות/אינטגרציה",
-    "עבודת מעבדה"
+    "הנדסת מערכות"
    ],
    "kind": "full",
    "tags": [
-    "רחפנים"
+    "אופטרוניקה",
+    "מכטרוניקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -741,26 +719,6 @@
    "initial": true
   },
   {
-   "id": "Nanomotion|System Engineer",
-   "company": "Nanomotion",
-   "title": "System Engineer",
-   "url": "https://nanomotion.com/careers/",
-   "location": "Yokneam, Israel",
-   "department": "",
-   "posted": "",
-   "score": 25,
-   "reasons": [
-    "הנדסת מערכות"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטרוניקה",
-    "מכטרוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "GE HealthCare Israel|R4051246-1",
    "company": "GE HealthCare Israel",
    "title": "Verification Engineer",
@@ -864,27 +822,6 @@
     "דימות רפואי"
    ],
    "first_seen": "2026-12-27T20:59:50+00:00"
-  },
-  {
-   "id": "Wiliot|https://www.wiliot.com/positions/position-2a_f46",
-   "company": "Wiliot",
-   "title": "Logic Digital Verification Engineer Israel - Caesarea",
-   "url": "https://www.wiliot.com/positions/position-2a_f46",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 20,
-   "reasons": [
-    "בדיקות/אינטגרציה",
-    "MATLAB",
-    "Python"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
   },
   {
    "id": "GE HealthCare Israel|R4049839-1",
@@ -1756,6 +1693,23 @@
     "ביטחוני"
    ],
    "first_seen": "2026-12-29T16:50:13+00:00"
+  },
+  {
+   "id": "Ofil Systems|https://ofilsystems.com/positions/software-embedded-developer/",
+   "company": "Ofil Systems",
+   "title": "Software Embedded Developer",
+   "url": "https://ofilsystems.com/positions/software-embedded-developer/",
+   "location": "Ness Ziona, Science Park",
+   "department": "",
+   "posted": "",
+   "score": 6,
+   "reasons": [],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "UV"
+   ],
+   "first_seen": "2026-12-30T17:39:09+00:00"
   },
   {
    "id": "Prisma Photonics|https://www.prismaphotonics.com/job/senior-full-stack-engineer/",
@@ -2773,21 +2727,42 @@
    "initial": true
   },
   {
-   "id": "Wiliot|https://www.wiliot.com/positions/position-04_671",
-   "company": "Wiliot",
-   "title": "Analog Designer Israel - Caesarea",
-   "url": "https://www.wiliot.com/positions/position-04_671",
-   "location": "Israel",
+   "id": "Nanomotion|R&D Director",
+   "company": "Nanomotion",
+   "title": "R&D Director",
+   "url": "https://nanomotion.com/careers/",
+   "location": "Yokneam, Israel",
    "department": "",
    "posted": "",
    "score": 1,
    "reasons": [
-    "עבודת מעבדה",
-    "דורש 3+ שנות ניסיון"
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "משרה בכירה"
    ],
    "kind": "full",
    "tags": [
-    "מוליכים למחצה"
+    "אופטרוניקה",
+    "מכטרוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Nanomotion|Sales Operations Administrator",
+   "company": "Nanomotion",
+   "title": "Sales Operations Administrator",
+   "url": "https://nanomotion.com/careers/",
+   "location": "Yokneam, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטרוניקה",
+    "מכטרוניקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -2804,27 +2779,6 @@
    "reasons": [
     "Python",
     "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Wiliot|https://www.wiliot.com/positions/position-d2_c6b",
-   "company": "Wiliot",
-   "title": "Senior Backend Engineer Israel - Tel Aviv",
-   "url": "https://www.wiliot.com/positions/position-d2_c6b",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה",
     "דורש 5+ שנות ניסיון",
     "תחום פחות רלוונטי"
    ],
@@ -3651,67 +3605,6 @@
    "tags": [
     "ביטחוני",
     "סימולטורים"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Nanomotion|R&D Director",
-   "company": "Nanomotion",
-   "title": "R&D Director",
-   "url": "https://nanomotion.com/careers/",
-   "location": "Yokneam, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטרוניקה",
-    "מכטרוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Nanomotion|Sales Operations Administrator",
-   "company": "Nanomotion",
-   "title": "Sales Operations Administrator",
-   "url": "https://nanomotion.com/careers/",
-   "location": "Yokneam, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטרוניקה",
-    "מכטרוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Nanomotion|Product Line Leader Engineer",
-   "company": "Nanomotion",
-   "title": "Product Line Leader Engineer",
-   "url": "https://nanomotion.com/careers/",
-   "location": "Yokneam, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אופטרוניקה",
-    "מכטרוניקה"
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
@@ -6588,6 +6481,27 @@
     "ביטחוני"
    ],
    "first_seen": "2026-12-29T22:29:04+00:00"
+  },
+  {
+   "id": "Ofil Systems|https://ofilsystems.com/positions/system-engineer-project-manager/",
+   "company": "Ofil Systems",
+   "title": "System Engineer & Project Manager",
+   "url": "https://ofilsystems.com/positions/system-engineer-project-manager/",
+   "location": "Ness Ziona, Science Park",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "הנדסת מערכות",
+    "משרה בכירה",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "UV"
+   ],
+   "first_seen": "2026-12-30T17:39:09+00:00"
   }
  ]
 }
