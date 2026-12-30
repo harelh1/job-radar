@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:39:09+00:00",
+ "updated": "2026-12-30T22:57:16+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -592,6 +592,27 @@
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
+  },
+  {
+   "id": "GE HealthCare Israel|R4051581-1",
+   "company": "GE HealthCare Israel",
+   "title": "Molecular Imaging Physicist",
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa-HEALTHCARE-HA-IL-2/Molecular-Imaging-Physicist_R4051581-1",
+   "location": "Haifa HEALTHCARE HA IL 2",
+   "department": "",
+   "posted": "Posted Today",
+   "score": 27,
+   "reasons": [
+    "פיזיקה",
+    "MATLAB",
+    "Python",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "דימות רפואי"
+   ],
+   "first_seen": "2026-12-30T22:57:16+00:00"
   },
   {
    "id": "Nanomotion|System Engineer",
@@ -1206,22 +1227,6 @@
     "תקשורת אופטית"
    ],
    "first_seen": "2026-12-22T02:55:05+00:00"
-  },
-  {
-   "id": "GE HealthCare Israel|R4046558-1",
-   "company": "GE HealthCare Israel",
-   "title": "Advanced Manufacturing Engineer",
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Haifa/Advanced-Manufacturing-Engineer_R4046558-1",
-   "location": "Haifa",
-   "department": "",
-   "posted": "Posted 21 Days Ago",
-   "score": 10,
-   "reasons": [],
-   "kind": "full",
-   "tags": [
-    "דימות רפואי"
-   ],
-   "first_seen": "2026-12-23T08:36:48+00:00"
   },
   {
    "id": "J&J Biosense Webster|R-111255",
@@ -2768,50 +2773,6 @@
    "initial": true
   },
   {
-   "id": "Wiliot|https://www.wiliot.com/positions/position-52_f66",
-   "company": "Wiliot",
-   "title": "DevOps Engineer Israel - Tel Aviv",
-   "url": "https://www.wiliot.com/positions/position-52_f66",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "Python",
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Wiliot|https://www.wiliot.com/positions/position-25_575",
-   "company": "Wiliot",
-   "title": "Senior Product Manager Israel - Tel Aviv",
-   "url": "https://www.wiliot.com/positions/position-25_575",
-   "location": "Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "דורש 10+ שנות ניסיון",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "מוליכים למחצה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Sony Semiconductor Israel|https://www.altairsemi.com/careers/7A.670",
    "company": "Sony Semiconductor Israel",
    "title": "System Engineer - Communications & Navigation",
@@ -4191,6 +4152,50 @@
    "initial": true
   },
   {
+   "id": "Wiliot|https://www.wiliot.com/positions/position-52_f66",
+   "company": "Wiliot",
+   "title": "DevOps Engineer Israel - Tel Aviv",
+   "url": "https://www.wiliot.com/positions/position-52_f66",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "Python",
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Wiliot|https://www.wiliot.com/positions/position-25_575",
+   "company": "Wiliot",
+   "title": "Senior Product Manager Israel - Tel Aviv",
+   "url": "https://www.wiliot.com/positions/position-25_575",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "משרה בכירה",
+    "דורש 10+ שנות ניסיון",
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "מוליכים למחצה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
    "id": "Imagry|8E.57A",
    "company": "Imagry",
    "title": "Autonomous Vehicle Operator",
@@ -4809,6 +4814,47 @@
    "initial": true
   },
   {
+   "id": "Ofil Systems|https://ofilsystems.com/positions/vp-of-research-development-vp-rd/",
+   "company": "Ofil Systems",
+   "title": "VP of Research & Development (VP R&D)",
+   "url": "https://ofilsystems.com/positions/vp-of-research-development-vp-rd/",
+   "location": "Ness Ziona, Science Park",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "מו\"פ/אלגוריתמים/עיבוד אותות",
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "UV"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
+   "id": "Ofil Systems|https://ofilsystems.com/positions/quality-manager-qa-qc/",
+   "company": "Ofil Systems",
+   "title": "Quality Manager (QA & QC)",
+   "url": "https://ofilsystems.com/positions/quality-manager-qa-qc/",
+   "location": "Ness Ziona, Science Park",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "UV"
+   ],
+   "first_seen": "2026-12-19T23:12:23+00:00",
+   "initial": true
+  },
+  {
    "id": "Medtronic Israel|R81499-1",
    "company": "Medtronic Israel",
    "title": "Senior Software Engineer - Data Engineering",
@@ -5044,47 +5090,6 @@
    "tags": [
     "ביטחוני",
     "רחפנים"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
-   "initial": true
-  },
-  {
-   "id": "Ofil Systems|https://ofilsystems.com/positions/vp-of-research-development-vp-rd/",
-   "company": "Ofil Systems",
-   "title": "VP of Research & Development (VP R&D)",
-   "url": "https://ofilsystems.com/positions/vp-of-research-development-vp-rd/",
-   "location": "Ness Ziona, Science Park",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "מו\"פ/אלגוריתמים/עיבוד אותות",
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "UV"
-   ],
-   "first_seen": "2026-12-19T23:12:23+00:00",
-   "initial": true
-  },
-  {
-   "id": "Ofil Systems|https://ofilsystems.com/positions/quality-manager-qa-qc/",
-   "company": "Ofil Systems",
-   "title": "Quality Manager (QA & QC)",
-   "url": "https://ofilsystems.com/positions/quality-manager-qa-qc/",
-   "location": "Ness Ziona, Science Park",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "משרה בכירה"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "UV"
    ],
    "first_seen": "2026-12-19T23:12:23+00:00",
    "initial": true
@@ -5703,24 +5708,6 @@
    "reasons": [
     "משרה בכירה",
     "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "רפואי"
-   ],
-   "first_seen": "2026-12-25T00:39:41+00:00"
-  },
-  {
-   "id": "J&J Biosense Webster|R-115187",
-   "company": "J&J Biosense Webster",
-   "title": "Medical Science Liaison",
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Kibbutz-Shefayim-Center-District-Israel/Medical-Science-Liaison_R-115187",
-   "location": "Kibbutz Shefayim, Center District, Israel",
-   "department": "",
-   "posted": "Posted 14 Days Ago",
-   "score": 1,
-   "reasons": [
-    "דורש 3+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -6502,6 +6489,26 @@
     "UV"
    ],
    "first_seen": "2026-12-30T17:39:09+00:00"
+  },
+  {
+   "id": "Samsung Research Israel|R122187",
+   "company": "Samsung Research Israel",
+   "title": "Office & Compliance Manager – Maternity Leave Cover",
+   "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/Azrieli-Building-GHerzliya-Israel/Office---Compliance-Manager---Maternity-Leave-Cover_R122187",
+   "location": "Azrieli Building G, Herzliya, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "משרה בכירה",
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "מו\"פ רב-לאומי"
+   ],
+   "first_seen": "2026-12-30T22:57:16+00:00"
   }
  ]
 }
