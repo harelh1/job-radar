@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:24:34+00:00",
+ "updated": "2026-12-31T11:21:24+00:00",
  "alert_min_score": 55,
  "jobs": [
   {
@@ -430,6 +430,28 @@
    "initial": true
   },
   {
+   "id": "Prisma Photonics|https://www.prismaphotonics.com/job/production-integration-technician/",
+   "company": "Prisma Photonics",
+   "title": "Production Integration Technician - Prisma Photonics",
+   "url": "https://www.prismaphotonics.com/job/production-integration-technician/",
+   "location": "Israel",
+   "department": "",
+   "posted": "",
+   "score": 33,
+   "reasons": [
+    "אופטיקה/פוטוניקה בכותרת",
+    "רקע אלקטרו-אופטי",
+    "עבודת מעבדה",
+    "משרת טכנאי/הנדסאי"
+   ],
+   "kind": "full",
+   "tags": [
+    "פוטוניקה",
+    "סטארט-אפ"
+   ],
+   "first_seen": "2026-12-31T11:21:24+00:00"
+  },
+  {
    "id": "Quantum Art|https://www.quantum-art.tech/positions/position-bb_d66",
    "company": "Quantum Art",
    "title": "EO Lab Technician",
@@ -738,6 +760,24 @@
    ],
    "first_seen": "2026-12-19T19:47:55+00:00",
    "initial": true
+  },
+  {
+   "id": "UVeye|https://uveye.com/job/quality-reliability-manager/",
+   "company": "UVeye",
+   "title": "R&D Integration Engineer",
+   "url": "https://uveye.com/job/quality-reliability-manager/",
+   "location": "Tel-Aviv",
+   "department": "",
+   "posted": "",
+   "score": 25,
+   "reasons": [
+    "בדיקות/אינטגרציה"
+   ],
+   "kind": "full",
+   "tags": [
+    "ראייה ממוחשבת"
+   ],
+   "first_seen": "2026-12-20T20:58:33+00:00"
   },
   {
    "id": "GE HealthCare Israel|R4051246-1",
@@ -3815,50 +3855,6 @@
    "initial": true
   },
   {
-   "id": "Pixel Sight|DA.477",
-   "company": "Pixel Sight",
-   "title": "VP of Sales – Defense Technology",
-   "url": "https://www.comeet.com/jobs/pixelsight/7B.00E/vp-of-sales--defense-technology/DA.477",
-   "location": "Herzliya, Israel",
-   "department": "Management",
-   "posted": "2026-12-18T03:11:22Z",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "משרה בכירה",
-    "תחום פחות רלוונטי"
-   ],
-   "kind": "full",
-   "tags": [
-    "אלקטרו-אופטיקה",
-    "ביטחוני",
-    "סטארט-אפ"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
-   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "company": "Teradyne (SiPh Haifa)",
-   "title": "Solutions Software Engineer, Teradyne Israel",
-   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
-   "location": "Haifa, Israel",
-   "department": "",
-   "posted": "",
-   "score": 1,
-   "reasons": [
-    "עבודת מעבדה",
-    "דורש 5+ שנות ניסיון"
-   ],
-   "kind": "full",
-   "tags": [
-    "בדיקות",
-    "פוטוניקה"
-   ],
-   "first_seen": "2026-12-19T19:47:55+00:00",
-   "initial": true
-  },
-  {
    "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Customer-Production-Support-Engineer/1450863900/",
    "company": "Teradyne (SiPh Haifa)",
    "title": "Customer Production Support Engineer",
@@ -3937,6 +3933,27 @@
     "חומרה/מעבדה",
     "עבודת מעבדה",
     "דורש 10+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "בדיקות",
+    "פוטוניקה"
+   ],
+   "first_seen": "2026-12-19T19:47:55+00:00",
+   "initial": true
+  },
+  {
+   "id": "Teradyne (SiPh Haifa)|https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "company": "Teradyne (SiPh Haifa)",
+   "title": "Solutions Software Engineer, Teradyne Israel",
+   "url": "https://jobs.teradyne.com/Teradyne/job/Haifa-Solutions-Software-Engineer%2C-Teradyne-Israel/1459851000/",
+   "location": "Haifa, Israel",
+   "department": "",
+   "posted": "",
+   "score": 1,
+   "reasons": [
+    "עבודת מעבדה",
+    "דורש 5+ שנות ניסיון"
    ],
    "kind": "full",
    "tags": [
@@ -6509,6 +6526,44 @@
     "מו\"פ רב-לאומי"
    ],
    "first_seen": "2026-12-30T22:57:16+00:00"
+  },
+  {
+   "id": "Smart Shooter|0A.772",
+   "company": "Smart Shooter",
+   "title": "תפ\"י / Production Planner",
+   "url": "https://www.smart-shooter.com/careers/co/israel/0A.772/%d7%aa%d7%a4%d7%99-production-planner/all/",
+   "location": "Yagur, Israel",
+   "department": "Operations",
+   "posted": "2026-12-31T10:04:35Z",
+   "score": 1,
+   "reasons": [
+    "דורש 5+ שנות ניסיון"
+   ],
+   "kind": "full",
+   "tags": [
+    "אלקטרו-אופטיקה",
+    "ביטחוני"
+   ],
+   "first_seen": "2026-12-31T11:21:24+00:00"
+  },
+  {
+   "id": "Samsung Research Israel|R122300",
+   "company": "Samsung Research Israel",
+   "title": "Legal Counsel",
+   "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/22-Aharon-Bert-st-Petah-Tikva-Israel/Legal-Counsel_R122300",
+   "location": "22 Aharon Bert st., Petah Tikva, Israel",
+   "department": "",
+   "posted": "Posted 30+ Days Ago",
+   "score": 1,
+   "reasons": [
+    "תחום פחות רלוונטי"
+   ],
+   "kind": "full",
+   "tags": [
+    "אופטיקה",
+    "מו\"פ רב-לאומי"
+   ],
+   "first_seen": "2026-12-31T11:21:24+00:00"
   }
  ]
 }
